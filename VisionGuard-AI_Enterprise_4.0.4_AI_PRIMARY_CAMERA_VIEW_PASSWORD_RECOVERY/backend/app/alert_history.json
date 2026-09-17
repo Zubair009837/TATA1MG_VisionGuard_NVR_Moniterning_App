@@ -2,1695 +2,3704 @@
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:20 PM"
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:44 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:44 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:45 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:45 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:45 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:46 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:46 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:47 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:45:47 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:24 PM"
+        "time": "14-09-2026 03:45:48 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:25 PM"
+        "time": "14-09-2026 03:45:48 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:29 PM"
+        "time": "14-09-2026 03:45:48 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:30 PM"
+        "time": "14-09-2026 03:45:48 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:35 PM"
+        "time": "14-09-2026 03:45:49 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:36 PM"
+        "time": "14-09-2026 03:45:49 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:41 PM"
+        "time": "14-09-2026 03:45:49 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:42 PM"
+        "time": "14-09-2026 03:45:50 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:45 PM"
+        "time": "14-09-2026 03:45:50 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:16 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:17 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:50 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:51 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:52 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:54 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:55 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:56 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:57 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:46:58 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:47:00 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:47:01 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:48 PM"
+        "time": "14-09-2026 03:47:02 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:47:41 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:03 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:04 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:05 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:06 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:07 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:08 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:10 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:11 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:12 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:13 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:54 PM"
+        "time": "14-09-2026 03:48:14 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:48:54 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:35 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:38 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:41 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:44 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:47 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:50 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:53 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:56 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:49:59 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:50:02 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:54 PM"
+        "time": "14-09-2026 03:50:06 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:50:29 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:50:52 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:50:55 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:50:58 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:01 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:04 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:08 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:11 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:14 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:17 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:20 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:11:55 PM"
+        "time": "14-09-2026 03:51:23 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:51:47 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:28 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:31 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:34 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:37 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:40 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:43 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:47 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:50 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:53 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:52:56 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:12:00 PM"
+        "time": "14-09-2026 03:52:59 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:40 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:43 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:46 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:49 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:52 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:56 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:53:59 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:54:02 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:54:05 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:54:08 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:54:11 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:12:00 PM"
+        "time": "14-09-2026 03:54:14 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:16 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:19 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:22 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:25 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:28 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:31 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:35 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:38 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:41 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:44 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:55:47 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:13:26 PM"
+        "time": "14-09-2026 03:55:50 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:34 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:37 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:40 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:43 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:46 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:49 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:52 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:55 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:56:58 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:57:01 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:57:04 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:13:46 PM"
+        "time": "14-09-2026 03:57:07 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2B Dept NVR Offline",
+        "description": "B2B Dept NVR at 192.168.1.5:82 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:09 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "B2C Dept NVR Offline",
+        "description": "B2C Dept NVR at 192.168.1.6:85 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:12 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR Offline",
+        "description": "Inbound Dept NVR at 192.168.1.4:81 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:15 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound & Cold Room Dept NVR Offline",
+        "description": "Inbound & Cold Room Dept NVR at 192.168.1.3:83 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:19 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "SRN & Other Dept NVR Offline",
+        "description": "SRN & Other Dept NVR at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:22 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory B, C & D location Dept NVR Offline",
+        "description": "Inventory B, C & D location Dept NVR at 192.168.1.8:86 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:25 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Logistic Dept NVR Offline",
+        "description": "Logistic Dept NVR at 192.168.1.9:88 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:28 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inventory H , I, J & K location Dept NVR Offline",
+        "description": "Inventory H , I, J & K location Dept NVR at 192.168.1.10:89 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:32 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-9 Offline",
+        "description": "NVR-9 at 192.168.1.11:90 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:35 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-10 Offline",
+        "description": "NVR-10 at 192.168.1.12:91 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:38 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "NVR-11 Offline",
+        "description": "NVR-11 at 192.168.1.13:92 is unreachable. All HTTP/ISAPI health checks failed.",
+        "time": "14-09-2026 03:58:41 PM"
     },
     {
         "type": "NVR Health",
         "severity": "CRITICAL",
         "title": "NVR-12 Offline",
         "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:14:07 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:14:27 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:15:05 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:15:43 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:16:22 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:16:43 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:17:03 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:17:23 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:18:02 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "CRITICAL",
-        "title": "NVR-12 Offline",
-        "description": "NVR-12 at 192.168.1.14:93 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 02:18:27 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN   M4",
-        "description": "NVR : NVR-10\nCamera : IN   M4\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-11 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 1m 0s is confirmed for CH-11, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:18:41 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     E 8",
-        "description": "NVR : NVR-12\nCamera : IN     E 8\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-1 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:33 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN    G5",
-        "description": "NVR : NVR-12\nCamera : IN    G5\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-3 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:37 PM"
+        "time": "14-09-2026 03:58:44 PM"
     },
     {
         "camera": "IN     E 8",
         "nvr": "NVR-12",
         "ip": "192.168.1.213",
         "status": "Offline",
-        "time": "12-09-2026 02:20:38 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN    E5",
-        "description": "NVR : NVR-12\nCamera : IN    E5\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-4 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:41 PM"
+        "time": "14-09-2026 04:07:53 PM"
     },
     {
         "camera": "IN    G5",
         "nvr": "NVR-12",
         "ip": "192.168.1.215",
         "status": "Offline",
-        "time": "12-09-2026 02:20:42 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     F5",
-        "description": "NVR : NVR-12\nCamera : IN     F5\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-5 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:45 PM"
-    },
-    {
-        "camera": "IN    E5",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.217",
-        "status": "Offline",
-        "time": "12-09-2026 02:20:45 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     G6",
-        "description": "NVR : NVR-12\nCamera : IN     G6\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-6 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:49 PM"
-    },
-    {
-        "camera": "IN     F5",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.219",
-        "status": "Offline",
-        "time": "12-09-2026 02:20:49 PM"
-    },
-    {
-        "camera": "IN     G6",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.220",
-        "status": "Offline",
-        "time": "12-09-2026 02:20:52 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     F8",
-        "description": "NVR : NVR-12\nCamera : IN     F8\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-7 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:53 PM"
-    },
-    {
-        "camera": "IN     F8",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.214",
-        "status": "Offline",
-        "time": "12-09-2026 02:20:55 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN   D 7",
-        "description": "NVR : NVR-12\nCamera : IN   D 7\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-8 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:20:56 PM"
-    },
-    {
-        "camera": "IN   D 7",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.223",
-        "status": "Offline",
-        "time": "12-09-2026 02:20:58 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN    D5",
-        "description": "NVR : NVR-12\nCamera : IN    D5\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-9 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:21:00 PM"
-    },
-    {
-        "camera": "IN    D5",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.216",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:02 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN   E6",
-        "description": "NVR : NVR-12\nCamera : IN   E6\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-10 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:21:04 PM"
-    },
-    {
-        "camera": "IN   E6",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.224",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:05 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN   D6",
-        "description": "NVR : NVR-12\nCamera : IN   D6\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-11 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:21:08 PM"
-    },
-    {
-        "camera": "IN   D6",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.221",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:08 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     E7",
-        "description": "NVR : NVR-12\nCamera : IN     E7\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: CAMERA VIDEO SIGNAL LOST\nEvidence: CH-12 currently reports netUnreachable.\nThe NVR is reachable, but the camera/input is not providing a normal video signal.",
-        "time": "12-09-2026 02:21:11 PM"
-    },
-    {
-        "camera": "IN     E7",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.226",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:11 PM"
-    },
-    {
-        "camera": "IN     F 7",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.218",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:15 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     F 7",
-        "description": "NVR : NVR-12\nCamera : IN     F 7\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-13 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 15m 43s is confirmed for CH-13, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:21:17 PM"
-    },
-    {
-        "camera": "IN     F6",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.222",
-        "status": "Offline",
-        "time": "12-09-2026 02:21:19 PM"
-    },
-    {
-        "type": "RECORDING LOSS",
-        "severity": "CRITICAL",
-        "title": "Recording Loss - IN     F6",
-        "description": "NVR : NVR-12\nCamera : IN     F6\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-14 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 14m 7s is confirmed for CH-14, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:21:23 PM"
+        "time": "14-09-2026 04:07:56 PM"
     },
     {
         "camera": "IN     G7",
         "nvr": "NVR-12",
         "ip": "192.168.1.225",
         "status": "Offline",
-        "time": "12-09-2026 02:21:23 PM"
+        "time": "14-09-2026 04:08:00 PM"
     },
     {
-        "type": "RECORDING LOSS",
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Offline",
+        "time": "14-09-2026 04:14:22 PM"
+    },
+    {
+        "camera": "Camera 01",
+        "nvr": "B2B Dept NVR",
+        "ip": "192.168.1.71",
+        "status": "Offline",
+        "time": "14-09-2026 04:15:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "14-09-2026 05:07:45 PM"
+    },
+    {
+        "type": "NVR Health",
         "severity": "CRITICAL",
-        "title": "Recording Loss - IN     G7",
-        "description": "NVR : NVR-12\nCamera : IN     G7\nIP : 192.168.1.14\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-15 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 14m 10s is confirmed for CH-15, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:21:26 PM"
+        "title": "NVR-12 Storage Unavailable",
+        "description": "NVR unreachable",
+        "time": "14-09-2026 05:08:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:08:46 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:09:04 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:09:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:09:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:09:59 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:10:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:10:35 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:10:53 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:11:10 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:11:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:11:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:12:03 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:12:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:12:36 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:12:54 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:13:12 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:13:30 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:13:47 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:14:05 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:14:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:14:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:15:00 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:15:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:15:37 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:15:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:16:13 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:16:32 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:16:49 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:17:07 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:17:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:17:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:18:00 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:18:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:18:36 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:18:54 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:19:11 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:19:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:19:46 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:20:04 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:20:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:20:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:21:00 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:21:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:21:37 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:21:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:22:14 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:22:30 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:22:48 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:23:16 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:23:34 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:23:51 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:24:09 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:24:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:24:46 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:25:06 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:25:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:25:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:26:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:26:18 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:26:36 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:26:54 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:27:13 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:27:31 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:27:50 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:28:08 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:28:27 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:28:44 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:29:03 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:29:21 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:29:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:29:57 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:30:16 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:30:34 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:30:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:31:09 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:31:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:31:44 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:32:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:32:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:32:37 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:32:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:33:12 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:33:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:33:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:34:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:34:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:34:34 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:34:50 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:35:07 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:35:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:35:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:43:00 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "WARNING",
+        "title": "NVR-12 HDD Detection Unavailable",
+        "description": "Storage telemetry unavailable",
+        "time": "14-09-2026 05:45:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 05:45:06 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: NVR-12 HDD Detection Unavailable",
+        "description": "HDD telemetry is available again.",
+        "time": "14-09-2026 05:45:11 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "WARNING",
+        "title": "Logistic Dept NVR Memory Warning",
+        "description": "Memory usage is 96.5% (warning threshold 90%).",
+        "time": "14-09-2026 06:08:46 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: Logistic Dept NVR Memory Warning",
+        "description": "Memory usage is 59.3% (warning threshold 90%).",
+        "time": "14-09-2026 06:08:57 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "14-09-2026 06:44:56 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 06:45:44 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Offline",
+        "time": "14-09-2026 06:47:49 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Recovered",
+        "time": "14-09-2026 06:49:03 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Offline",
+        "time": "14-09-2026 06:50:33 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Offline",
+        "time": "14-09-2026 06:55:06 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "14-09-2026 06:56:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "14-09-2026 06:57:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "14-09-2026 06:57:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:25 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "14-09-2026 06:57:25 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "14-09-2026 06:57:26 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:27 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "14-09-2026 06:57:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "14-09-2026 06:57:28 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "14-09-2026 06:57:29 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "14-09-2026 06:58:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "14-09-2026 06:58:46 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "14-09-2026 06:58:46 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR HDD Failure",
+        "description": "HDD failure/storage issue has remained continuously detected for at least 5 minutes. HDD telemetry is unavailable. Reason: Storage telemetry unavailable",
+        "time": "14-09-2026 07:10:08 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: Inbound Dept NVR HDD Failure",
+        "description": "HDD/storage status on Inbound Dept NVR has returned to a healthy state after a confirmed HDD failure.",
+        "time": "14-09-2026 07:18:09 PM"
+    },
+    {
+        "camera": "IN     F8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.214",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:11 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:14 PM"
+    },
+    {
+        "camera": "IN    D5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.216",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:17 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:21 PM"
+    },
+    {
+        "camera": "IN   D6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.221",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:24 PM"
+    },
+    {
+        "camera": "IN     E7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.226",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:27 PM"
+    },
+    {
+        "camera": "IN     F 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.218",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:30 PM"
+    },
+    {
+        "camera": "IN     F6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.222",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:33 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:37 PM"
+    },
+    {
+        "camera": "IN     E 8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.213",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:51 PM"
+    },
+    {
+        "camera": "IN    G5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.215",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:55 PM"
+    },
+    {
+        "camera": "IN    E5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.217",
+        "status": "Offline",
+        "time": "14-09-2026 07:21:58 PM"
+    },
+    {
+        "camera": "IN     F5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.219",
+        "status": "Offline",
+        "time": "14-09-2026 07:22:01 PM"
+    },
+    {
+        "camera": "IN     G6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.220",
+        "status": "Offline",
+        "time": "14-09-2026 07:22:04 PM"
     },
     {
         "camera": "IN     E 8",
         "nvr": "NVR-12",
         "ip": "192.168.1.213",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:36 PM"
+        "time": "14-09-2026 07:22:50 PM"
     },
     {
         "camera": "IN    G5",
         "nvr": "NVR-12",
         "ip": "192.168.1.215",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:41 PM"
+        "time": "14-09-2026 07:22:53 PM"
     },
     {
         "camera": "IN    E5",
         "nvr": "NVR-12",
         "ip": "192.168.1.217",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:45 PM"
+        "time": "14-09-2026 07:22:56 PM"
     },
     {
         "camera": "IN     F5",
         "nvr": "NVR-12",
         "ip": "192.168.1.219",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:49 PM"
+        "time": "14-09-2026 07:23:00 PM"
     },
     {
         "camera": "IN     G6",
         "nvr": "NVR-12",
         "ip": "192.168.1.220",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:52 PM"
+        "time": "14-09-2026 07:23:03 PM"
     },
     {
         "camera": "IN     F8",
         "nvr": "NVR-12",
         "ip": "192.168.1.214",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:55 PM"
+        "time": "14-09-2026 07:23:06 PM"
     },
     {
         "camera": "IN   D 7",
         "nvr": "NVR-12",
         "ip": "192.168.1.223",
         "status": "Recovered",
-        "time": "12-09-2026 02:21:59 PM"
+        "time": "14-09-2026 07:23:09 PM"
     },
     {
         "camera": "IN    D5",
         "nvr": "NVR-12",
         "ip": "192.168.1.216",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:03 PM"
-    },
-    {
-        "camera": "IN   E6",
-        "nvr": "NVR-12",
-        "ip": "192.168.1.224",
-        "status": "Recovered",
-        "time": "12-09-2026 02:22:06 PM"
+        "time": "14-09-2026 07:23:12 PM"
     },
     {
         "camera": "IN   D6",
         "nvr": "NVR-12",
         "ip": "192.168.1.221",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:09 PM"
+        "time": "14-09-2026 07:23:15 PM"
     },
     {
         "camera": "IN     E7",
         "nvr": "NVR-12",
         "ip": "192.168.1.226",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:13 PM"
+        "time": "14-09-2026 07:23:19 PM"
     },
     {
         "camera": "IN     F 7",
         "nvr": "NVR-12",
         "ip": "192.168.1.218",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:16 PM"
+        "time": "14-09-2026 07:23:22 PM"
     },
     {
         "camera": "IN     F6",
         "nvr": "NVR-12",
         "ip": "192.168.1.222",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:20 PM"
+        "time": "14-09-2026 07:23:25 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "14-09-2026 07:23:41 PM"
     },
     {
         "camera": "IN     G7",
         "nvr": "NVR-12",
         "ip": "192.168.1.225",
         "status": "Recovered",
-        "time": "12-09-2026 02:22:23 PM"
+        "time": "14-09-2026 07:23:44 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR HDD Failure",
+        "description": "HDD failure/storage issue has remained continuously detected for at least 5 minutes. 1 HDD(s) report a non-healthy status. Detected: HDD 1: notexist.",
+        "time": "14-09-2026 07:24:37 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: Inbound Dept NVR HDD Failure",
+        "description": "HDD/storage status on Inbound Dept NVR has returned to a healthy state after a confirmed HDD failure.",
+        "time": "14-09-2026 07:37:20 PM"
+    },
+    {
+        "type": "NVR Health",
+        "severity": "CRITICAL",
+        "title": "Inbound Dept NVR HDD Failure",
+        "description": "HDD failure/storage issue has remained continuously detected for at least 5 minutes. 1 HDD(s) report a non-healthy status. Detected: HDD 1: idle.",
+        "time": "14-09-2026 08:12:30 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: Inbound Dept NVR HDD Failure",
+        "description": "HDD/storage status on Inbound Dept NVR has returned to a healthy state after a confirmed HDD failure.",
+        "time": "14-09-2026 08:30:06 PM"
+    },
+    {
+        "camera": "IPCamera 09",
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.250",
+        "status": "Offline",
+        "time": "14-09-2026 09:14:40 PM"
+    },
+    {
+        "camera": "Camera 01",
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.102",
+        "status": "Recovered",
+        "time": "14-09-2026 09:22:21 PM"
+    },
+    {
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN    L1",
+        "description": "NVR : NVR-10\nCamera : IN    L1\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-1 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 3m 43s is confirmed for CH-1, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:10 PM"
+    },
+    {
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN    N4",
+        "description": "NVR : NVR-10\nCamera : IN    N4\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-2 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-2, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:13 PM"
+    },
+    {
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   L2",
+        "description": "NVR : NVR-10\nCamera : IN   L2\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-3 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 40s is confirmed for CH-3, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:17 PM"
     },
     {
         "type": "RECORDING LOSS",
         "severity": "CRITICAL",
         "title": "Recording Loss - Camera 01",
-        "description": "NVR : NVR-6\nCamera : Camera 01\nIP : 192.168.1.8\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-13 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 1m 2s is confirmed for CH-13, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:37:46 PM"
+        "description": "NVR : NVR-10\nCamera : Camera 01\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-4 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-4, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:20 PM"
     },
     {
         "type": "RECORDING LOSS",
         "severity": "CRITICAL",
-        "title": "Recording Loss - IN  C2",
-        "description": "NVR : NVR-6\nCamera : IN  C2\nIP : 192.168.1.8\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-8 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 1m 1s is confirmed for CH-8, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:43:04 PM"
+        "title": "Recording Loss - IN   M3",
+        "description": "NVR : NVR-10\nCamera : IN   M3\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-5 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-5, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:24 PM"
     },
     {
         "type": "RECORDING LOSS",
         "severity": "CRITICAL",
-        "title": "Recording Loss - IN  B1",
-        "description": "NVR : NVR-6\nCamera : IN  B1\nIP : 192.168.1.8\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-1 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 1m 8s is confirmed for CH-1, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
-        "time": "12-09-2026 02:46:18 PM"
+        "title": "Recording Loss - IN   M2",
+        "description": "NVR : NVR-10\nCamera : IN   M2\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-6 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 42s is confirmed for CH-6, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:27 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:00 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:07 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:14 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:21 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.1% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:28 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:35 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:42 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:48 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.3% (warning threshold 80%).",
-        "time": "12-09-2026 02:48:55 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:49:47 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:49:52 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:00 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:07 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:13 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:22 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:31 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:40 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:47 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:50:53 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:00 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:06 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:12 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:18 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:26 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:33 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:39 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:49 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:51:56 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:03 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.2% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:09 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:15 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:21 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:28 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:35 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:41 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:48 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:52:55 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:00 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:06 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:13 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:19 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:26 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:32 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:38 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.3% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:43 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:50 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:53:56 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:02 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:08 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:15 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:21 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:28 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:34 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:41 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:47 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:53 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:54:59 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.3% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:05 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:12 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.6% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:19 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:25 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:32 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:37 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:43 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:50 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.0% (warning threshold 80%).",
-        "time": "12-09-2026 02:55:55 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:01 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:08 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:13 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:20 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:26 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:33 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.9% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:39 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:45 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:56:52 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 88.1% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:00 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:09 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 86.5% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:14 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:21 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.4% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:27 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:32 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:39 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:45 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:51 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:57:58 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:03 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:09 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:15 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:21 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:27 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:34 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.7% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:40 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:45 PM"
-    },
-    {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 87.8% (warning threshold 80%).",
-        "time": "12-09-2026 02:58:52 PM"
-    },
-    {
-        "type": "NVR Health",
+        "type": "RECORDING LOSS",
         "severity": "CRITICAL",
-        "title": "NVR-5 Offline",
-        "description": "NVR-5 at 192.168.1.7:84 is unreachable. All HTTP/ISAPI health checks failed.",
-        "time": "12-09-2026 03:19:49 PM"
+        "title": "Recording Loss - IN   O1",
+        "description": "NVR : NVR-10\nCamera : IN   O1\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-7 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 40s is confirmed for CH-7, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:31 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.0% (warning threshold 80%).",
-        "time": "12-09-2026 03:21:22 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   L4",
+        "description": "NVR : NVR-10\nCamera : IN   L4\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-8 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-8, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:34 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.0% (warning threshold 80%).",
-        "time": "12-09-2026 03:21:27 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN    O4",
+        "description": "NVR : NVR-10\nCamera : IN    O4\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-9 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 44s is confirmed for CH-9, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:38 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:21:33 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   M1",
+        "description": "NVR : NVR-10\nCamera : IN   M1\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-10 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 48s is confirmed for CH-10, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:44 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.0% (warning threshold 80%).",
-        "time": "12-09-2026 03:21:41 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   M4",
+        "description": "NVR : NVR-10\nCamera : IN   M4\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-11 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-11, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:47 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.0% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:00 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   N3",
+        "description": "NVR : NVR-10\nCamera : IN   N3\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-12 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-12, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:51 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.2% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:06 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - Camera 01",
+        "description": "NVR : NVR-10\nCamera : Camera 01\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-13 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-13, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:54 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.2% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:12 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN    N1",
+        "description": "NVR : NVR-10\nCamera : IN    N1\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-14 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 43s is confirmed for CH-14, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:11:58 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.2% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:18 PM"
+        "type": "RECORDING LOSS",
+        "severity": "CRITICAL",
+        "title": "Recording Loss - IN   O3",
+        "description": "NVR : NVR-10\nCamera : IN   O3\nIP : 192.168.1.12\nRecording Missing\nReason : DETECTED REASON: NO HARDWARE/CONFIGURATION FAULT CURRENTLY PROVEN\nEvidence: NVR reachable: YES; CH-15 enabled: None; Camera online: True; Video detect state: connect; Storage status: ONLINE; Storage used: 100.0%.\nA recording gap of 2m 41s is confirmed for CH-15, but the current NVR diagnostics do not expose a direct root cause. Most consistent with a temporary recording/indexing interruption; exact historical cause cannot be proven from the current ISAPI state.",
+        "time": "15-09-2026 01:12:01 PM"
     },
     {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:24 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.2% (warning threshold 90%).",
+        "time": "15-09-2026 01:58:16 PM"
     },
     {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:30 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.5% (warning threshold 90%).",
+        "time": "15-09-2026 01:59:16 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:38 PM"
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 89.9% (warning threshold 90%).",
+        "time": "15-09-2026 01:59:25 PM"
     },
     {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:46 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.9% (warning threshold 90%).",
+        "time": "15-09-2026 01:59:55 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:22:53 PM"
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 78.8% (warning threshold 90%).",
+        "time": "15-09-2026 02:00:24 PM"
     },
     {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:00 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.7% (warning threshold 90%).",
+        "time": "15-09-2026 03:29:39 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:05 PM"
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 89.9% (warning threshold 90%).",
+        "time": "15-09-2026 03:30:14 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:11 PM"
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 03:36:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:17 PM"
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:22 PM"
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 03:36:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:28 PM"
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 03:36:51 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.4% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:34 PM"
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:51 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.4% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:41 PM"
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:52 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 80.5% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:47 PM"
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:52 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:53 PM"
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:52 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:23:58 PM"
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:36:53 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:05 PM"
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 03:36:53 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:11 PM"
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 03:36:53 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:17 PM"
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 03:36:54 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:23 PM"
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 03:37:08 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:30 PM"
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:09 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:37 PM"
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:09 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.5% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:43 PM"
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:09 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:49 PM"
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:09 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.3% (warning threshold 80%).",
-        "time": "12-09-2026 03:24:55 PM"
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 03:37:10 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:01 PM"
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 03:37:10 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:06 PM"
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 03:37:10 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:13 PM"
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:11 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:18 PM"
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 03:37:12 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:24 PM"
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 03:37:12 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:30 PM"
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 03:37:12 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:36 PM"
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:01:47 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 81.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:42 PM"
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:01:48 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 82.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:48 PM"
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:01:48 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:25:54 PM"
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:01:48 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:00 PM"
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:48 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:06 PM"
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:49 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:12 PM"
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:49 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:18 PM"
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:23 PM"
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:29 PM"
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:01:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:35 PM"
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:01:50 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:40 PM"
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:01:51 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:47 PM"
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:05:35 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 85.1% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:52 PM"
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:36 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 83.8% (warning threshold 80%).",
-        "time": "12-09-2026 03:26:58 PM"
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:37 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.5% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:04 PM"
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:05:37 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:11 PM"
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:37 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.4% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:17 PM"
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:05:38 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.4% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:23 PM"
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:38 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:28 PM"
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:38 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:35 PM"
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:05:39 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:41 PM"
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:05:39 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:48 PM"
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:05:40 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:27:54 PM"
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:05:40 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:00 PM"
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:20 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:06 PM"
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:20 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:12 PM"
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:20 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:18 PM"
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:21 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.6% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:24 PM"
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:09:21 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:30 PM"
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:09:22 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:36 PM"
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:09:22 PM"
     },
     {
-        "type": "NVR Health",
-        "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.9% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:42 PM"
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:09:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:09:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:09:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:24 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:09:38 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:38 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:09:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:09:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:09:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:09:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:09:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:09:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:51 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:12:51 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:12:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:53 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:12:53 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:12:54 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:12:54 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:12:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:12:55 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:13:09 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:13:10 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:10 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:10 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:11 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:11 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:11 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:13:12 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:13:12 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:13:12 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:13:13 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:13:13 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:20:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:25:16 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:25:16 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:25:16 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:25:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:25:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:25:17 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:25:18 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:25:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:25:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:25:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:25:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:34 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:39 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:40 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:41 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 0,
+        "time": "15-09-2026 05:27:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:29:42 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:29:43 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:29:43 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:29:43 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:29:43 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:29:44 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:29:44 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:29:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:29:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:29:45 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:29:46 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:58:59 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:59:00 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:59:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:01 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:03 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:59:03 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:59:04 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:59:04 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 8,
+        "time": "15-09-2026 05:59:18 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2C Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:59:19 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory H , I, J & K location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:20 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:20 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "15-09-2026 05:59:20 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-10",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:21 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-11",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:21 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-9",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:21 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "15-09-2026 05:59:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 05:59:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Inbound & Cold Room Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 23,
+        "time": "15-09-2026 05:59:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "SRN & Other Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 29,
+        "time": "15-09-2026 05:59:23 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 06:04:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 06:04:52 PM"
+    },
+    {
+        "camera": "IN    D5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.216",
+        "status": "Recovered",
+        "time": "15-09-2026 06:06:12 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "15-09-2026 06:06:15 PM"
     },
     {
+        "camera": "IN   D6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.221",
+        "status": "Recovered",
+        "time": "15-09-2026 06:06:18 PM"
+    },
+    {
+        "camera": "IN     F 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.218",
+        "status": "Recovered",
+        "time": "15-09-2026 06:06:21 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Recovered",
+        "time": "15-09-2026 06:06:24 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Recovered",
+        "time": "15-09-2026 06:08:43 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Recovered",
+        "time": "15-09-2026 06:12:06 PM"
+    },
+    {
+        "camera": "IN     E7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.226",
+        "status": "Recovered",
+        "time": "15-09-2026 06:14:27 PM"
+    },
+    {
+        "camera": "IN     F 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.218",
+        "status": "Recovered",
+        "time": "15-09-2026 06:14:30 PM"
+    },
+    {
+        "camera": "IN     F6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.222",
+        "status": "Recovered",
+        "time": "15-09-2026 06:14:34 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Recovered",
+        "time": "15-09-2026 06:14:37 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 06:16:50 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 06:17:36 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Offline",
+        "time": "15-09-2026 06:18:47 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "15-09-2026 06:19:38 PM"
+    },
+    {
+        "camera": "IN     E 8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.213",
+        "status": "Recovered",
+        "time": "15-09-2026 06:20:52 PM"
+    },
+    {
+        "camera": "IN    G5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.215",
+        "status": "Recovered",
+        "time": "15-09-2026 06:20:57 PM"
+    },
+    {
+        "camera": "IN    E5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.217",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:01 PM"
+    },
+    {
+        "camera": "IN     F5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.219",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:06 PM"
+    },
+    {
+        "camera": "IN     G6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.220",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:10 PM"
+    },
+    {
+        "camera": "IN     F8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.214",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:14 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:17 PM"
+    },
+    {
+        "camera": "IN    D5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.216",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:20 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:24 PM"
+    },
+    {
+        "camera": "IN   D6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.221",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:28 PM"
+    },
+    {
+        "camera": "IN     E7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.226",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:32 PM"
+    },
+    {
+        "camera": "IN     F 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.218",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:35 PM"
+    },
+    {
+        "camera": "IN     F6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.222",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:38 PM"
+    },
+    {
+        "camera": "IN     G7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.225",
+        "status": "Recovered",
+        "time": "15-09-2026 06:21:41 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Offline",
+        "time": "15-09-2026 06:43:02 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Recovered",
+        "time": "15-09-2026 06:43:18 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:07:08 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:08:24 PM"
+    },
+    {
+        "camera": "IN    G5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.215",
+        "status": "Recovered",
+        "time": "15-09-2026 07:14:12 PM"
+    },
+    {
+        "camera": "IN   E6",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.224",
+        "status": "Recovered",
+        "time": "15-09-2026 07:14:15 PM"
+    },
+    {
+        "camera": "IN     F 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.218",
+        "status": "Recovered",
+        "time": "15-09-2026 07:14:18 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:27:52 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:28:22 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:34:05 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "15-09-2026 07:34:35 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Offline",
+        "time": "15-09-2026 07:48:38 PM"
+    },
+    {
+        "camera": "IN   D 7",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.223",
+        "status": "Recovered",
+        "time": "15-09-2026 07:49:04 PM"
+    },
+    {
+        "camera": "IN    G5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.215",
+        "status": "Offline",
+        "time": "15-09-2026 07:50:39 PM"
+    },
+    {
+        "camera": "IN    G5",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.215",
+        "status": "Recovered",
+        "time": "15-09-2026 07:51:41 PM"
+    },
+    {
+        "camera": "IN     F8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.214",
+        "status": "Offline",
+        "time": "15-09-2026 07:54:04 PM"
+    },
+    {
+        "camera": "IN     F8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.214",
+        "status": "Recovered",
+        "time": "15-09-2026 07:54:29 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 16,
+        "time": "16-09-2026 02:17:57 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "B2B Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 16,
+        "time": "16-09-2026 02:18:50 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Offline",
+        "affected_cameras": 14,
+        "time": "16-09-2026 05:29:02 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "NVR-12",
+        "status": "Recovered",
+        "affected_cameras": 14,
+        "time": "16-09-2026 05:30:03 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Offline",
+        "affected_cameras": 15,
+        "time": "16-09-2026 07:08:08 PM"
+    },
+    {
+        "type": "NVR",
+        "nvr": "Logistic Dept NVR",
+        "status": "Recovered",
+        "affected_cameras": 15,
+        "time": "16-09-2026 07:09:14 PM"
+    },
+    {
+        "type": "IP CONFLICT",
+        "severity": "CRITICAL",
+        "title": "Duplicate IP - 192.168.1.200",
+        "description": "Inventory B, C & D location Dept NVR / Camera 01 / 192.168.1.200 | NVR-11 / Camera 01 / 192.168.1.200",
+        "time": "16-09-2026 10:34:58 PM"
+    },
+    {
+        "camera": "IPCamera 01",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.250",
+        "status": "Offline",
+        "time": "17-09-2026 02:31:19 PM"
+    },
+    {
+        "camera": "IPCamera 01",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.213",
+        "status": "Recovered",
+        "time": "17-09-2026 02:31:46 PM"
+    },
+    {
+        "camera": "IPCamera 01",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.250",
+        "status": "Offline",
+        "time": "17-09-2026 02:49:41 PM"
+    },
+    {
+        "camera": "IN     E 8",
+        "nvr": "NVR-12",
+        "ip": "192.168.1.213",
+        "status": "Recovered",
+        "time": "17-09-2026 02:50:17 PM"
+    },
+    {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.7% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:48 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.0% (warning threshold 90%).",
+        "time": "17-09-2026 03:39:29 PM"
     },
     {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 89.7% (warning threshold 90%).",
+        "time": "17-09-2026 03:40:20 PM"
+    },
+    {
         "type": "NVR Health",
         "severity": "WARNING",
-        "title": "NVR-2 Memory Warning",
-        "description": "Memory usage is 84.8% (warning threshold 80%).",
-        "time": "12-09-2026 03:28:54 PM"
+        "title": "B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 90.6% (warning threshold 90%).",
+        "time": "17-09-2026 03:40:39 PM"
+    },
+    {
+        "type": "NVR Recovery",
+        "severity": "INFO",
+        "title": "Recovered: B2C Dept NVR Memory Warning",
+        "description": "Memory usage is 79.3% (warning threshold 90%).",
+        "time": "17-09-2026 03:41:24 PM"
     }
 ]

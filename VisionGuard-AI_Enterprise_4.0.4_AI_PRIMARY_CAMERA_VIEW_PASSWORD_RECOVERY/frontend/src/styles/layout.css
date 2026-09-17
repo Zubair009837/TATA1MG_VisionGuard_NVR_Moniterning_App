@@ -296,16 +296,3 @@ body{
     }
 }
 
-/* ===========================================================
-   PROFESSIONAL LIGHT WORKSPACE
-   =========================================================== */
-.layout{background:#f4f7fb;min-height:100vh}.content{margin-left:270px;width:calc(100% - 270px);background:#f4f7fb;min-height:100vh}.main{background:#f4f7fb;min-height:calc(100vh - 76px);padding:0;overflow-x:hidden}
-@media(max-width:992px){.content{margin-left:0;width:100%}.main{min-height:calc(100vh - 76px)}}
-
-/* ===========================================================
-   CONSISTENT PROFESSIONAL PAGE CANVAS
-   =========================================================== */
-.main {
-  background: #f4f7fb;
-  color: #0f172a;
-}

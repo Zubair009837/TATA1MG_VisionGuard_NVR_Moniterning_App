@@ -1020,3 +1020,131 @@
 
 /* Dashboard professional light surface */
 .vg-dashboard{background:#f4f7fb!important;color:#0f172a!important;padding:24px 28px 40px}.vg-hero{background:linear-gradient(135deg,#ffffff,#f7faff)!important;border:1px solid #dbe6f3!important;box-shadow:0 10px 30px rgba(15,23,42,.07)!important}.vg-main-title{color:#0f172a!important}.vg-subtitle{color:#64748b!important}.vg-title-highlight{color:#2563eb!important}.vg-live-label{color:#15803d!important}.vg-system-alert{background:#fff!important;border:1px solid #fecaca!important}.vg-system-alert strong{color:#991b1b!important}.vg-system-alert span{color:#64748b!important}
+
+
+
+/* ==========================================================
+
+   SECURITY INTELLIGENCE - SIZE ADJUSTMENT
+
+   ========================================================== */
+
+
+
+.vg-hero {
+
+  height: 320px !important;
+
+  min-height: 320px !important;
+
+}
+
+
+
+.vg-orbit-area {
+
+  width: 280px !important;
+
+  height: 280px !important;
+
+}
+
+
+
+.vg-orbit {
+
+  width: 280px !important;
+
+  height: 280px !important;
+
+}
+
+
+
+.vg-core {
+
+  width: 110px !important;
+
+  height: 110px !important;
+
+}
+
+
+
+
+/* ==========================================================
+
+   SECURITY INTELLIGENCE - LARGE DASHBOARD VIEW
+
+   ========================================================== */
+
+
+
+.vg-hero {
+
+  height: 450px !important;
+
+  min-height: 450px !important;
+
+}
+
+
+
+/* Larger central intelligence visualization */
+
+.vg-orbit-area {
+
+  width: 360px !important;
+
+  height: 360px !important;
+
+}
+
+
+
+.vg-orbit {
+
+  width: 360px !important;
+
+  height: 360px !important;
+
+}
+
+
+
+.vg-core {
+
+  width: 125px !important;
+
+  height: 125px !important;
+
+}
+
+
+
+/* Keep Live Alert Feed compact - approximately 2 alerts */
+
+.vg-alert-feed,
+
+.vg-live-alert-feed {
+
+  max-height: 150px !important;
+
+  overflow: hidden !important;
+
+}
+
+
+
+/* Don't let individual alerts become too tall */
+
+.vg-alert-feed > *,
+
+.vg-live-alert-feed > * {
+
+  max-height: 70px !important;
+
+}
+
+
+

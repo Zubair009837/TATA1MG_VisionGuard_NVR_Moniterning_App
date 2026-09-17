@@ -29,7 +29,23 @@ def check_identity(camera):
 
     saved = registry[key]
 
+    print(
+        f"[IDENTITY CHECK] {camera['nvr']} | "
+        f"{camera['name']} | "
+        f"OLD IP={saved.get('ip')} | "
+        f"CURRENT IP={camera.get('ip')}"
+    )
+
     alerts = []
+
+    # IP Address Check
+    saved_ip = str(saved.get("ip") or "").strip()
+    current_ip = str(camera.get("ip") or "").strip()
+
+    if saved_ip and current_ip and saved_ip != current_ip:
+        alerts.append(
+            f"IP Address Changed : {saved_ip} -> {current_ip}"
+        )
 
     # Serial Number Check
     if saved.get("serial") != camera.get("serial"):
@@ -76,6 +92,8 @@ def check_identity(camera):
             camera=camera["name"],
             nvr=camera["nvr"],
             ip=camera["ip"],
+            old_ip=saved_ip,
+            new_ip=current_ip,
             issues="<br>".join(alerts),
             event_time=event_time
         )

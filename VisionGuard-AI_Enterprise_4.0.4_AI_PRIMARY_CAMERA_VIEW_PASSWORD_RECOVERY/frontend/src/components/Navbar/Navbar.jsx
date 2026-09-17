@@ -1019,7 +1019,7 @@ function Navbar({ time }) {
             <div className="profile-info">
 
               <strong>
-                {user?.username || "User"}
+                ZUBAIR KHAN
               </strong>
 
 

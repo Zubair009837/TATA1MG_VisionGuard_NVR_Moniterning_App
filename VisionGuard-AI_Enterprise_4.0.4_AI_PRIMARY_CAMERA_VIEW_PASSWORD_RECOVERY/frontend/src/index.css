@@ -168,3 +168,306 @@ button, input, select, textarea { font-size: 15px; }
 .main > .container-fluid h1 {
   color:#0f172a !important;
 }
+
+
+
+/* ===== FINAL TOP GAP FIX ===== */
+
+.main {
+
+  padding-top: 0 !important;
+
+  margin-top: 0 !important;
+
+}
+
+
+
+.main > *:first-child {
+
+  margin-top: 0 !important;
+
+}
+
+
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .diag-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  margin-top: 0 !important;
+
+  padding-top: 10px !important;
+
+}
+
+
+
+
+/* Slightly lower content */
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .diag-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  padding-top: 16px !important;
+
+}
+
+
+
+
+/* Final small spacing adjustment */
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  padding-top: 20px !important;
+
+}
+
+
+
+
+/* Move page content slightly further down */
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  padding-top: 30px !important;
+
+}
+
+
+
+
+/* Final small spacing adjustment */
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  padding-top: 20px !important;
+
+}
+
+
+
+
+/* Move page content slightly further down */
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  padding-top: 30px !important;
+
+}
+
+
+
+
+/* ===== FINAL TOP GAP FIX ===== */
+
+.main {
+
+  padding-top: 0 !important;
+
+  margin-top: 0 !important;
+
+}
+
+
+
+.main > *:first-child {
+
+  margin-top: 0 !important;
+
+}
+
+
+
+.main > .vg-analytics-page,
+
+.main > .vg-movement-page,
+
+.main > .vg-cameras-page,
+
+.main > .vg-nvr-command-page,
+
+.main > .diag-page,
+
+.main > .vg-floor-page,
+
+.main > .health-page,
+
+.main > .vg-live-page,
+
+.main > .vg-settings-page,
+
+.main > .vg-page,
+
+.main > .container-fluid,
+
+.main > .storage-page {
+
+  margin-top: 0 !important;
+
+  padding-top: 10px !important;
+
+}
+
+
+
+
+/* ===== SMALL TOP SPACING ===== */
+
+.main {
+
+  padding-top: 0 !important;
+
+  margin-top: 5px !important;
+
+}
+
+
+
+.main > *:first-child {
+
+  margin-top: 5px !important;
+
+}
+
+
+
+
+/* ===== FINAL TOP SPACING 6PX ===== */
+
+.main {
+
+  margin-top: 6px !important;
+
+}
+
+
+
+.main > *:first-child {
+
+  margin-top: 6px !important;
+
+}
+

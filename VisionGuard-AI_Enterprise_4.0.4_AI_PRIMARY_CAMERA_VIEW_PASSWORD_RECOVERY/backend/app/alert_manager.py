@@ -6,6 +6,7 @@ from collections import defaultdict
 
 from .config import (
     ALERT_DELAY_SECONDS,
+    NVR_OFFLINE_ALERT_DELAY_SECONDS,
     ENABLE_DUPLICATE_PROTECTION
 )
 
@@ -38,7 +39,51 @@ nvr_offline_since = {}
 
 nvr_alert_sent = {}
 
+# Latest known camera inventory for every NVR.
+#
+# Structure:
+# {
+#     "NVR-1": {
+#         "1": {...camera data...},
+#         "2": {...camera data...}
+#     }
+# }
+#
 nvr_camera_cache = defaultdict(dict)
+
+
+# ==========================================================
+# NVR INCIDENT CAMERA SNAPSHOT
+# ==========================================================
+#
+# When an NVR goes OFFLINE, we freeze the camera list
+# belonging to that incident.
+#
+# The exact same list is then used for the NVR RECOVERY mail.
+#
+# This prevents:
+#
+#     Cameras Restored: 0
+#
+# when the NVR recovery event itself does not contain
+# camera inventory.
+#
+nvr_incident_cameras = {}
+
+
+# ==========================================================
+# NVR GROUP RECOVERY SUPPRESSION
+# ==========================================================
+#
+# When NVR recovery happens, individual cameras may also
+# report ONLINE one by one.
+#
+# We suppress those individual recovery mails because the
+# NVR recovery mail already contains the complete camera list.
+#
+NVR_GROUP_RECOVERY_SUPPRESS_SECONDS = 60
+
+nvr_group_recovery_until = {}
 
 
 # ==========================================================
@@ -92,13 +137,22 @@ def save_history(
     history.append({
 
         "camera":
-            camera.get("name", ""),
+            camera.get(
+                "name",
+                ""
+            ),
 
         "nvr":
-            camera.get("nvr", ""),
+            camera.get(
+                "nvr",
+                ""
+            ),
 
         "ip":
-            camera.get("ip", ""),
+            camera.get(
+                "ip",
+                ""
+            ),
 
         "status":
             status,
@@ -205,6 +259,13 @@ def register_nvr_camera(
     camera
 ):
 
+    if not isinstance(
+        camera,
+        dict
+    ):
+
+        return
+
     nvr = camera.get(
         "nvr",
         ""
@@ -221,6 +282,8 @@ def register_nvr_camera(
 
         return
 
+    # Store a copy so later mutations of the original
+    # camera dictionary do not alter our incident data.
     nvr_camera_cache[nvr][
         camera_id
     ] = dict(camera)
@@ -243,26 +306,73 @@ def get_nvr_cameras(
 
 
 # ==========================================================
+# Build Camera Snapshot
+# ==========================================================
+#
+# Select the best available inventory:
+#
+# 1. Camera list supplied by caller
+# 2. Cached NVR camera inventory
+#
+# This function always returns a new list of dictionaries.
+#
+# ==========================================================
+
+def build_nvr_camera_snapshot(
+    nvr,
+    cameras=None
+):
+
+    supplied_cameras = []
+
+    if cameras:
+
+        supplied_cameras = [
+            dict(camera)
+            for camera in cameras
+            if isinstance(
+                camera,
+                dict
+            )
+        ]
+
+    if supplied_cameras:
+
+        return supplied_cameras
+
+    cached_cameras = [
+        dict(camera)
+        for camera in get_nvr_cameras(nvr)
+        if isinstance(
+            camera,
+            dict
+        )
+    ]
+
+    return cached_cameras
+
+
+# ==========================================================
 # PROCESS NVR
 # ==========================================================
 #
-# THIS IS THE MAIN NVR ALERT FUNCTION.
+# Main NVR alert function.
 #
-# crud.py should call:
+# crud.py / monitoring code should call:
 #
-# process_nvr(
-#     nvr,
-#     "Offline",
-#     cameras
-# )
+#     process_nvr(
+#         nvr,
+#         "Offline",
+#       ear
+#     )
 #
-# or
+# or:
 #
-# process_nvr(
-#     nvr,
-#     "Online",
-#     cameras
-# )
+#     process_nvr(
+#         nvr,
+#         "Online",
+#         cameras
+#     )
 #
 # ==========================================================
 
@@ -273,13 +383,26 @@ def process_nvr(
 ):
 
     if not nvr:
-
         return
 
-    # ------------------------------------------------------
-    # Register supplied cameras
-    # ------------------------------------------------------
+    # ======================================================
+    # NORMALIZE STATUS
+    # ======================================================
 
+    normalized_status = str(
+        status or ""
+    ).strip().lower()
+
+    # ======================================================
+    # REGISTER CURRENT CAMERA INVENTORY
+    # ======================================================
+    #
+    # Even when NVR is healthy, we continuously cache its
+    # camera inventory.
+    #
+    # Therefore, when the NVR later goes offline, we already
+    # know which cameras belong to it.
+    #
     if cameras:
 
         for camera in cameras:
@@ -288,136 +411,253 @@ def process_nvr(
                 camera
             )
 
-    # ------------------------------------------------------
-    # Use cached inventory if no list supplied
-    # ------------------------------------------------------
+    # ======================================================
+    # BUILD CURRENT BEST INVENTORY
+    # ======================================================
 
-    affected_cameras = (
-        cameras
-        if cameras is not None
-        else get_nvr_cameras(nvr)
-    )
-
-    affected_cameras = list(
-        affected_cameras
+    current_cameras = (
+        build_nvr_camera_snapshot(
+            nvr,
+            cameras
+        )
     )
 
     # ======================================================
     # NVR OFFLINE
     # ======================================================
 
-    if status == "Offline":
+    if normalized_status == "offline":
 
         # --------------------------------------------------
-        # First detection
+        # FIRST OFFLINE DETECTION
         # --------------------------------------------------
-
-        if nvr not in nvr_status:
+        #
+        # IMPORTANT:
+        #
+        # We capture the camera list IMMEDIATELY.
+        #
+        # We do NOT wait for ALERT_DELAY_SECONDS before
+        # saving the camera snapshot.
+        #
+        # This is the key fix for the "0 cameras" problem.
+        #
+        if nvr_status.get(nvr) != "Offline":
 
             nvr_status[nvr] = "Offline"
 
             nvr_offline_since[nvr] = time.time()
 
+            # Freeze the camera inventory for this incident.
+            #
+            # Priority:
+            # 1. Current camera snapshot
+            # 2. Last-known cached NVR camera inventory
+            #
+            # This ensures that when the NVR is offline and
+            # the live camera list cannot be fetched, the
+            # last-known cameras are still shown as affected.
+
+            incident_cameras = (
+                current_cameras
+                or get_nvr_cameras(nvr)
+                or []
+            )
+
+            nvr_incident_cameras[nvr] = [
+                dict(camera)
+                for camera in incident_cameras
+                if isinstance(camera, dict)
+            ]
+
             print(
                 f"🔴 NVR OFFLINE DETECTED | "
                 f"{nvr} | "
-                f"Cameras: {len(affected_cameras)}"
+                f"Cameras Captured: "
+                f"{len(nvr_incident_cameras[nvr])}"
             )
 
             return
 
         # --------------------------------------------------
-        # Already offline
+        # NVR ALREADY OFFLINE
         # --------------------------------------------------
 
-        if nvr_status[nvr] == "Offline":
-
-            elapsed = (
+        elapsed = (
+            time.time()
+            -
+            nvr_offline_since.get(
+                nvr,
                 time.time()
-                -
-                nvr_offline_since.get(
-                    nvr,
-                    time.time()
-                )
             )
+        )
 
-            # ----------------------------------------------
-            # Alert delay
-            # ----------------------------------------------
+        # --------------------------------------------------
+        # WAIT FOR ALERT DELAY
+        # --------------------------------------------------
 
-            if elapsed < ALERT_DELAY_SECONDS:
-
-                return
-
-            # ----------------------------------------------
-            # Duplicate protection
-            # ----------------------------------------------
-
-            if (
-                ENABLE_DUPLICATE_PROTECTION
-                and
-                nvr_alert_sent.get(nvr)
-            ):
-
-                return
-
-            # ----------------------------------------------
-            # ONE NVR EMAIL
-            # ----------------------------------------------
-
-            success = send_nvr_offline_email(
-
-                nvr=nvr,
-
-                cameras=affected_cameras,
-
-                event_time=current_time()
-
-            )
-
-            if success:
-
-                save_nvr_history(
-
-                    nvr,
-
-                    "Offline",
-
-                    len(affected_cameras)
-
-                )
-
-                nvr_alert_sent[nvr] = True
-
-                print(
-                    f"📧 NVR OFFLINE MAIL SENT | "
-                    f"{nvr} | "
-                    f"{len(affected_cameras)} cameras"
-                )
+        if elapsed < NVR_OFFLINE_ALERT_DELAY_SECONDS:
 
             return
+
+        # --------------------------------------------------
+        # DUPLICATE PROTECTION
+        # --------------------------------------------------
+
+        if (
+            ENABLE_DUPLICATE_PROTECTION
+            and
+            nvr_alert_sent.get(
+                nvr,
+                False
+            )
+        ):
+
+            return
+
+        # --------------------------------------------------
+        # RECOVER ORIGINAL INCIDENT SNAPSHOT
+        # --------------------------------------------------
+        #
+        # IMPORTANT:
+        #
+        # Do NOT replace the incident list with the latest
+        # camera event.
+        #
+        # The NVR incident list captured at outage time is
+        # authoritative.
+        #
+
+        incident_cameras = (
+            nvr_incident_cameras.get(
+                nvr
+            )
+            or current_cameras
+            or get_nvr_cameras(nvr)
+        )
+
+        incident_cameras = [
+            dict(camera)
+            for camera in incident_cameras
+            if isinstance(
+                camera,
+                dict
+            )
+        ]
+
+        # Save final snapshot before sending email.
+        nvr_incident_cameras[nvr] = [
+            dict(camera)
+            for camera in incident_cameras
+        ]
+
+        print(
+            f"📦 NVR INCIDENT INVENTORY | "
+            f"{nvr} | "
+            f"{len(incident_cameras)} cameras"
+        )
+
+        # --------------------------------------------------
+        # SINGLE NVR OFFLINE EMAIL
+        # --------------------------------------------------
+
+        success = send_nvr_offline_email(
+
+            nvr=nvr,
+
+            cameras=incident_cameras,
+
+            event_time=current_time()
+
+        )
+
+        if success:
+
+            save_nvr_history(
+
+                nvr,
+
+                "Offline",
+
+                len(incident_cameras)
+
+            )
+
+            nvr_alert_sent[nvr] = True
+
+            print(
+                f"📧 NVR OFFLINE MAIL SENT | "
+                f"{nvr} | "
+                f"{len(incident_cameras)} cameras"
+            )
+
+        return
 
     # ======================================================
     # NVR ONLINE
     # ======================================================
 
-    if status == "Online":
+    if normalized_status == "online":
 
         previous = nvr_status.get(
             nvr
         )
 
         # --------------------------------------------------
-        # Recovery
+        # NVR RECOVERY
         # --------------------------------------------------
 
-        if previous == "Offline":
+        if (
+            previous == "Offline"
+            and
+            nvr_alert_sent.get(
+                nvr,
+                False
+            )
+        ):
+
+            # ------------------------------------------------
+            # USE THE SAME INCIDENT CAMERA LIST
+            # ------------------------------------------------
+            #
+            # Recovery must NOT depend on the current Online
+            # event containing camera inventory.
+            #
+            # This directly fixes:
+            #
+            #     Cameras Restored: 0
+            #
+            recovery_cameras = (
+                nvr_incident_cameras.get(
+                    nvr
+                )
+                or current_cameras
+                or get_nvr_cameras(nvr)
+            )
+
+            recovery_cameras = [
+                dict(camera)
+                for camera in recovery_cameras
+                if isinstance(
+                    camera,
+                    dict
+                )
+            ]
+
+            print(
+                f"📦 NVR RECOVERY INVENTORY | "
+                f"{nvr} | "
+                f"{len(recovery_cameras)} cameras"
+            )
+
+            # ------------------------------------------------
+            # SINGLE NVR RECOVERY EMAIL
+            # ------------------------------------------------
 
             success = send_nvr_recovery_email(
 
                 nvr=nvr,
 
-                cameras=affected_cameras,
+                cameras=recovery_cameras,
 
                 event_time=current_time()
 
@@ -431,18 +671,33 @@ def process_nvr(
 
                     "Recovered",
 
-                    len(affected_cameras)
+                    len(recovery_cameras)
 
                 )
 
                 print(
                     f"📧 NVR RECOVERY MAIL SENT | "
                     f"{nvr} | "
-                    f"{len(affected_cameras)} cameras"
+                    f"{len(recovery_cameras)} cameras"
+                )
+
+                # ------------------------------------------------
+                # SUPPRESS INDIVIDUAL CAMERA RECOVERY EMAILS
+                # ------------------------------------------------
+                #
+                # Cameras may come ONLINE individually after the
+                # NVR recovers. The group recovery email already
+                # contains their complete list.
+                #
+
+                nvr_group_recovery_until[nvr] = (
+                    time.time()
+                    +
+                    NVR_GROUP_RECOVERY_SUPPRESS_SECONDS
                 )
 
         # --------------------------------------------------
-        # Reset state
+        # RESET NVR INCIDENT STATE
         # --------------------------------------------------
 
         nvr_status[nvr] = "Online"
@@ -456,6 +711,19 @@ def process_nvr(
             nvr,
             None
         )
+
+        # --------------------------------------------------
+        # REMOVE INCIDENT SNAPSHOT
+        # --------------------------------------------------
+        #
+        # The incident is now complete.
+        #
+        nvr_incident_cameras.pop(
+            nvr,
+            None
+        )
+
+        return
 
 
 # ==========================================================
@@ -475,6 +743,13 @@ def process_nvr(
 def process_camera(
     camera
 ):
+
+    if not isinstance(
+        camera,
+        dict
+    ):
+
+        return
 
     nvr = camera.get(
         "nvr",
@@ -498,23 +773,28 @@ def process_camera(
     )
 
     # ------------------------------------------------------
-    # Register camera
+    # Register / refresh camera inventory
     # ------------------------------------------------------
 
     register_nvr_camera(
         camera
     )
 
-    # ------------------------------------------------------
-    # Whole NVR is Offline
+    # ======================================================
+    # WHOLE NVR IS OFFLINE
+    # ======================================================
     #
-    # Suppress individual camera emails.
-    # ------------------------------------------------------
+    # Do NOT send individual camera offline mails.
+    #
+    # The NVR group email handles the complete camera list.
+    #
 
     if (
         current == "Offline"
         and
-        nvr_status.get(nvr) == "Offline"
+        nvr_status.get(
+            nvr
+        ) == "Offline"
     ):
 
         camera_status[key] = current
@@ -526,7 +806,7 @@ def process_camera(
         return
 
     # ======================================================
-    # First observation
+    # FIRST OBSERVATION
     # ======================================================
 
     if key not in camera_status:
@@ -557,21 +837,36 @@ def process_camera(
             offline_since[key]
         )
 
+        # --------------------------------------------------
+        # Alert delay
+        # --------------------------------------------------
+
         if elapsed < ALERT_DELAY_SECONDS:
 
             camera_status[key] = current
 
             return
 
+        # --------------------------------------------------
+        # Duplicate protection
+        # --------------------------------------------------
+
         if (
             ENABLE_DUPLICATE_PROTECTION
             and
-            alert_sent.get(key)
+            alert_sent.get(
+                key,
+                False
+            )
         ):
 
             camera_status[key] = current
 
             return
+
+        # --------------------------------------------------
+        # INDIVIDUAL CAMERA OFFLINE EMAIL
+        # --------------------------------------------------
 
         success = send_offline_email(
 
@@ -609,14 +904,44 @@ def process_camera(
         if previous == "Offline":
 
             # ------------------------------------------------
-            # If NVR itself is not offline,
-            # send individual camera recovery.
+            # NVR GROUP RECOVERY ACTIVE
+            # ------------------------------------------------
             #
-            # If NVR recovery is happening, NVR recovery
-            # email handles the group.
+            # If NVR recovery email has just been sent,
+            # suppress individual camera recovery emails.
+            #
+
+            group_recovery_active = (
+                time.time()
+                <
+                nvr_group_recovery_until.get(
+                    nvr,
+                    0
+                )
+            )
+
+            if group_recovery_active:
+
+                print(
+                    f"📦 CAMERA RECOVERY SUPPRESSED | "
+                    f"{nvr} | "
+                    f"{camera.get('name', '')} | "
+                    f"NVR GROUP RECOVERY MAIL HANDLES THIS CAMERA"
+                )
+
+            # ------------------------------------------------
+            # NORMAL INDIVIDUAL CAMERA RECOVERY
             # ------------------------------------------------
 
-            if nvr_status.get(nvr) != "Offline":
+            elif (
+    nvr_status.get(
+        nvr
+    ) != "Offline"
+    and (
+        alert_sent.get(key, False)
+        or nvr_alert_sent.get(nvr, False)
+    )
+):
 
                 success = send_recovery_email(
 
@@ -643,6 +968,10 @@ def process_camera(
                         "Recovered"
                     )
 
+        # --------------------------------------------------
+        # Reset camera state
+        # --------------------------------------------------
+
         offline_since.pop(
             key,
             None
@@ -654,7 +983,7 @@ def process_camera(
         )
 
     # ------------------------------------------------------
-    # Update status
+    # Update current camera status
     # ------------------------------------------------------
 
     camera_status[key] = current
@@ -750,11 +1079,19 @@ print(
 )
 
 print(
+    "📸 NVR Incident Camera Snapshot Enabled"
+)
+
+print(
     "📧 NVR Offline = 1 Mail"
 )
 
 print(
     "📧 NVR Recovery = 1 Mail"
+)
+
+print(
+    "📋 NVR Emails Include Affected Camera List"
 )
 
 print(

@@ -358,5 +358,925 @@
     "actor": "admin",
     "target": "Application",
     "details": "Password reset link sent"
+  },
+  {
+    "time": "2026-09-12T16:23:15",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T16:34:04",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T16:36:22",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-12T16:36:27",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-12T16:36:46",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T17:03:34",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T17:45:01",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T18:06:11",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:02:25",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:03:39",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:43:23",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "khan",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:44:37",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:44:58",
+    "action": "Application user deleted",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "khan",
+    "details": "Deleted khan"
+  },
+  {
+    "time": "2026-09-12T19:45:15",
+    "action": "Application user created",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Sunil Kumar",
+    "details": "Created Sunil Kumar (Operator)"
+  },
+  {
+    "time": "2026-09-12T19:45:28",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "Sunil Kumar",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:50:27",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-12T19:50:34",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "Sunil Kumar",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T19:57:10",
+    "action": "Camera settings updated",
+    "category": "CAMERA",
+    "actor": "VisionGuard",
+    "target": "NVR-1 CH-1",
+    "details": "['name', 'ip']"
+  },
+  {
+    "time": "2026-09-12T19:57:21",
+    "action": "Camera settings updated",
+    "category": "CAMERA",
+    "actor": "VisionGuard",
+    "target": "NVR-1 CH-1",
+    "details": "['name', 'ip']"
+  },
+  {
+    "time": "2026-09-12T20:01:50",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T20:02:21",
+    "action": "Application user deleted",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Sunil Kumar",
+    "details": "Deleted Sunil Kumar"
+  },
+  {
+    "time": "2026-09-12T20:02:41",
+    "action": "Application user created",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "TATA 1MG",
+    "details": "Created TATA 1MG (Viewer)"
+  },
+  {
+    "time": "2026-09-12T20:02:55",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-12T20:03:31",
+    "action": "Camera settings updated",
+    "category": "CAMERA",
+    "actor": "VisionGuard",
+    "target": "NVR-1 CH-1",
+    "details": "['name', 'ip']"
+  },
+  {
+    "time": "2026-09-12T20:03:43",
+    "action": "Camera settings updated",
+    "category": "CAMERA",
+    "actor": "VisionGuard",
+    "target": "NVR-1 CH-1",
+    "details": "['name', 'ip']"
+  },
+  {
+    "time": "2026-09-13T00:46:01",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T00:50:42",
+    "action": "WhatsApp alert settings updated",
+    "category": "ALERT",
+    "actor": "admin",
+    "target": "919548749677",
+    "details": "WhatsApp alerts enabled"
+  },
+  {
+    "time": "2026-09-13T01:00:59",
+    "action": "WhatsApp alert settings updated",
+    "category": "ALERT",
+    "actor": "admin",
+    "target": "919548749677",
+    "details": "WhatsApp alerts enabled"
+  },
+  {
+    "time": "2026-09-13T01:01:00",
+    "action": "WhatsApp alert settings updated",
+    "category": "ALERT",
+    "actor": "admin",
+    "target": "919548749677",
+    "details": "WhatsApp alerts enabled"
+  },
+  {
+    "time": "2026-09-13T02:23:54",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T15:30:00",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T17:25:58",
+    "action": "Camera settings updated",
+    "category": "CAMERA",
+    "actor": "VisionGuard",
+    "target": "NVR-5 CH-9",
+    "details": "['name', 'ip']"
+  },
+  {
+    "time": "2026-09-13T17:48:47",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T19:35:56",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T19:47:59",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-13T19:48:09",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T21:06:02",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T22:46:47",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T23:12:46",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-13T23:40:33",
+    "action": "Alert acknowledged",
+    "category": "ALERT",
+    "actor": "Operator",
+    "target": "NVR-2 Memory Warning",
+    "details": "Memory usage is 86.1% (warning threshold 80%)."
+  },
+  {
+    "time": "2026-09-13T23:41:34",
+    "action": "Bulk NVR user creation",
+    "category": "SECURITY",
+    "actor": "admin",
+    "target": "TATA 1MG2",
+    "details": "Created TATA 1MG2 on 0/12 NVRs"
+  },
+  {
+    "time": "2026-09-13T23:44:37",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-7",
+    "target": "admin",
+    "details": "Renamed to Logistic Dept NVR"
+  },
+  {
+    "time": "2026-09-13T23:46:44",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-1",
+    "target": "admin",
+    "details": "Renamed to B2B Dept NVR"
+  },
+  {
+    "time": "2026-09-13T23:47:38",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "B2B Dept NVR",
+    "target": "admin",
+    "details": "Renamed to B2B Dept NVR"
+  },
+  {
+    "time": "2026-09-13T23:48:27",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-2",
+    "target": "admin",
+    "details": "Renamed to B2C Dept NVR"
+  },
+  {
+    "time": "2026-09-14T00:05:06",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-4",
+    "target": "admin",
+    "details": "Renamed to Inbound & Cold Room Dept NVR"
+  },
+  {
+    "time": "2026-09-14T00:08:36",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-5",
+    "target": "admin",
+    "details": "Renamed to SRN & Other Dept NVR"
+  },
+  {
+    "time": "2026-09-14T00:09:03",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-3",
+    "target": "admin",
+    "details": "Renamed to Inbound Dept NVR"
+  },
+  {
+    "time": "2026-09-14T00:10:43",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-6",
+    "target": "admin",
+    "details": "Renamed to Inventory B, C & D location Dept NVR"
+  },
+  {
+    "time": "2026-09-14T00:12:07",
+    "action": "NVR name changed",
+    "category": "NVR",
+    "actor": "NVR-8",
+    "target": "admin",
+    "details": "Renamed to Inventory H , I, J & K location Dept NVR"
+  },
+  {
+    "time": "2026-09-14T04:37:33",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T04:49:12",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T05:16:37",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T05:18:06",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T05:22:20",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T11:04:09",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T12:29:12",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T17:07:54",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T19:05:11",
+    "action": "Application password reset requested",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Password reset link sent"
+  },
+  {
+    "time": "2026-09-14T19:12:37",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-14T19:51:42",
+    "action": "NVR password recovery started",
+    "category": "SECURITY",
+    "actor": "Inbound Dept NVR",
+    "target": "VisionGuard",
+    "details": "Official Hikvision Reserved Email workflow; recovery mailbox=Zubair.khan@1mg.com"
+  },
+  {
+    "time": "2026-09-15T13:24:38",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-15T18:22:44",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T00:33:51",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T11:27:10",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T11:48:25",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T11:54:51",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T13:52:06",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T13:53:50",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T14:18:36",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-16T18:09:31",
+    "action": "Bulk NVR user creation",
+    "category": "SECURITY",
+    "actor": "admin",
+    "target": "TATA 1MG1",
+    "details": "Created TATA 1MG1 on 0/12 NVRs; already existed on 0 NVRs; failed on 12 NVRs"
+  },
+  {
+    "time": "2026-09-16T18:15:41",
+    "action": "Bulk NVR user creation",
+    "category": "SECURITY",
+    "actor": "admin",
+    "target": "khan",
+    "details": "Created khan on 0/12 NVRs; already existed on 0 NVRs; failed on 12 NVRs"
+  },
+  {
+    "time": "2026-09-16T18:33:52",
+    "action": "Bulk NVR user creation",
+    "category": "SECURITY",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Created tata1mg1 on 12/12 NVRs; already existed on 0 NVRs; failed on 0 NVRs"
+  },
+  {
+    "time": "2026-09-16T18:56:12",
+    "action": "Application user deleted",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "TATA 1MG",
+    "details": "Deleted TATA 1MG"
+  },
+  {
+    "time": "2026-09-16T19:28:12",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted username 'tata1mg1' from 12 NVR(s): 0 deleted, 1 not found, 11 failed."
+  },
+  {
+    "time": "2026-09-16T19:36:45",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata 1mg",
+    "details": "Deleted username 'tata 1mg' from 12 NVR(s): 0 deleted, 4 not found, 8 failed."
+  },
+  {
+    "time": "2026-09-16T19:37:05",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted username 'tata1mg1' from 12 NVR(s): 0 deleted, 1 not found, 11 failed."
+  },
+  {
+    "time": "2026-09-16T19:37:44",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "TATA 1MG",
+    "details": "Deleted username 'TATA 1MG' from 12 NVR(s): 0 deleted, 4 not found, 8 failed."
+  },
+  {
+    "time": "2026-09-16T19:40:36",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted username 'tata1mg1' from 12 NVR(s): 0 deleted, 1 not found, 11 failed."
+  },
+  {
+    "time": "2026-09-16T19:42:54",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted username 'tata1mg1' from 12 NVR(s): 0 deleted, 1 not found, 11 failed."
+  },
+  {
+    "time": "2026-09-16T19:44:14",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata 1mg1",
+    "details": "Deleted username 'tata 1mg1' from 12 NVR(s): 0 deleted, 12 not found, 0 failed."
+  },
+  {
+    "time": "2026-09-16T19:49:29",
+    "action": "NVR USER BULK DELETE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted username 'tata1mg1' from 12 NVR(s): 0 deleted, 1 not found, 11 failed."
+  },
+  {
+    "time": "2026-09-16T20:14:36",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "B2B Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:36",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "B2C Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:36",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inbound Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:36",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inbound & Cold Room Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:36",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "SRN & Other Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:37",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inventory B, C & D location Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:37",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Logistic Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:37",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inventory H , I, J & K location Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:37",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-9",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:38",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-10",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:38",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-11",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:14:38",
+    "action": "NVR ADMIN PASSWORD BULK CHANGE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "ALL NVRs",
+    "details": "Processed 12 NVRs: 11 succeeded, 1 failed"
+  },
+  {
+    "time": "2026-09-16T20:19:25",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "B2B Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:25",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "B2C Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:25",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inbound Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:25",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inbound & Cold Room Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:26",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "SRN & Other Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:26",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inventory B, C & D location Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:26",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Logistic Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:26",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "Inventory H , I, J & K location Dept NVR",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:27",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-9",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:27",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-10",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:27",
+    "action": "NVR ADMIN PASSWORD CHANGED",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "NVR-11",
+    "details": "Administrator password changed and verified"
+  },
+  {
+    "time": "2026-09-16T20:19:27",
+    "action": "NVR ADMIN PASSWORD BULK CHANGE",
+    "category": "NVR USER MANAGEMENT",
+    "actor": "admin",
+    "target": "ALL NVRs",
+    "details": "Processed 12 NVRs: 11 succeeded, 1 failed"
+  },
+  {
+    "time": "2026-09-16T20:54:03",
+    "action": "Bulk NVR user deletion",
+    "category": "SECURITY",
+    "actor": "admin",
+    "target": "tata1mg1",
+    "details": "Deleted tata1mg1 from 0/12 NVRs; not found on 1 NVRs; failed on 11 NVRs"
+  },
+  {
+    "time": "2026-09-17T02:49:14",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-17T02:49:25",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-17T02:49:27",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-17T02:49:28",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "TATA 1MG",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-17T02:50:08",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-17T11:40:48",
+    "action": "Application login failed",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Invalid username/password"
+  },
+  {
+    "time": "2026-09-17T11:40:56",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
+  },
+  {
+    "time": "2026-09-17T12:05:27",
+    "action": "Application login",
+    "category": "AUTH",
+    "actor": "admin",
+    "target": "Application",
+    "details": "Successful login"
   }
 ]

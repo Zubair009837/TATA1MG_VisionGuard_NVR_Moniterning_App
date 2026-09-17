@@ -432,7 +432,7 @@ def parse_channels(
             )
 
         # Hikvision firmware can place
-        # ipAddress either directly under
+        # camera IP either directly under
         # InputProxyChannel or inside
         # sourceInputPortDescriptor.
 
@@ -451,6 +451,55 @@ def parse_channels(
                 ip_node.text.strip()
             )
 
+        # --------------------------------------------------
+        # ACTUAL CAMERA IDENTITY
+        # --------------------------------------------------
+
+        serial = ""
+
+        serial_node = channel.find(
+            ".//{*}serialNumber"
+        )
+
+        if (
+            serial_node is not None
+            and serial_node.text
+        ):
+
+            serial = (
+                serial_node.text.strip()
+            )
+
+        model = ""
+
+        model_node = channel.find(
+            ".//{*}model"
+        )
+
+        if (
+            model_node is not None
+            and model_node.text
+        ):
+
+            model = (
+                model_node.text.strip()
+            )
+
+        firmware = ""
+
+        firmware_node = channel.find(
+            ".//{*}firmwareVersion"
+        )
+
+        if (
+            firmware_node is not None
+            and firmware_node.text
+        ):
+
+            firmware = (
+                firmware_node.text.strip()
+            )
+
         result[
             cid
         ] = {
@@ -460,6 +509,15 @@ def parse_channels(
 
             "ip":
                 ip,
+
+            "serial":
+                serial,
+
+            "model":
+                model,
+
+            "firmware":
+                firmware,
         }
 
     return result
@@ -810,19 +868,19 @@ def scan_nvr(
                 name,
 
             "serial":
-                info.get(
+                channels[cid].get(
                     "serial",
                     ""
                 ),
 
             "model":
-                info.get(
+                channels[cid].get(
                     "model",
                     ""
                 ),
 
             "firmware":
-                info.get(
+                channels[cid].get(
                     "firmware",
                     ""
                 ),
@@ -880,6 +938,24 @@ def scan_nvr(
 
             print(
                 f"⚠️ Identity Error | "
+                f"{name} | {e}"
+            )
+
+
+        # ==================================================
+        # UPDATE DEVICE IDENTITY AFTER CHECK
+        # ==================================================
+
+        try:
+
+            update_device(
+                camera
+            )
+
+        except Exception as e:
+
+            print(
+                f"⚠️ Registry Update Error | "
                 f"{name} | {e}"
             )
 

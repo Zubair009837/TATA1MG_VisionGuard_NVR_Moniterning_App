@@ -139,7 +139,13 @@ from . import crud
 # ==========================================================
 
 from .config import (NVRS, DAILY_HEALTH_REPORT_ENABLED, DAILY_HEALTH_REPORT_HOUR, DAILY_HEALTH_REPORT_MINUTE, APP_PASSWORD_RESET_EMAIL, APP_PASSWORD_RESET_TTL_MINUTES, APP_PASSWORD_RESET_COOLDOWN_SECONDS)
-from .email_service import send_daily_health_report_email, send_password_recovery_otp, send_hikvision_recovery_qr, send_app_password_reset_email
+
+# Centralized NVR User Management helpers
+from .nvr_user_manager import (
+    user_sync_status as _central_user_sync_status,
+)
+
+from .email_service import send_daily_health_report_email, send_24h_audit_email, send_password_recovery_otp, send_hikvision_recovery_qr, send_app_password_reset_email
 from .password_recovery import (
     RECOVERY_EMAIL,
     HIKVISION_RECOVERY_EMAIL,
@@ -587,6 +593,201 @@ def start_daily_health_report():
     print(f"✓ Daily CCTV Health Report scheduled for {DAILY_HEALTH_REPORT_HOUR:02d}:{DAILY_HEALTH_REPORT_MINUTE:02d} IST")
 
 
+
+# ==========================================================
+# 24-HOUR A-Z SECURITY & OPERATIONS AUDIT
+# ==========================================================
+
+_24H_AUDIT_STARTED = False
+_24H_AUDIT_LAST_SENT = ""
+
+
+def _24h_audit_worker():
+    """
+    Runs continuously and sends the previous completed
+    10:00 AM -> 10:00 AM IST audit once per day.
+    """
+
+    global _24H_AUDIT_LAST_SENT
+
+    while True:
+        try:
+            now_local = datetime.now()
+
+            # Run only during the configured 10:00 AM minute.
+            if (
+                now_local.hour == 10
+                and now_local.minute == 0
+            ):
+                audit_key = now_local.strftime(
+                    "%Y-%m-%d"
+                )
+
+                if _24H_AUDIT_LAST_SENT != audit_key:
+
+                    print(
+                        "[24H AUDIT] Generating previous "
+                        "10:00 AM -> 10:00 AM audit..."
+                    )
+
+                    try:
+                        from .daily_audit import (
+                            build_24h_audit,
+                            save_audit_snapshot,
+                            DAILY_AUDIT_FILE,
+                        )
+
+                        snapshot = build_24h_audit(
+                            reference=now_local
+                        )
+
+                        saved = save_audit_snapshot(
+                            snapshot
+                        )
+
+                        # Create a dedicated immutable-ish
+                        # JSON evidence file for this run.
+                        evidence_dir = (
+                            Path(__file__).parent
+                            / "audit_reports"
+                        )
+
+                        evidence_dir.mkdir(
+                            parents=True,
+                            exist_ok=True
+                        )
+
+                        period_start = str(
+                            snapshot.get(
+                                "report",
+                                {}
+                            ).get(
+                                "period_start",
+                                "unknown"
+                            )
+                        )
+
+                        period_end = str(
+                            snapshot.get(
+                                "report",
+                                {}
+                            ).get(
+                                "period_end",
+                                "unknown"
+                            )
+                        )
+
+                        safe_start = re.sub(
+                            r"[^0-9A-Za-z_-]+",
+                            "_",
+                            period_start
+                        )
+
+                        safe_end = re.sub(
+                            r"[^0-9A-Za-z_-]+",
+                            "_",
+                            period_end
+                        )
+
+                        evidence_file = (
+                            evidence_dir
+                            / (
+                                "24H_Audit_"
+                                + safe_start
+                                + "_to_"
+                                + safe_end
+                                + ".json"
+                            )
+                        )
+
+                        if not evidence_file.exists():
+                            temp_file = evidence_file.with_name(
+                                evidence_file.name + ".tmp"
+                            )
+
+                            with temp_file.open(
+                                "w",
+                                encoding="utf-8"
+                            ) as handle:
+
+                                json.dump(
+                                    snapshot,
+                                    handle,
+                                    ensure_ascii=False,
+                                    indent=2
+                                )
+
+                                handle.flush()
+                                os.fsync(
+                                    handle.fileno()
+                                )
+
+                            os.replace(
+                                str(temp_file),
+                                str(evidence_file)
+                            )
+
+                        sent = send_24h_audit_email(
+                            audit_report=snapshot,
+                            attachment_path=evidence_file,
+                        )
+
+                        if sent:
+                            _24H_AUDIT_LAST_SENT = audit_key
+
+                            print(
+                                "[24H AUDIT] "
+                                "✓ 24-hour audit email sent successfully."
+                            )
+
+                        else:
+                            print(
+                                "[24H AUDIT] "
+                                "✗ Email was not sent. "
+                                "Will retry."
+                            )
+
+                    except Exception as audit_exc:
+
+                        print(
+                            "[24H AUDIT] Generation/send error:",
+                            audit_exc
+                        )
+
+            time.sleep(30)
+
+        except Exception as exc:
+
+            print(
+                "[24H AUDIT] Worker error:",
+                exc
+            )
+
+            time.sleep(30)
+
+
+def start_24h_audit_scheduler():
+    global _24H_AUDIT_STARTED
+
+    if _24H_AUDIT_STARTED:
+        return
+
+    _24H_AUDIT_STARTED = True
+
+    thread = threading.Thread(
+        target=_24h_audit_worker,
+        daemon=True,
+        name="VisionGuard-24H-Audit"
+    )
+
+    thread.start()
+
+    print(
+        "✓ 24-Hour Security & Operations Audit "
+        "scheduled for 10:00 AM IST"
+    )
+
+
 def _predictive_risk_worker():
     """Early-warning monitor. It reports measurable risk signals; it does not claim to predict an exact future failure date."""
     import time as _time
@@ -716,18 +917,43 @@ def _require_admin(user):
     return user
 
 
-def _audit(action, category="SYSTEM", actor="VisionGuard", details="", target=""):
+def _audit(
+    action,
+    category="SYSTEM",
+    actor="VisionGuard",
+    details="",
+    target="",
+    severity="INFO",
+    source="APPLICATION",
+    result="SUCCESS",
+    source_ip="",
+):
+    """
+    Central audit entry point.
+
+    Existing application audit calls continue to work.
+    The actual persistent write is handled by the shared
+    real-time audit writer so monitoring and application
+    events use the same event ledger.
+    """
     try:
-        rows = []
-        if os.path.exists(AUDIT_FILE):
-            with open(AUDIT_FILE, "r", encoding="utf-8") as f:
-                rows = json.load(f) or []
-        rows.append({"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "action": action, "category": category, "actor": actor, "target": target, "details": details})
-        with open(AUDIT_FILE, "w", encoding="utf-8") as f:
-            json.dump(rows[-5000:], f, ensure_ascii=False, indent=2)
+        from .realtime_audit import write_event
+
+        return write_event(
+            action=action,
+            category=category,
+            actor=actor,
+            details=details,
+            target=target,
+            severity=severity,
+            source=source,
+            result=result,
+            source_ip=source_ip,
+        )
+
     except Exception as exc:
         print(f"[AUDIT] {exc}")
-
+        return None
 
 
 # ==========================================================
@@ -786,7 +1012,9 @@ def startup():
 
     start_daily_health_report()
 
-    start_nvr_outage_monitor()
+    start_24h_audit_scheduler()
+
+    # start_nvr_outage_monitor()  # Disabled: NVR outage/recovery handled by Alert Manager
 
     global _PREDICTIVE_THREAD_STARTED
     if not _PREDICTIVE_THREAD_STARTED:
@@ -2019,35 +2247,84 @@ def recording_retention_nvr(nvr_id: int, refresh: bool = False, user=Depends(_cu
 
 
 @app.get('/historical-recordings/search')
-def historical_recording_search(camera_name: str, start: str, end: str, user=Depends(_current_app_user)):
+def historical_recording_search(
+    camera_name: str,
+    start: str,
+    end: str,
+    request: Request,
+    user=Depends(_current_app_user),
+):
     """Find a named camera's historical recordings across every configured NVR."""
-    return _historical_recording_finder(camera_name, start, end)
+    try:
+        result = _historical_recording_finder(camera_name, start, end)
+
+        total_results = 0
+        for item in result.get("results", []):
+            try:
+                total_results += int(item.get("recording_count", 0))
+            except Exception:
+                pass
+
+        _audit(
+            "Historical recording search",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"Camera={camera_name}; Start={start}; End={end}; "
+            f"NVRs={len(NVRS)}; Results={total_results}",
+            camera_name,
+            severity="INFO",
+            source="APPLICATION",
+            result="SUCCESS",
+            source_ip=request.client.host if request.client else "",
+        )
+
+        return result
+
+    except Exception as exc:
+        _audit(
+            "Historical recording search failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"Camera={camera_name}; Start={start}; End={end}; Error={exc}",
+            camera_name,
+            severity="WARNING",
+            source="APPLICATION",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+        raise
 
 
 def _historical_camera_history(camera_name, start_date, end_date):
-    """Build a compact day-by-day map of where a named camera was recorded.
-
-    This is intentionally based on recording evidence from the NVRs rather than
-    current database mappings, so it can answer historical questions such as
-    "where was CAM-17 on 10 July?".
-    """
+    """Build a compact day-by-day map of where a named camera was recorded."""
     from datetime import datetime, timedelta
+
     try:
         first = datetime.strptime(str(start_date), "%Y-%m-%d").date()
         last = datetime.strptime(str(end_date), "%Y-%m-%d").date()
     except ValueError:
         raise HTTPException(status_code=400, detail="Dates must use YYYY-MM-DD format")
+
     if last < first:
         raise HTTPException(status_code=400, detail="End date cannot be before start date")
+
     if (last - first).days > 31:
         raise HTTPException(status_code=400, detail="History search is limited to 31 days at a time")
 
-    days=[]
-    cursor=first
+    days = []
+    cursor = first
+
     while cursor <= last:
-        day=cursor.isoformat()
-        result=_historical_recording_finder(camera_name, f"{day} 00:00:00", f"{day} 23:59:59")
-        locations=[]
+        day = cursor.isoformat()
+
+        result = _historical_recording_finder(
+            camera_name,
+            f"{day} 00:00:00",
+            f"{day} 23:59:59",
+        )
+
+        locations = []
+
         for item in result.get("results", []):
             if item.get("recording_found"):
                 locations.append({
@@ -2059,45 +2336,21 @@ def _historical_camera_history(camera_name, start_date, end_date):
                     "last_recording": item.get("last_recording"),
                     "recording_count": item.get("recording_count", 0),
                 })
-        days.append({"date": day, "found": bool(locations), "locations": locations})
+
+        days.append({
+            "date": day,
+            "found": bool(locations),
+            "locations": locations,
+        })
+
         cursor += timedelta(days=1)
-    return {"camera_name": camera_name.strip(), "start_date": str(first), "end_date": str(last), "days": days}
 
-
-def _historical_recording_gaps(camera_name, start_time, end_time, gap_minutes=10):
-    """Find unusually large gaps in the returned recording clips for a camera."""
-    result=_historical_recording_finder(camera_name, start_time, end_time)
-    from datetime import datetime
-    try:
-        threshold=max(1, int(gap_minutes)) * 60
-    except Exception:
-        threshold=600
-    out=[]
-    for item in result.get("results", []):
-        clips=item.get("results") or []
-        previous=None
-        gaps=[]
-        for clip in clips:
-            try:
-                st=datetime.fromisoformat(str(clip.get("start_time", "")).replace("Z", "+00:00"))
-                en=datetime.fromisoformat(str(clip.get("end_time", "")).replace("Z", "+00:00"))
-            except Exception:
-                continue
-            if previous is not None:
-                seconds=(st-previous).total_seconds()
-                if seconds >= threshold:
-                    gaps.append({"from": previous.isoformat(), "to": st.isoformat(), "duration_seconds": int(seconds)})
-            if previous is None or en > previous:
-                previous=en
-        if item.get("recording_found"):
-            out.append({
-                "nvr_id": item.get("nvr_id"), "nvr": item.get("nvr"),
-                "channel": item.get("channel"), "camera_name": item.get("camera_name"),
-                "clip_count": len(clips), "gaps": gaps,
-                "largest_gap_seconds": max((g["duration_seconds"] for g in gaps), default=0),
-            })
-    out.sort(key=lambda x: x["largest_gap_seconds"], reverse=True)
-    return {"camera_name": camera_name.strip(), "start": start_time, "end": end_time, "gap_threshold_minutes": int(gap_minutes), "locations": out}
+    return {
+        "camera_name": camera_name.strip(),
+        "start_date": str(first),
+        "end_date": str(last),
+        "days": days,
+    }
 
 
 @app.get('/historical-recordings/timeline')
@@ -2105,15 +2358,27 @@ def historical_recording_timeline(
     camera_name: str,
     start: str = None,
     end: str = None,
+    request: Request = None,
     user=Depends(_current_app_user),
 ):
     """Return the camera's confirmed NVR/channel assignment timeline."""
+
     rows = get_camera_assignment_timeline(
         camera_name,
         start=start,
         end=end,
         limit=500,
     )
+
+    _audit(
+        "Historical camera timeline viewed",
+        "RECORDING",
+        user.get("username", "Unknown"),
+        f"Camera={camera_name}; Start={start}; End={end}; Rows={len(rows)}",
+        camera_name,
+        source_ip=request.client.host if request and request.client else "",
+    )
+
     return {
         "camera_name": camera_name.strip(),
         "count": len(rows),
@@ -2123,50 +2388,360 @@ def historical_recording_timeline(
 
 
 @app.get('/historical-recordings/history')
-def historical_recording_history(camera_name: str, start_date: str, end_date: str, user=Depends(_current_app_user)):
-    return _historical_camera_history(camera_name, start_date, end_date)
+def historical_recording_history(
+    camera_name: str,
+    start_date: str,
+    end_date: str,
+    request: Request,
+    user=Depends(_current_app_user),
+):
+    result = _historical_camera_history(
+        camera_name,
+        start_date,
+        end_date,
+    )
+
+    _audit(
+        "Historical recording history viewed",
+        "RECORDING",
+        user.get("username", "Unknown"),
+        f"Camera={camera_name}; Start={start_date}; End={end_date}",
+        camera_name,
+        source_ip=request.client.host if request.client else "",
+    )
+
+    return result
 
 
 @app.get('/historical-recordings/gaps')
-def historical_recording_gaps(camera_name: str, start: str, end: str, gap_minutes: int = 10, user=Depends(_current_app_user)):
-    return _historical_recording_gaps(camera_name, start, end, gap_minutes)
+def historical_recording_gaps(
+    camera_name: str,
+    start: str,
+    end: str,
+    gap_minutes: int = 10,
+    request: Request = None,
+    user=Depends(_current_app_user),
+):
+    result = _historical_recording_gaps(
+        camera_name,
+        start,
+        end,
+        gap_minutes,
+    )
+
+    _audit(
+        "Historical recording gaps viewed",
+        "RECORDING",
+        user.get("username", "Unknown"),
+        f"Camera={camera_name}; Start={start}; End={end}; GapThreshold={gap_minutes}m",
+        camera_name,
+        source_ip=request.client.host if request and request.client else "",
+    )
+
+    return result
+
 
 @app.get('/live/recordings/search/{nvr_id}/{channel_id}')
-def live_recording_search(nvr_id:int,channel_id:int,start:str,end:str):
-    nvr=_nvr_by_id(nvr_id)
-    if not nvr: raise HTTPException(status_code=404,detail='NVR not found')
-    return {'nvr':nvr['name'],'channel':channel_id,'results':_search_recordings(nvr,channel_id,start,end)}
+def live_recording_search(
+    nvr_id: int,
+    channel_id: int,
+    start: str,
+    end: str,
+    request: Request,
+    user=Depends(_current_app_user),
+):
+    nvr = _nvr_by_id(nvr_id)
+
+    if not nvr:
+        _audit(
+            "Recording search failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR ID={nvr_id}; Channel={channel_id}; Start={start}; End={end}; NVR not found",
+            f"NVR-{nvr_id}/CH-{channel_id}",
+            severity="WARNING",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+        raise HTTPException(status_code=404, detail="NVR not found")
+
+    try:
+        results = _search_recordings(
+            nvr,
+            channel_id,
+            start,
+            end,
+        )
+
+        _audit(
+            "Recording search",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR={nvr['name']}; Channel={channel_id}; "
+            f"Start={start}; End={end}; Results={len(results)}",
+            f"{nvr['name']}/CH-{channel_id}",
+            source_ip=request.client.host if request.client else "",
+        )
+
+        return {
+            "nvr": nvr["name"],
+            "channel": channel_id,
+            "results": results,
+        }
+
+    except Exception as exc:
+        _audit(
+            "Recording search failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR={nvr['name']}; Channel={channel_id}; "
+            f"Start={start}; End={end}; Error={exc}",
+            f"{nvr['name']}/CH-{channel_id}",
+            severity="WARNING",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+        raise
 
 
 @app.get('/live/recordings/download/{nvr_id}/{channel_id}')
-def live_recording_download(nvr_id:int,channel_id:int,start:str,end:str):
-    nvr=_nvr_by_id(nvr_id)
-    if not nvr: raise HTTPException(status_code=404,detail='NVR not found')
-    ffmpeg=shutil.which('ffmpeg')
-    if not ffmpeg: raise HTTPException(status_code=503,detail='Recording download needs FFmpeg installed on the backend PC. Live view and playback search do not require this download helper.')
-    results=_search_recordings(nvr,channel_id,start,end)
-    if not results: raise HTTPException(status_code=404,detail='No recording found in selected time window')
-    uri=_authenticated_rtsp_uri(nvr,results[0]['playback_uri'])
-    folder=tempfile.mkdtemp(prefix='visionguard_clip_')
-    output=os.path.join(folder,f"{nvr['name']}_CH-{channel_id}.mp4")
+def live_recording_download(
+    nvr_id: int,
+    channel_id: int,
+    start: str,
+    end: str,
+    request: Request,
+    user=Depends(_current_app_user),
+):
+    nvr = _nvr_by_id(nvr_id)
+
+    if not nvr:
+        _audit(
+            "Recording export failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR ID={nvr_id}; Channel={channel_id}; NVR not found",
+            f"NVR-{nvr_id}/CH-{channel_id}",
+            severity="WARNING",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+        raise HTTPException(status_code=404, detail="NVR not found")
+
+    ffmpeg = shutil.which("ffmpeg")
+
+    if not ffmpeg:
+        _audit(
+            "Recording export failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR={nvr['name']}; Channel={channel_id}; "
+            f"Start={start}; End={end}; FFmpeg unavailable",
+            f"{nvr['name']}/CH-{channel_id}",
+            severity="ERROR",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+
+        raise HTTPException(
+            status_code=503,
+            detail="Recording download needs FFmpeg installed on the backend PC. "
+                   "Live view and playback search do not require this download helper.",
+        )
+
     try:
-        subprocess.run([ffmpeg,'-y','-rtsp_transport','tcp','-i',uri,'-t','1800','-map','0:v?','-map','0:a?','-c','copy',output],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=1900,check=True)
+        results = _search_recordings(
+            nvr,
+            channel_id,
+            start,
+            end,
+        )
+
+        if not results:
+            _audit(
+                "Recording export failed",
+                "RECORDING",
+                user.get("username", "Unknown"),
+                f"NVR={nvr['name']}; Channel={channel_id}; "
+                f"Start={start}; End={end}; No recording found",
+                f"{nvr['name']}/CH-{channel_id}",
+                severity="WARNING",
+                result="FAILED",
+                source_ip=request.client.host if request.client else "",
+            )
+
+            raise HTTPException(
+                status_code=404,
+                detail="No recording found in selected time window",
+            )
+
+        uri = _authenticated_rtsp_uri(
+            nvr,
+            results[0]["playback_uri"],
+        )
+
+        folder = tempfile.mkdtemp(
+            prefix="visionguard_clip_"
+        )
+
+        output = os.path.join(
+            folder,
+            f"{nvr['name']}_CH-{channel_id}.mp4",
+        )
+
+        try:
+            subprocess.run(
+                [
+                    ffmpeg,
+                    "-y",
+                    "-rtsp_transport",
+                    "tcp",
+                    "-i",
+                    uri,
+                    "-t",
+                    "1800",
+                    "-map",
+                    "0:v?",
+                    "-map",
+                    "0:a?",
+                    "-c",
+                    "copy",
+                    output,
+                ],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                timeout=1900,
+                check=True,
+            )
+
+        except Exception as exc:
+            shutil.rmtree(
+                folder,
+                ignore_errors=True,
+            )
+
+            _audit(
+                "Recording export failed",
+                "RECORDING",
+                user.get("username", "Unknown"),
+                f"NVR={nvr['name']}; Channel={channel_id}; "
+                f"Start={start}; End={end}; FFmpeg error={exc}",
+                f"{nvr['name']}/CH-{channel_id}",
+                severity="ERROR",
+                result="FAILED",
+                source_ip=request.client.host if request.client else "",
+            )
+
+            raise HTTPException(
+                status_code=502,
+                detail=f"Clip export failed: {exc}",
+            )
+
+        try:
+            file_size = os.path.getsize(output)
+        except Exception:
+            file_size = 0
+
+        _audit(
+            "Recording export",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR={nvr['name']}; Channel={channel_id}; "
+            f"Start={start}; End={end}; "
+            f"File={os.path.basename(output)}; SizeBytes={file_size}; "
+            f"SourceClipStart={results[0].get('start_time', '')}; "
+            f"SourceClipEnd={results[0].get('end_time', '')}",
+            f"{nvr['name']}/CH-{channel_id}",
+            source_ip=request.client.host if request.client else "",
+        )
+
+        from fastapi.responses import FileResponse
+
+        return FileResponse(
+            output,
+            media_type="video/mp4",
+            filename=os.path.basename(output),
+            background=None,
+        )
+
+    except HTTPException:
+        raise
+
     except Exception as exc:
-        shutil.rmtree(folder,ignore_errors=True)
-        raise HTTPException(status_code=502,detail=f'Clip export failed: {exc}')
-    from fastapi.responses import FileResponse
-    return FileResponse(output,media_type='video/mp4',filename=os.path.basename(output),background=None)
+        _audit(
+            "Recording export failed",
+            "RECORDING",
+            user.get("username", "Unknown"),
+            f"NVR={nvr['name']}; Channel={channel_id}; "
+            f"Start={start}; End={end}; Error={exc}",
+            f"{nvr['name']}/CH-{channel_id}",
+            severity="ERROR",
+            result="FAILED",
+            source_ip=request.client.host if request.client else "",
+        )
+        raise
+
 
 @app.get('/live/playback/{nvr_id}/{channel_id}')
-def live_playback(nvr_id:int,channel_id:int,start:str,end:str):
-    nvr=_nvr_by_id(nvr_id)
-    if not nvr: raise HTTPException(status_code=404,detail='NVR not found')
-    results=_search_recordings(nvr,channel_id,start,end)
-    if not results: raise HTTPException(status_code=404,detail='No recording found in selected time window')
-    uri=results[0]['playback_uri']
-    if shutil.which('ffmpeg'):
-        return StreamingResponse(_ffmpeg_playback_generator(nvr,uri),media_type='video/mp4',headers={'Cache-Control':'no-cache, no-store, must-revalidate','X-Accel-Buffering':'no','Accept-Ranges':'none'})
-    return StreamingResponse(_playback_mjpeg_generator(nvr,uri),media_type='multipart/x-mixed-replace; boundary=frame',headers={'Cache-Control':'no-cache, no-store, must-revalidate'})
+def live_playback(
+    nvr_id: int,
+    channel_id: int,
+    start: str,
+    end: str,
+):
+    # IMPORTANT:
+    # This endpoint intentionally remains unauthenticated for compatibility
+    # with the browser <video src="..."> implementation. A later session-aware
+    # playback mechanism can add user attribution without breaking video playback.
+
+    nvr = _nvr_by_id(nvr_id)
+
+    if not nvr:
+        raise HTTPException(
+            status_code=404,
+            detail="NVR not found",
+        )
+
+    results = _search_recordings(
+        nvr,
+        channel_id,
+        start,
+        end,
+    )
+
+    if not results:
+        raise HTTPException(
+            status_code=404,
+            detail="No recording found in selected time window",
+        )
+
+    uri = results[0]["playback_uri"]
+
+    if shutil.which("ffmpeg"):
+        return StreamingResponse(
+            _ffmpeg_playback_generator(
+                nvr,
+                uri,
+            ),
+            media_type="video/mp4",
+            headers={
+                "Cache-Control": "no-cache, no-store, must-revalidate",
+                "X-Accel-Buffering": "no",
+                "Accept-Ranges": "none",
+            },
+        )
+
+    return StreamingResponse(
+        _playback_mjpeg_generator(
+            nvr,
+            uri,
+        ),
+        media_type="multipart/x-mixed-replace; boundary=frame",
+        headers={
+            "Cache-Control": "no-cache, no-store, must-revalidate",
+        },
+    )
+
 
 # ==========================================================
 # HOME
@@ -2650,24 +3225,73 @@ def _get_nvr(nvr_id: int):
 def _nvr_request(nvr, method, endpoint, body=None):
     if not endpoint.startswith("/ISAPI/"):
         raise HTTPException(status_code=400, detail="Only /ISAPI/* endpoints are allowed")
-    if any(x in endpoint.lower() for x in ("factoryreset", "updatefirmware", "configurationdata")):
-        raise HTTPException(status_code=403, detail="This destructive endpoint is disabled from the web UI")
+
+    if any(
+        x in endpoint.lower()
+        for x in ("factoryreset", "updatefirmware", "configurationdata")
+    ):
+        raise HTTPException(
+            status_code=403,
+            detail="This destructive endpoint is disabled from the web UI"
+        )
+
     try:
+        method = str(method or "GET").upper()
+
+        headers = {
+            "Accept": "application/xml"
+        }
+
+        # Only send XML Content-Type when an actual request body exists.
+        # Hikvision DELETE user endpoints can reject an empty DELETE request
+        # when Content-Type is incorrectly set to application/xml.
+        if body is not None:
+            headers["Content-Type"] = "application/xml"
+
+        request_data = (
+            body.encode("utf-8")
+            if isinstance(body, str)
+            else body
+        )
+
         r = requests.request(
             method,
             f"http://{nvr['ip']}:{nvr['port']}{endpoint}",
-            auth=HTTPDigestAuth(nvr["username"], nvr["password"]),
-            data=body.encode("utf-8") if isinstance(body, str) else body,
-            headers={"Accept": "application/xml", "Content-Type": "application/xml"},
+            auth=HTTPDigestAuth(
+                nvr["username"],
+                nvr["password"]
+            ),
+            data=request_data,
+            headers=headers,
             timeout=10,
         )
+
         if not r.ok:
-            raise HTTPException(status_code=r.status_code, detail=r.text[:1000] or "NVR rejected request")
-        return {"status": r.status_code, "content_type": r.headers.get("content-type", ""), "body": r.text}
+            raise HTTPException(
+                status_code=r.status_code,
+                detail=(
+                    r.text[:1000]
+                    or "NVR rejected request"
+                )
+            )
+
+        return {
+            "status": r.status_code,
+            "content_type": r.headers.get(
+                "content-type",
+                ""
+            ),
+            "body": r.text
+        }
+
     except HTTPException:
         raise
+
     except requests.RequestException as exc:
-        raise HTTPException(status_code=502, detail=f"NVR connection failed: {exc}")
+        raise HTTPException(
+            status_code=502,
+            detail=f"NVR connection failed: {exc}"
+        )
 
 
 @app.get("/nvr/{nvr_id}/settings")
@@ -2843,133 +3467,983 @@ def test_whatsapp(user=Depends(_current_app_user)):
 # ENTERPRISE NVR USERS
 # ==========================================================
 
+def _nvr_user_xml_value(node, name):
+    """Return XML text for a child node regardless of Hikvision namespace."""
+    if node is None:
+        return ""
+
+    for child in list(node):
+        tag = child.tag.split("}")[-1] if child.tag else ""
+        if tag == name:
+            return (child.text or "").strip()
+
+    return ""
+
+
+def _extract_nvr_users(response_body):
+    """
+    Parse Hikvision /ISAPI/Security/users response.
+
+    Hikvision firmware versions may return:
+      <User>
+      <UserList>
+      <UserList version="2.0" ...>
+    and may use XML namespaces.
+
+    Return a normalized list:
+      {
+        "id": "...",
+        "username": "...",
+        "userLevel": "...",
+        "enabled": True/False/None
+      }
+    """
+    import xml.etree.ElementTree as ET
+
+    if not response_body:
+        return []
+
+    root = ET.fromstring(response_body)
+
+    users = []
+
+    for element in root.iter():
+        tag = element.tag.split("}")[-1] if element.tag else ""
+
+        if tag != "User":
+            continue
+
+        user_id = ""
+        username = ""
+        user_level = ""
+        enabled = None
+
+        for child in element.iter():
+            child_tag = child.tag.split("}")[-1] if child.tag else ""
+            value = (child.text or "").strip()
+
+            if child_tag == "id" and not user_id:
+                user_id = value
+
+            elif child_tag == "userName" and not username:
+                username = value
+
+            elif child_tag in ("userLevel", "role") and not user_level:
+                user_level = value
+
+            elif child_tag in ("enabled", "enable") and enabled is None:
+                if value.lower() in ("true", "1", "yes"):
+                    enabled = True
+                elif value.lower() in ("false", "0", "no"):
+                    enabled = False
+
+        if user_id or username:
+            users.append({
+                "id": user_id,
+                "username": username,
+                "userLevel": user_level,
+                "enabled": enabled,
+            })
+
+    return users
+
+
+def _find_nvr_user(nvr, username):
+    """
+    Find a real Hikvision user by username.
+
+    This is intentionally done directly against the NVR so deletion
+    never depends on a stale frontend user_id.
+    """
+    target = str(username or "").strip().lower()
+    if not target:
+        return None
+
+    response = _nvr_request(
+        nvr,
+        "GET",
+        "/ISAPI/Security/users"
+    )
+
+    status = int(response.get("status", 0) or 0)
+
+    if status >= 300:
+        raise RuntimeError(
+            "HTTP {} while reading NVR users: {}".format(
+                status,
+                str(response.get("body", ""))[:500]
+            )
+        )
+
+    users = _extract_nvr_users(response.get("body", ""))
+
+    for item in users:
+        if str(item.get("username", "")).strip().lower() == target:
+            return item
+
+    return None
+
+
+def _nvr_user_exists(nvr, username):
+    return _find_nvr_user(nvr, username)
+
+
+def _create_nvr_user(nvr, username, password, role):
+    """
+    Create one Hikvision user using the XML schema confirmed to work
+    with the current NVR firmware.
+
+    Important:
+      - loginPassword must be the CURRENT NVR administrator password.
+      - password is the NEW password for the user being created.
+      - The NVR credentials are taken from nvr["username"] / nvr["password"].
+    """
+    import xml.etree.ElementTree as ET
+
+    existing = _find_nvr_user(nvr, username)
+
+    if existing:
+        return {
+            "success": False,
+            "status": 409,
+            "already_exists": True,
+            "user_id": existing.get("id"),
+            "message": "User already exists on NVR"
+        }
+
+    username = str(username or "").strip()
+    password = str(password or "")
+    role = str(role or "Viewer").strip() or "Viewer"
+
+    if not username:
+        raise RuntimeError("Username is required")
+
+    if len(password) < 6:
+        raise RuntimeError("Password must contain at least 6 characters")
+
+    if role not in {
+        "Administrator",
+        "Operator",
+        "Viewer"
+    }:
+        raise RuntimeError("Invalid role")
+
+    # Hikvision schema confirmed working on the tested NVR.
+    ns = "http://www.hikvision.com/ver20/XMLSchema"
+
+    root = ET.Element(
+        "User",
+        {
+            "version": "1.0",
+            "xmlns": ns
+        }
+    )
+
+    ET.SubElement(root, "id").text = "0"
+    ET.SubElement(root, "userName").text = username
+
+    # Current NVR admin password used to authorize creation.
+    ET.SubElement(root, "loginPassword").text = str(
+        nvr.get("password", "")
+    )
+
+    # Password of the new Hikvision user.
+    ET.SubElement(root, "password").text = password
+
+    bond_ip_list = ET.SubElement(root, "bondIpList")
+    bond_ip = ET.SubElement(bond_ip_list, "bondIp")
+
+    ET.SubElement(bond_ip, "id").text = "1"
+    ET.SubElement(bond_ip, "ipAddress").text = "0.0.0.0"
+    ET.SubElement(bond_ip, "ipv6Address").text = "::"
+
+    # Empty MAC address is accepted by the tested firmware.
+    ET.SubElement(root, "macAddress")
+
+    ET.SubElement(root, "userLevel").text = role
+
+    attribute = ET.SubElement(root, "attribute")
+    ET.SubElement(attribute, "inherent").text = "false"
+
+    body = ET.tostring(
+        root,
+        encoding="unicode"
+    )
+
+    result = _nvr_request(
+        nvr,
+        "POST",
+        "/ISAPI/Security/users",
+        body
+    )
+
+    status = int(result.get("status", 0) or 0)
+    response_body = str(result.get("body", "") or "")
+
+    if status >= 300:
+        raise RuntimeError(
+            "HTTP {}: {}".format(
+                status,
+                response_body[:500]
+            )
+        )
+
+    # Hikvision normally returns:
+    # <statusCode>1</statusCode>
+    # <statusString>OK</statusString>
+    #
+    # Do not call a HTTP 200 response a success if the NVR itself
+    # explicitly returned an ISAPI failure status.
+    try:
+        response_root = ET.fromstring(response_body)
+
+        status_code = ""
+        status_string = ""
+
+        for element in response_root.iter():
+            tag = element.tag.split("}")[-1] if element.tag else ""
+
+            if tag == "statusCode" and not status_code:
+                status_code = (element.text or "").strip()
+
+            elif tag == "statusString" and not status_string:
+                status_string = (element.text or "").strip()
+
+        if status_code and status_code != "1":
+            raise RuntimeError(
+                "NVR rejected user creation: {} {}".format(
+                    status_code,
+                    status_string
+                ).strip()
+            )
+
+    except ET.ParseError:
+        # Some firmware versions may return an empty/non-XML body
+        # with a successful HTTP response. Keep HTTP 2xx as success
+        # in that case.
+        pass
+
+    # Verify directly that the user now exists.
+    created = _find_nvr_user(nvr, username)
+
+    if not created:
+        raise RuntimeError(
+            "NVR returned success but user was not found after creation"
+        )
+
+    return {
+        "success": True,
+        "status": status,
+        "already_exists": False,
+        "user_id": created.get("id"),
+        "message": "User created and verified"
+    }
+
+
+def _change_nvr_admin_password(nvr, current_password, new_password):
+    """
+    Change Hikvision NVR administrator password.
+
+    The current admin password is supplied by the operator so that the
+    operation does not depend on the password currently stored in config.py.
+
+    Hikvision user ID 1 is the built-in administrator on these NVRs.
+    """
+
+    current_password = str(current_password or "")
+    new_password = str(new_password or "")
+
+    if len(current_password) < 1:
+        raise RuntimeError("Current admin password is required")
+
+    if len(new_password) < 6:
+        raise RuntimeError("New admin password must contain at least 6 characters")
+
+    if current_password == new_password:
+        raise RuntimeError("New password must be different from current password")
+
+    # Read the administrator account directly from the NVR first.
+    existing = _nvr_request(
+        nvr,
+        "GET",
+        "/ISAPI/Security/users/1"
+    )
+
+    existing_xml = str(existing.get("body", "") or "")
+
+    if not existing_xml:
+        raise RuntimeError("NVR returned empty administrator configuration")
+
+    # Keep the standard Hikvision User structure used by the existing
+    # working NVR-user creation code.
+    import xml.etree.ElementTree as _ET
+
+    root = _ET.Element(
+        "User",
+        {
+            "version": "1.0",
+            "xmlns": "http://www.hikvision.com/ver20/XMLSchema",
+        },
+    )
+
+    _ET.SubElement(root, "id").text = "1"
+    _ET.SubElement(root, "userName").text = "admin"
+
+    # Hikvision requires the current administrator password when an
+    # administrator changes another account's password.  On firmware
+    # supporting administrator self-password change, this field is also
+    # accepted as the verification credential.
+    _ET.SubElement(root, "loginPassword").text = current_password
+
+    _ET.SubElement(root, "password").text = new_password
+
+    bond_ip_list = _ET.SubElement(root, "bondIpList")
+    bond_ip = _ET.SubElement(bond_ip_list, "bondIp")
+    _ET.SubElement(bond_ip, "id").text = "1"
+    _ET.SubElement(bond_ip, "ipAddress").text = "0.0.0.0"
+    _ET.SubElement(bond_ip, "ipv6Address").text = "::"
+
+    _ET.SubElement(root, "macAddress")
+    _ET.SubElement(root, "userLevel").text = "Administrator"
+
+    attribute = _ET.SubElement(root, "attribute")
+    _ET.SubElement(attribute, "inherent").text = "true"
+
+    xml_body = _ET.tostring(
+        root,
+        encoding="unicode",
+        short_empty_elements=True,
+    )
+
+    result = _nvr_request(
+        nvr,
+        "PUT",
+        "/ISAPI/Security/users/1",
+        xml_body,
+    )
+
+    status = int(result.get("status", 0) or 0)
+
+    if status < 200 or status >= 300:
+        raise RuntimeError(
+            "Hikvision rejected administrator password update: HTTP {}".format(
+                status
+            )
+        )
+
+    # Verify by authenticating directly with the NEW password.
+    verify_url = "http://{}:{}/ISAPI/System/deviceInfo".format(
+        nvr["ip"],
+        nvr["port"],
+    )
+
+    verify_response = requests.get(
+        verify_url,
+        auth=HTTPDigestAuth(
+            "admin",
+            new_password,
+        ),
+        headers={"Accept": "application/xml"},
+        timeout=10,
+    )
+
+    if not verify_response.ok:
+        raise RuntimeError(
+            "Password update was accepted but verification with the new "
+            "administrator password failed: HTTP {}".format(
+                verify_response.status_code
+            )
+        )
+
+    return {
+        "success": True,
+        "status": status,
+        "verified": True,
+        "message": "Administrator password changed and verified",
+    }
+
+
 @app.get("/nvr/users")
 def get_all_nvr_users():
-    return {"configured_nvrs": len(NVRS), "nvrs": nvr_users()}
-
+    return {
+        "configured_nvrs": len(NVRS),
+        "nvrs": nvr_users()
+    }
 
 
 @app.post("/nvr/users/bulk-create")
-def bulk_create_nvr_user(payload: dict, user=Depends(_current_app_user)):
-    _require_admin(user)
-    nvr_ids = list(dict.fromkeys(int(x) for x in (payload.get("nvr_ids") or [])))
-    username = str(payload.get("username", "")).strip()
-    password = str(payload.get("password", ""))
-    role = str(payload.get("role", "Viewer")).strip() or "Viewer"
-    if not nvr_ids or not username or len(password) < 6:
-        raise HTTPException(status_code=400, detail="Select NVRs, username, and a password of at least 6 characters")
-    if role not in {"Administrator", "Operator", "Viewer"}:
-        raise HTTPException(status_code=400, detail="Invalid role")
+def bulk_create_nvr_user(
+    payload: dict,
+    user=Depends(_current_app_user)
+):
+    """
+    Create the SAME user on all selected NVRs.
 
-    from xml.sax.saxutils import escape
+    If nvr_ids is empty, all configured NVRs are used.
+    Each NVR is processed independently.
+    """
+    _require_admin(user)
+
+    raw_ids = payload.get("nvr_ids")
+
+    if raw_ids:
+        nvr_ids = list(
+            dict.fromkeys(
+                int(x) for x in raw_ids
+            )
+        )
+    else:
+        nvr_ids = [
+            int(nvr.get("id"))
+            for nvr in NVRS
+            if nvr.get("id") is not None
+        ]
+
+    username = str(
+        payload.get("username", "")
+    ).strip()
+
+    password = str(
+        payload.get("password", "")
+    )
+
+    role = str(
+        payload.get("role", "Viewer")
+    ).strip() or "Viewer"
+
+    if not nvr_ids:
+        raise HTTPException(
+            status_code=400,
+            detail="No NVRs configured"
+        )
+
+    if not username:
+        raise HTTPException(
+            status_code=400,
+            detail="Username is required"
+        )
+
+    if len(password) < 6:
+        raise HTTPException(
+            status_code=400,
+            detail="Password must contain at least 6 characters"
+        )
+
+    if role not in {
+        "Administrator",
+        "Operator",
+        "Viewer"
+    }:
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid role"
+        )
+
     results = []
+
     for nvr_id in nvr_ids:
+        nvr = None
+
         try:
             nvr = _get_nvr(nvr_id)
 
-            # Hikvision's ISAPI user-create schema is a single <User> object.
-            # The older Enterprise build used the Hikvision namespace and an
-            # <enabled> node, which causes many NVR firmware versions to reject
-            # the request.  Use the documented ISAPI namespace and include the
-            # optional bond list for broad firmware compatibility.
-            body = (
-                '<User version="2.0" xmlns="http://www.isapi.org/ver20/XMLSchema">'
-                '<id>0</id>'
-                f'<userName>{escape(username)}</userName>'
-                f'<password>{escape(password)}</password>'
-                '<bondIpAddressList><bondIpAddress><id>1</id>'
-                '<ipAddress>0.0.0.0</ipAddress><ipv6Address>::</ipv6Address>'
-                '</bondIpAddress></bondIpAddressList>'
-                f'<userLevel>{escape(role)}</userLevel>'
-                '<attribute><inherent>false</inherent></attribute>'
-                '</User>'
+            result = _create_nvr_user(
+                nvr,
+                username,
+                password,
+                role
             )
-            result = _nvr_request(nvr, "POST", "/ISAPI/Security/users", body)
-            results.append({"success": True, "nvr_id": nvr_id, "nvr": nvr["name"], "username": username, "status": result.get("status")})
-        except Exception as exc:
-            detail = getattr(exc, "detail", None) or str(exc)
-            results.append({"success": False, "nvr_id": nvr_id, "nvr": _get_nvr(nvr_id).get("name", f"NVR-{nvr_id}"), "error": str(detail)[:800]})
 
-    ok = sum(1 for x in results if x["success"])
-    _audit("Bulk NVR user creation", "SECURITY", user["username"], f"Created {username} on {ok}/{len(results)} NVRs", username)
-    return {"success": ok == len(results), "total": len(results), "succeeded": ok, "failed": len(results) - ok, "results": results}
+            if result.get("already_exists"):
+                results.append({
+                    "success": False,
+                    "already_exists": True,
+                    "nvr_id": nvr_id,
+                    "nvr": nvr.get(
+                        "name",
+                        "NVR-{}".format(nvr_id)
+                    ),
+                    "username": username,
+                    "user_id": result.get("user_id"),
+                    "status": result.get("status"),
+                    "message": result.get(
+                        "message",
+                        "User already exists"
+                    )
+                })
+            else:
+                results.append({
+                    "success": True,
+                    "already_exists": False,
+                    "nvr_id": nvr_id,
+                    "nvr": nvr.get(
+                        "name",
+                        "NVR-{}".format(nvr_id)
+                    ),
+                    "username": username,
+                    "status": result.get("status"),
+                    "message": result.get(
+                        "message",
+                        "User created"
+                    )
+                })
+
+        except Exception as exc:
+            if nvr is not None:
+                nvr_name = nvr.get(
+                    "name",
+                    "NVR-{}".format(nvr_id)
+                )
+            else:
+                nvr_name = "NVR-{}".format(nvr_id)
+
+            results.append({
+                "success": False,
+                "already_exists": False,
+                "nvr_id": nvr_id,
+                "nvr": nvr_name,
+                "username": username,
+                "error": str(exc)[:800],
+                "message": "Failed"
+            })
+
+    ok = sum(
+        1
+        for item in results
+        if item.get("success")
+    )
+
+    already_exists = sum(
+        1
+        for item in results
+        if item.get("already_exists")
+    )
+
+    failed = len(results) - ok - already_exists
+
+    _audit(
+        "Bulk NVR user creation",
+        "SECURITY",
+        user["username"],
+        "Created {} on {}/{} NVRs; already existed on {} NVRs; failed on {} NVRs".format(
+            username,
+            ok,
+            len(results),
+            already_exists,
+            failed
+        ),
+        username
+    )
+
+    return {
+        "success": ok == len(results),
+        "total": len(results),
+        "succeeded": ok,
+        "already_exists": already_exists,
+        "failed": failed,
+        "results": results
+    }
+
 
 @app.post("/nvr/users/bulk-delete")
-def bulk_delete_nvr_user(payload: dict, user=Depends(_current_app_user)):
+def bulk_delete_nvr_user(
+    payload: dict,
+    user=Depends(_current_app_user)
+):
+    """
+    Delete the SAME username from all selected NVRs.
+
+    Preferred payload:
+      {
+        "username": "testuser",
+        "nvr_ids": [1, 2, 3]
+      }
+
+    If nvr_ids is empty, all configured NVRs are processed.
+
+    For backward compatibility, the old "items" payload is also
+    accepted. In that case the username is extracted from each item.
+    """
     _require_admin(user)
-    items=payload.get("items") or []
+
+    username = str(
+        payload.get("username", "")
+    ).strip()
+
+    raw_ids = payload.get("nvr_ids")
+
+    # New centralized delete mode.
+    if username:
+        if raw_ids:
+            nvr_ids = list(
+                dict.fromkeys(
+                    int(x) for x in raw_ids
+                )
+            )
+        else:
+            nvr_ids = [
+                int(nvr.get("id"))
+                for nvr in NVRS
+                if nvr.get("id") is not None
+            ]
+
+        if not nvr_ids:
+            raise HTTPException(
+                status_code=400,
+                detail="No NVRs configured"
+            )
+
+        results = []
+
+        for nvr_id in nvr_ids:
+            try:
+                nvr = _get_nvr(nvr_id)
+
+                result = _delete_nvr_user_by_username(
+                    nvr,
+                    username
+                )
+
+                if result.get("not_found"):
+                    results.append({
+                        "success": False,
+                        "not_found": True,
+                        "nvr_id": nvr_id,
+                        "nvr": nvr.get(
+                            "name",
+                            "NVR-{}".format(nvr_id)
+                        ),
+                        "username": username,
+                        "status": result.get("status"),
+                        "message": "User not found"
+                    })
+                else:
+                    results.append({
+                        "success": True,
+                        "not_found": False,
+                        "nvr_id": nvr_id,
+                        "nvr": nvr.get(
+                            "name",
+                            "NVR-{}".format(nvr_id)
+                        ),
+                        "username": username,
+                        "user_id": result.get("user_id"),
+                        "status": result.get("status"),
+                        "message": "User deleted"
+                    })
+
+            except Exception as exc:
+                results.append({
+                    "success": False,
+                    "not_found": False,
+                    "nvr_id": nvr_id,
+                    "nvr": "NVR-{}".format(nvr_id),
+                    "username": username,
+                    "error": str(exc)[:800],
+                    "message": "Failed"
+                })
+
+        ok = sum(
+            1
+            for item in results
+            if item.get("success")
+        )
+
+        not_found = sum(
+            1
+            for item in results
+            if item.get("not_found")
+        )
+
+        failed = len(results) - ok - not_found
+
+        _audit(
+            "Bulk NVR user deletion",
+            "SECURITY",
+            user["username"],
+            "Deleted {} from {}/{} NVRs; not found on {} NVRs; failed on {} NVRs".format(
+                username,
+                ok,
+                len(results),
+                not_found,
+                failed
+            ),
+            username
+        )
+
+        return {
+            "success": ok == len(results),
+            "total": len(results),
+            "succeeded": ok,
+            "not_found": not_found,
+            "failed": failed,
+            "results": results
+        }
+
+    # Backward-compatible old frontend payload.
+    items = payload.get("items") or []
+
     if not items:
-        raise HTTPException(status_code=400, detail="No NVR users selected")
-    results=[]
+        raise HTTPException(
+            status_code=400,
+            detail="Provide username or select NVR users"
+        )
+
+    results = []
+
     for item in items:
+        item_username = str(
+            item.get("username") or
+            item.get("user_name") or
+            ""
+        ).strip()
+
+        nvr_id = item.get("nvr_id")
+
         try:
-            nvr=_get_nvr(int(item.get("nvr_id")))
-            user_id=str(item.get("user_id") or "")
-            if not user_id: raise ValueError("User ID is required")
-            result=_nvr_request(nvr,"DELETE",f"/ISAPI/Security/users/{user_id}")
-            if int(result.get("status",0)) >= 300:
-                raise RuntimeError(f"HTTP {result.get('status')}: {result.get('body','')[:300]}")
-            results.append({"success":True,"nvr_id":nvr["id"],"nvr":nvr["name"],"user_id":user_id})
+            if not item_username:
+                raise ValueError(
+                    "Username is required for safe deletion"
+                )
+
+            nvr = _get_nvr(int(nvr_id))
+
+            result = _delete_nvr_user_by_username(
+                nvr,
+                item_username
+            )
+
+            results.append({
+                "success": bool(result.get("success")),
+                "not_found": bool(result.get("not_found")),
+                "nvr_id": nvr.get("id"),
+                "nvr": nvr.get("name"),
+                "username": item_username,
+                "user_id": result.get("user_id"),
+                "status": result.get("status"),
+                "message": result.get("message")
+            })
+
         except Exception as exc:
-            results.append({"success":False,"nvr_id":item.get("nvr_id"),"nvr":item.get("nvr"),"user_id":item.get("user_id"),"error":str(exc)})
-    ok=sum(1 for x in results if x["success"])
-    _audit("Bulk NVR user deletion","SECURITY",user["username"],f"Deleted {ok}/{len(results)} NVR user entries")
-    return {"success":ok==len(results),"total":len(results),"succeeded":ok,"failed":len(results)-ok,"results":results}
+            results.append({
+                "success": False,
+                "not_found": False,
+                "nvr_id": nvr_id,
+                "nvr": item.get("nvr"),
+                "username": item_username,
+                "error": str(exc)[:800],
+                "message": "Failed"
+            })
+
+    ok = sum(
+        1
+        for item in results
+        if item.get("success")
+    )
+
+    _audit(
+        "Bulk NVR user deletion",
+        "SECURITY",
+        user["username"],
+        "Deleted {} NVR user entries".format(ok)
+    )
+
+    return {
+        "success": ok == len(results),
+        "total": len(results),
+        "succeeded": ok,
+        "failed": len(results) - ok,
+        "results": results
+    }
+
 
 @app.put("/nvr/users/bulk-update")
-def bulk_update_nvr_users(payload: dict):
-    """Apply safe user account changes to selected NVR accounts.
-    Supported changes: enabled and userLevel/role. Password changes are intentionally excluded.
-    """
+def bulk_update_nvr_users(
+    payload: dict,
+    user=Depends(_current_app_user)
+):
+    """Apply safe user account changes to selected NVR accounts."""
+    _require_admin(user)
+
     items = payload.get("items") or []
+
     if not items:
-        raise HTTPException(status_code=400, detail="No users selected")
+        raise HTTPException(
+            status_code=400,
+            detail="No users selected"
+        )
+
     results = []
+
     for item in items:
         try:
-            nvr = _get_nvr(int(item.get("nvr_id")))
-            user_id = str(item.get("user_id"))
+            nvr = _get_nvr(
+                int(item.get("nvr_id"))
+            )
+
+            user_id = str(
+                item.get("user_id") or ""
+            ).strip()
+
             if not user_id:
-                raise ValueError("User ID is required")
-            response = _nvr_request(nvr, "GET", f"/ISAPI/Security/users/{user_id}")
-            root = __import__("xml.etree.ElementTree", fromlist=["ElementTree"]).fromstring(response["body"])
+                raise ValueError(
+                    "User ID is required"
+                )
+
+            response = _nvr_request(
+                nvr,
+                "GET",
+                "/ISAPI/Security/users/{}".format(user_id)
+            )
+
+            import xml.etree.ElementTree as ET
+
+            root = ET.fromstring(
+                response["body"]
+            )
+
             changes = item.get("changes") or {}
+
             for key in ("enabled", "enable"):
                 if key in changes:
-                    nodes = root.findall(".//{*}" + key)
+                    nodes = root.findall(
+                        ".//{*}" + key
+                    )
+
+                    value = (
+                        "true"
+                        if bool(changes[key])
+                        else "false"
+                    )
+
                     if nodes:
-                        nodes[0].text = "true" if bool(changes[key]) else "false"
+                        nodes[0].text = value
                     else:
-                        node = ET.SubElement(root, key); node.text = "true" if bool(changes[key]) else "false"
-            if "role" in changes or "userLevel" in changes:
-                raw_role = str(changes.get("role", changes.get("userLevel"))).strip().lower()
+                        node = ET.SubElement(
+                            root,
+                            key
+                        )
+                        node.text = value
+
+            if (
+                "role" in changes or
+                "userLevel" in changes
+            ):
+                raw_role = str(
+                    changes.get(
+                        "role",
+                        changes.get("userLevel")
+                    )
+                ).strip().lower()
+
                 role_map = {
                     "admin": "Administrator",
                     "administrator": "Administrator",
                     "operator": "Operator",
-                    "viewer": "Viewer",
+                    "viewer": "Viewer"
                 }
-                value = role_map.get(raw_role, str(changes.get("role", changes.get("userLevel"))))
-                nodes = root.findall(".//{*}userLevel") or root.findall(".//{*}role")
-                if nodes: nodes[0].text = value
-            body = ET.tostring(root, encoding="unicode")
-            result = _nvr_request(nvr, "PUT", f"/ISAPI/Security/users/{user_id}", body)
-            add_alert("NVR USER SETTINGS", "INFO", f"User settings changed - {nvr['name']}", f"User ID {user_id}")
-            results.append({"success": True, "nvr_id": nvr["id"], "nvr": nvr["name"], "user_id": user_id, "status": result.get("status")})
+
+                value = role_map.get(
+                    raw_role,
+                    str(
+                        changes.get(
+                            "role",
+                            changes.get("userLevel")
+                        )
+                    )
+                )
+
+                nodes = (
+                    root.findall(".//{*}userLevel")
+                    or root.findall(".//{*}role")
+                )
+
+                if nodes:
+                    nodes[0].text = value
+
+            body = ET.tostring(
+                root,
+                encoding="unicode"
+            )
+
+            result = _nvr_request(
+                nvr,
+                "PUT",
+                "/ISAPI/Security/users/{}".format(user_id),
+                body
+            )
+
+            status = int(
+                result.get("status", 0) or 0
+            )
+
+            if status >= 300:
+                raise RuntimeError(
+                    "HTTP {}: {}".format(
+                        status,
+                        str(
+                            result.get("body", "")
+                        )[:500]
+                    )
+                )
+
+            add_alert(
+                "NVR USER SETTINGS",
+                "INFO",
+                "User settings changed - {}".format(
+                    nvr["name"]
+                ),
+                "User ID {}".format(user_id)
+            )
+
+            results.append({
+                "success": True,
+                "nvr_id": nvr["id"],
+                "nvr": nvr["name"],
+                "user_id": user_id,
+                "status": status
+            })
+
         except Exception as exc:
-            results.append({"success": False, "nvr_id": item.get("nvr_id"), "nvr": item.get("nvr"), "user_id": item.get("user_id"), "error": str(exc)})
-    ok = sum(1 for x in results if x["success"])
-    return {"success": ok == len(results), "total": len(results), "succeeded": ok, "failed": len(results)-ok, "results": results}
+            results.append({
+                "success": False,
+                "nvr_id": item.get("nvr_id"),
+                "nvr": item.get("nvr"),
+                "user_id": item.get("user_id"),
+                "error": str(exc)[:800]
+            })
+
+    ok = sum(
+        1
+        for item in results
+        if item.get("success")
+    )
+
+    return {
+        "success": ok == len(results),
+        "total": len(results),
+        "succeeded": ok,
+        "failed": len(results) - ok,
+        "results": results
+    }
 
 
 @app.get("/nvr/users/summary")
 def get_nvr_user_summary():
     data = nvr_users()
+
     return {
-        "total_users": sum(int(item.get("user_count", 0)) for item in data),
-        "online_nvrs": sum(1 for item in data if item.get("status") == "ONLINE"),
+        "total_users": sum(
+            int(item.get("user_count", 0))
+            for item in data
+        ),
+        "online_nvrs": sum(
+            1
+            for item in data
+            if item.get("status") == "ONLINE"
+        ),
         "configured_nvrs": len(NVRS),
-        "nvrs": data,
+        "nvrs": data
     }
 
 
@@ -2977,279 +4451,274 @@ def get_nvr_user_summary():
 # ENTERPRISE CAMERA MANAGEMENT
 # ==========================================================
 
-@app.post("/cameras/bulk-update")
-def bulk_update_cameras(payload: dict):
-    cameras = payload.get("cameras") or []
-    changes = payload.get("changes") or {}
-    if not cameras:
-        raise HTTPException(status_code=400, detail="No cameras selected")
-    if not changes:
-        raise HTTPException(status_code=400, detail="No changes supplied")
-    results = []
-    errors = []
-    for item in cameras:
+@app.put("/nvr/admin-password/bulk-change")
+def bulk_change_nvr_admin_password(
+    payload: dict,
+    user=Depends(_current_app_user),
+):
+    """
+    Change the built-in Hikvision admin password across selected/all NVRs.
+
+    Request:
+      {
+        "current_password": "...",
+        "new_password": "...",
+        "confirm_password": "...",
+        "nvr_ids": [1,2,...]
+      }
+
+    If nvr_ids is omitted, all configured NVRs are processed.
+    """
+
+    _require_admin(user)
+
+    current_password = str(
+        payload.get("current_password", "")
+    )
+
+    new_password = str(
+        payload.get("new_password", "")
+    )
+
+    confirm_password = str(
+        payload.get("confirm_password", "")
+    )
+
+    if not current_password:
+        raise HTTPException(
+            status_code=400,
+            detail="Current admin password is required",
+        )
+
+    if len(new_password) < 6:
+        raise HTTPException(
+            status_code=400,
+            detail="New admin password must contain at least 6 characters",
+        )
+
+    if new_password != confirm_password:
+        raise HTTPException(
+            status_code=400,
+            detail="New password and confirmation password do not match",
+        )
+
+    if current_password == new_password:
+        raise HTTPException(
+            status_code=400,
+            detail="New password must be different from current password",
+        )
+
+    raw_ids = payload.get("nvr_ids")
+
+    if raw_ids:
         try:
-            result = update_camera(str(item.get("nvr")), int(item.get("id")), changes)
-            results.append(result)
+            nvr_ids = list(
+                dict.fromkeys(
+                    int(x)
+                    for x in raw_ids
+                )
+            )
+        except Exception:
+            raise HTTPException(
+                status_code=400,
+                detail="Invalid nvr_ids",
+            )
+    else:
+        nvr_ids = [
+            int(nvr.get("id"))
+            for nvr in NVRS
+            if nvr.get("id") is not None
+        ]
+
+    if not nvr_ids:
+        raise HTTPException(
+            status_code=400,
+            detail="No NVRs configured",
+        )
+
+    results = []
+
+    # Sequential processing is intentional. It prevents sending twelve
+    # administrator password changes simultaneously.
+    for nvr_id in nvr_ids:
+
+        nvr = None
+
+        try:
+            nvr = _get_nvr(nvr_id)
+
+            result = _change_nvr_admin_password(
+                nvr,
+                current_password,
+                new_password,
+            )
+
+            # Keep the running application synchronized with the new
+            # credential immediately after successful verification.
+            nvr["password"] = new_password
+
+            results.append({
+                "nvr_id": nvr_id,
+                "nvr": nvr.get(
+                    "name",
+                    "NVR-{}".format(nvr_id)
+                ),
+                "ip": nvr.get("ip", ""),
+                "success": True,
+                "verified": True,
+                "message": "Password changed and verified",
+            })
+
+            _audit(
+                "NVR ADMIN PASSWORD CHANGED",
+                "NVR USER MANAGEMENT",
+                user.get("username", "Unknown"),
+                "Administrator password changed and verified",
+                nvr.get("name", "NVR-{}".format(nvr_id)),
+            )
+
+        except HTTPException as exc:
+
+            results.append({
+                "nvr_id": nvr_id,
+                "nvr": (
+                    nvr.get("name")
+                    if nvr
+                    else "NVR-{}".format(nvr_id)
+                ),
+                "ip": (
+                    nvr.get("ip", "")
+                    if nvr
+                    else ""
+                ),
+                "success": False,
+                "verified": False,
+                "error": str(exc.detail)[:1000],
+                "message": "Password change failed",
+            })
+
         except Exception as exc:
-            errors.append({"nvr": item.get("nvr"), "id": item.get("id"), "error": str(exc)})
-    _audit("Bulk camera settings update", "CAMERA", details=f"{len(results)} updated, {len(errors)} failed; changes={list(changes.keys())}")
-    return {"success": not errors, "updated": len(results), "failed": len(errors), "results": results, "errors": errors}
 
+            results.append({
+                "nvr_id": nvr_id,
+                "nvr": (
+                    nvr.get("name")
+                    if nvr
+                    else "NVR-{}".format(nvr_id)
+                ),
+                "ip": (
+                    nvr.get("ip", "")
+                    if nvr
+                    else ""
+                ),
+                "success": False,
+                "verified": False,
+                "error": str(exc)[:1000],
+                "message": "Password change failed",
+            })
 
-@app.post("/cameras/{nvr_name}/{channel_id}/settings")
-def update_single_camera(nvr_name: str, channel_id: int, payload: dict):
-    changes = payload.get("changes") or payload
-    try:
-        result = update_camera(nvr_name, channel_id, changes)
-        _audit("Camera settings updated", "CAMERA", target=f"{nvr_name} CH-{channel_id}", details=str(list(changes.keys())))
-        return result
-    except Exception as exc:
-        raise HTTPException(status_code=502, detail=str(exc))
+    succeeded = sum(
+        1
+        for item in results
+        if item.get("success")
+    )
 
+    failed = len(results) - succeeded
 
-# ==========================================================
-# CAMERA NVR MOVEMENT HISTORY
-# ==========================================================
-
-@app.get("/camera-movements")
-def camera_movements(limit: int = 500):
-    return {"history": get_camera_movement_history(limit), "summary": camera_movement_summary()}
-
-
-# ==========================================================
-# RECORDING LOSS
-# ==========================================================
-
-@app.get("/recording-loss/statistics")
-def recording_loss_statistics():
-    from .recording_monitor import get_statistics
-    return get_statistics()
-
-
-@app.get("/ip-conflicts")
-def ip_conflicts():
-    from .ip_conflict_checker import get_conflict_count, get_conflict_ips, active_conflicts
-    return {"count": get_conflict_count(), "ips": get_conflict_ips(), "active": list(active_conflicts)}
-
-
-@app.get("/recording-loss")
-def recording_loss():
-
-    return {
-        "active":
-            get_active_recording_losses(),
-
-        "history":
-            get_recording_loss_history(),
-    }
-
-
-# ==========================================================
-# CAMERA ANGLE STATUS
-# ==========================================================
-
-@app.get(
-    "/camera-angle/status"
-)
-def camera_angle_status():
-
-    return get_camera_angle_status()
-
-
-# ==========================================================
-# CAMERA ANGLE SUMMARY
-# ==========================================================
-
-@app.get(
-    "/camera-angle/summary"
-)
-def camera_angle_summary():
-
-    return get_camera_angle_summary()
-
-
-# ==========================================================
-# APPLICATION INFO
-# ==========================================================
-
-@app.get("/api/info")
-def application_info():
-
-    snapshot = (
-        crud.get_dashboard_snapshot()
+    _audit(
+        "NVR ADMIN PASSWORD BULK CHANGE",
+        "NVR USER MANAGEMENT",
+        user.get("username", "Unknown"),
+        "Processed {} NVRs: {} succeeded, {} failed".format(
+            len(results),
+            succeeded,
+            failed,
+        ),
+        "ALL NVRs",
     )
 
     return {
-
-        "application":
-            "VisionGuard AI",
-
-        "version":
-            "3.2 Enterprise",
-
-        "status":
-            "running",
-
-        "nvrs":
-            snapshot.get(
-                "online_nvr",
-                0
-            ),
-
-        "configured_nvrs":
-            len(NVRS),
-
-        "features": [
-
-            "Video Loss Monitoring",
-
-            "Video Recovery Detection",
-
-            "Hikvision Event Listener",
-
-            "Recording Loss Detection",
-
-            "Recording Recovery Detection",
-
-            "Live RTSP Streaming",
-
-            "Camera Management",
-
-            "NVR Status Monitoring",
-
-            "Recording Loss History",
-
-            "Background Camera Discovery",
-
-            "Camera Status Cache",
-
-            "Camera Angle Change Detection",
-        ],
+        "success": failed == 0,
+        "total": len(results),
+        "succeeded": succeeded,
+        "failed": failed,
+        "results": results,
+        "message": (
+            "Administrator password changed on all NVRs"
+            if failed == 0
+            else "Administrator password change completed with failures"
+        ),
     }
 
 
-# ==========================================================
-# V9 BULK CAMERA VIDEO CONFIGURATION
-# ==========================================================
-@app.post("/v9/cameras/bulk-video-config")
-def v9_bulk_video_config(payload: dict):
-    cameras = payload.get("cameras") or []
-    changes = payload.get("changes") or {}
-    streams = tuple(payload.get("streams") or (1, 2))
-    dry_run = bool(payload.get("dry_run", False))
-    if not cameras:
-        raise HTTPException(400, "No cameras selected")
-    if not changes:
-        raise HTTPException(400, "No video changes supplied")
-    result = apply_bulk_camera_encoding(cameras, changes, streams=streams, dry_run=dry_run)
-    ok = sum(1 for x in result if x.get("success"))
-    return {"success": ok == len(result), "updated": ok, "failed": len(result)-ok, "results": result}
+def _delete_nvr_user_by_username(nvr, username):
+    """
+    Delete a Hikvision user by username.
 
-@app.post("/v9/nvrs/bulk-video-config")
-def v9_bulk_nvr_video_config(payload: dict):
-    selected = {str(x).casefold() for x in (payload.get("nvrs") or [])}
-    changes = payload.get("changes") or {}
-    streams = tuple(payload.get("streams") or (1, 2))
-    dry_run = bool(payload.get("dry_run", False))
-    if not selected: raise HTTPException(400, "No NVRs selected")
-    cams = [c for c in crud.get_cached_cameras(online_only=False) if str(c.get("nvr","")).casefold() in selected]
-    if not cams: raise HTTPException(404, "No discovered cameras found for selected NVRs")
-    result = apply_bulk_camera_encoding(cams, changes, streams=streams, dry_run=dry_run)
-    ok=sum(1 for x in result if x.get("success"))
-    _audit("Bulk camera encoding update", "CAMERA", details=f"{ok}/{len(result)} operations succeeded; changes={list(changes.keys())}")
-    return {"success": ok == len(result), "cameras": len(cams), "updated": ok, "failed": len(result)-ok, "results": result}
+    The username is resolved to the actual Hikvision user ID first.
+    After DELETE, the NVR is queried again to verify that the user
+    is really gone.
+    """
+    existing = _find_nvr_user(nvr, username)
 
-@app.get("/v9/nvrs/audit")
-def v9_nvr_audit():
-    return {"generated_at": datetime.now().isoformat(), "nvrs": audit_all_nvrs()}
+    if not existing:
+        return {
+            "success": False,
+            "status": 404,
+            "not_found": True,
+            "message": "User not found on NVR"
+        }
 
-@app.get("/v9/predictive-risk")
-def v9_predictive_risk():
-    return risk_snapshot()
+    user_id = str(existing.get("id") or "").strip()
 
+    if not user_id:
+        raise RuntimeError(
+            "User found but Hikvision returned no user ID"
+        )
 
-@app.post("/v9/password-recovery/start")
-def v9_password_recovery_start(payload: dict):
-    nvr_name = str(payload.get("nvr_name") or "").strip()
-    if not nvr_name:
-        raise HTTPException(status_code=400, detail="NVR name is required.")
-    nvr = next((x for x in NVRS if str(x.get("name", "")).lower() == nvr_name.lower()), None)
-    if not nvr:
-        raise HTTPException(status_code=404, detail=f"NVR not found: {nvr_name}")
-    session = create_recovery_session(nvr)
-    _audit("NVR password recovery started", "SECURITY", nvr_name,
-           f"Official Hikvision Reserved Email workflow; recovery mailbox={RECOVERY_EMAIL}", "VisionGuard")
-    return {"success": True, **session,
-            "nvr_login_url": f"http://{nvr.get('ip')}:{nvr.get('port',80)}",
-            "hikvision_recovery_email": HIKVISION_RECOVERY_EMAIL,
-            "message": "Open the NVR login page, choose Forgot Password → Verify by Reserved Email, export the QR, then send it to Hikvision."}
+    endpoint = "/ISAPI/Security/users/{}".format(user_id)
 
-@app.post("/v9/password-recovery/send-qr")
-async def v9_password_recovery_send_qr(session_id: str, qr_file: UploadFile = File(...)):
     try:
-        session=get_session(session_id)
-    except ValueError as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-    name=qr_file.filename or "recovery_qr"
-    suffix=Path(name).suffix.lower()
-    if suffix not in {".png", ".jpg", ".jpeg", ".bmp", ".zip"}:
-        raise HTTPException(status_code=400, detail="Export the Hikvision recovery QR as PNG/JPG/BMP (or the device export ZIP).")
-    tmp=Path(tempfile.gettempdir()) / f"visionguard_recovery_{secrets.token_hex(8)}{suffix}"
-    try:
-        data=await qr_file.read()
-        if len(data) > 10*1024*1024:
-            raise HTTPException(status_code=413, detail="Recovery file is too large (10 MB max).")
-        tmp.write_bytes(data)
-        send_hikvision_recovery_qr(attachment_path=str(tmp), nvr_name=session.get("nvr_name","NVR"), nvr_ip=session.get("ip",""))
-        mark_qr_submitted(session_id)
-        _audit("Hikvision recovery QR relayed", "SECURITY", session.get("nvr_name"),
-               "Recovery QR sent to pw_recovery@hikvision.com", "VisionGuard")
-        return {"success":True,"status":"HIKVISION_RECOVERY_REQUEST_SENT",
-                "message":f"Recovery QR sent to Hikvision. Check {RECOVERY_EMAIL} for the verification code."}
-    except HTTPException:
-        raise
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Unable to relay recovery QR: {exc}")
-    finally:
-        try: tmp.unlink(missing_ok=True)
-        except Exception: pass
+        result = _nvr_request(
+            nvr,
+            "DELETE",
+            endpoint,
+            body=None
+        )
+    except HTTPException as exc:
+        raise RuntimeError(
+            "Hikvision DELETE failed: HTTP {}: {}".format(
+                exc.status_code,
+                str(exc.detail)[:800]
+            )
+        )
 
-@app.post("/v9/password-recovery/qr-submitted")
-def v9_password_recovery_qr_submitted(payload: dict):
-    sid=str(payload.get("session_id") or "").strip()
-    try:
-        result=mark_qr_submitted(sid)
-    except ValueError as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-    return {"success":True, **result,
-            "message": f"QR submitted. Check {RECOVERY_EMAIL} for the Hikvision verification code."}
+    status = int(result.get("status", 0) or 0)
 
-@app.post("/v9/password-recovery/submit-code")
-def v9_password_recovery_submit_code(payload: dict):
-    sid=str(payload.get("session_id") or "").strip()
-    code=str(payload.get("verification_code") or "").strip()
-    try:
-        result=record_hikvision_code(sid, code)
-    except ValueError as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-    _audit("Hikvision recovery code entered", "SECURITY", result["nvr"].get("nvr_name"),
-           "Verification code entered in VisionGuard recovery workflow", "VisionGuard")
-    return {"success":True, **result,
-            "message":"Code captured. Hikvision must validate it on the official NVR recovery page; VisionGuard does not locally validate or forge reset codes."}
+    if status < 200 or status >= 300:
+        raise RuntimeError(
+            "HTTP {}: {}".format(
+                status,
+                str(result.get("body", ""))[:800]
+            )
+        )
 
-@app.get("/v9/password-recovery/{nvr_name}")
-def v9_password_recovery(nvr_name: str):
-    return supported_recovery_workflow(nvr_name)
+    # IMPORTANT:
+    # Verify deletion directly on the NVR.
+    verify = _find_nvr_user(nvr, username)
 
-@app.get("/v9/camera-angle/baselines")
-def v9_angle_baselines():
-    from .camera_angle_monitor import BASELINE_DIR, _STATE
-    rows=[]
-    for key, item in (_STATE.get("cameras") or {}).items():
-        rows.append({"key":key,"camera":item.get("camera"),"nvr":item.get("nvr"),"channel":item.get("channel"),"baseline":item.get("baseline"),"baseline_set_at":item.get("baseline_set_at"),"last_frame_at":item.get("last_frame_at"),"last_score":item.get("last_score")})
-    return {"count":len(rows),"baselines":rows}
+    if verify:
+        raise RuntimeError(
+            "Hikvision accepted DELETE but user still exists "
+            "on NVR (ID {})".format(
+                str(verify.get("id") or user_id)
+            )
+        )
 
-# ==========================================================
-# END OF MAIN.PY
-# ==========================================================
+    return {
+        "success": True,
+        "status": status,
+        "not_found": False,
+        "user_id": user_id,
+        "message": "User deleted and verified"
+    }

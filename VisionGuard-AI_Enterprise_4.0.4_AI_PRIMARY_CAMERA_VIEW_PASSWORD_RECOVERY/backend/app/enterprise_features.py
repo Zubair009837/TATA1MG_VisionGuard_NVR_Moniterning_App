@@ -113,13 +113,79 @@ def nvr_users() -> List[dict]:
 
 
 def _camera_key(camera: dict) -> str:
-    # Camera name is the most useful stable identity in a multi-NVR migration
-    # scenario; IP is retained as a fallback for unnamed cameras.
+    """
+    Stable identity of the physical camera.
+
+    Camera serial is preferred because camera name/IP/channel can change.
+    NVR serial is NOT part of this key because a camera must retain the
+    same identity when it moves between NVRs.
+    """
+    camera_serial = str(camera.get("serial", "")).strip().lower()
+    if camera_serial:
+        return f"camera_serial:{camera_serial}"
+
     name = str(camera.get("name", "")).strip().lower()
-    ip = str(camera.get("ip", "")).strip()
     if name and not name.startswith("camera "):
         return f"name:{name}"
-    return f"ip:{ip}" if ip else f"channel:{camera.get('id')}"
+
+    ip = str(camera.get("ip", "")).strip()
+    if ip:
+        return f"ip:{ip}"
+
+    return f"channel:{camera.get('id')}"
+
+
+_NVR_SERIAL_CACHE = {}
+
+
+def get_nvr_serial(nvr: dict) -> str:
+    """
+    Read the physical NVR serial number from Hikvision deviceInfo.
+    """
+    nvr_name = str(nvr.get("name", "")).strip()
+
+    if nvr_name in _NVR_SERIAL_CACHE:
+        return _NVR_SERIAL_CACHE[nvr_name]
+
+    try:
+        response = _nvr_request(
+            nvr,
+            "GET",
+            "/ISAPI/System/deviceInfo"
+        )
+
+        if not response.ok:
+            print(
+                f"[ENTERPRISE] NVR Serial Error | "
+                f"{nvr_name} | HTTP {response.status_code}"
+            )
+            return ""
+
+        root = ET.fromstring(response.text)
+
+        serial = ""
+
+        for tag in ("serialNumber", "serialNo", "serial"):
+            node = root.find(f".//{{*}}{tag}")
+            if node is not None and node.text:
+                serial = node.text.strip()
+                break
+
+        if serial:
+            _NVR_SERIAL_CACHE[nvr_name] = serial
+            print(
+                f"[ENTERPRISE] NVR SERIAL | "
+                f"{nvr_name} | {serial}"
+            )
+
+        return serial
+
+    except Exception as exc:
+        print(
+            f"[ENTERPRISE] NVR Serial Exception | "
+            f"{nvr_name} | {exc}"
+        )
+        return ""
 
 
 
@@ -252,11 +318,22 @@ def track_camera_assignment(camera: dict):
     """
     key = _camera_key(camera)
     now_dt = datetime.now()
+
+    current_nvr_name = camera.get("nvr", "Unknown NVR")
+    current_nvr_serial = ""
+
+    for configured_nvr in NVRS:
+        if configured_nvr.get("name") == current_nvr_name:
+            current_nvr_serial = get_nvr_serial(configured_nvr)
+            break
+
     current = {
         "identity": key,
         "camera": camera.get("name", "Unknown Camera"),
+        "camera_serial": camera.get("serial", ""),
         "ip": camera.get("ip", ""),
-        "nvr": camera.get("nvr", "Unknown NVR"),
+        "nvr": current_nvr_name,
+        "nvr_serial": current_nvr_serial,
         "channel": camera.get("id"),
         "last_seen": _now(),
     }
@@ -276,7 +353,11 @@ def track_camera_assignment(camera: dict):
             return None
 
         # Same NVR + same channel means stable. A channel change on the same NVR is also a movement event.
-        same_assignment = previous.get("nvr") == current["nvr"] and previous.get("channel") == current.get("channel")
+        same_assignment = (
+            bool(previous.get("nvr_serial"))
+            and bool(current.get("nvr_serial"))
+            and previous.get("nvr_serial") == current.get("nvr_serial")
+        )
         if same_assignment:
             if key in pending:
                 pending.pop(key, None)
@@ -288,7 +369,10 @@ def track_camera_assignment(camera: dict):
         # Camera is being seen under a different NVR or channel. Start/continue
         # the configured confirmation timer without changing the confirmed baseline yet.
         candidate = pending.get(key)
-        if not candidate or candidate.get("nvr") != current["nvr"] or candidate.get("channel") != current.get("channel"):
+        if (
+            not candidate
+            or candidate.get("nvr_serial") != current.get("nvr_serial")
+        ):
             pending[key] = {
                 "started_at": now_dt.isoformat(),
                 "candidate": current,
@@ -319,13 +403,20 @@ def track_camera_assignment(camera: dict):
             "camera": current["camera"],
             "ip": current["ip"],
             "previous_nvr": previous.get("nvr"),
+            "previous_nvr_serial": previous.get("nvr_serial", ""),
             "previous_channel": previous.get("channel"),
             "current_nvr": current["nvr"],
+            "current_nvr_serial": current.get("nvr_serial", ""),
             "current_channel": current.get("channel"),
             "confirmation_seconds": MOVEMENT_CONFIRMATION_SECONDS,
             "details": (
-                f"Camera remained on {current['nvr']} CH-{current.get('channel')} for "
-                f"{MOVEMENT_CONFIRMATION_SECONDS} seconds. Previous assignment: {previous.get('nvr')} CH-{previous.get('channel')}."
+                f"Camera moved from {previous.get('nvr')} "
+                f"(Serial: {previous.get('nvr_serial', '-')}) "
+                f"to {current['nvr']} "
+                f"(Serial: {current.get('nvr_serial', '-')}). "
+                f"Previous Channel: CH-{previous.get('channel', '-')}. "
+                f"Current Channel: CH-{current.get('channel', '-')}. "
+                f"Confirmed after {MOVEMENT_CONFIRMATION_SECONDS} seconds."
             ),
         }
         history = _load_json(MOVEMENT_FILE, [])
@@ -351,8 +442,10 @@ def track_camera_assignment(camera: dict):
             camera=current["camera"],
             ip=current["ip"],
             old_nvr=previous.get("nvr", "-"),
+            old_nvr_serial=previous.get("nvr_serial", "-"),
             old_channel=previous.get("channel", "-"),
             new_nvr=current["nvr"],
+            new_nvr_serial=current.get("nvr_serial", "-"),
             new_channel=current.get("channel", "-"),
             event_time=current["last_seen"],
         )

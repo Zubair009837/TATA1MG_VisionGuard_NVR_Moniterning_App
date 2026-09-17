@@ -6488,6 +6488,3843 @@
         "time_drift": true,
         "checked_at": "2026-09-12 15:33:02"
       }
+    },
+    {
+      "time": "2026-09-12 16:23:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T16:22:01+05:30",
+        "difference_seconds": 60.2,
+        "signed_difference_seconds": 60.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:23:01"
+      }
+    },
+    {
+      "time": "2026-09-12 16:23:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T16:22:00+05:30",
+        "difference_seconds": 61.4,
+        "signed_difference_seconds": 61.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:23:01"
+      }
+    },
+    {
+      "time": "2026-09-12 16:23:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "nvr": "NVR-11",
+        "ip": "192.168.1.13",
+        "nvr_time": "2026-09-12T16:14:04+05:30",
+        "difference_seconds": 537.5,
+        "signed_difference_seconds": 537.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:23:01"
+      }
+    },
+    {
+      "time": "2026-09-12 16:23:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-12T16:08:53+05:30",
+        "difference_seconds": 848.6,
+        "signed_difference_seconds": 848.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:23:01"
+      }
+    },
+    {
+      "time": "2026-09-12 16:30:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T16:29:17+05:30",
+        "difference_seconds": 60.3,
+        "signed_difference_seconds": 60.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:30:17"
+      }
+    },
+    {
+      "time": "2026-09-12 16:30:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T16:29:17+05:30",
+        "difference_seconds": 60.5,
+        "signed_difference_seconds": 60.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:30:17"
+      }
+    },
+    {
+      "time": "2026-09-12 16:30:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "nvr": "NVR-11",
+        "ip": "192.168.1.13",
+        "nvr_time": "2026-09-12T16:21:20+05:30",
+        "difference_seconds": 537.6,
+        "signed_difference_seconds": 537.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:30:17"
+      }
+    },
+    {
+      "time": "2026-09-12 16:30:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-12T16:16:09+05:30",
+        "difference_seconds": 848.6,
+        "signed_difference_seconds": 848.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 16:30:17"
+      }
+    },
+    {
+      "time": "2026-09-12 18:58:09",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T18:57:08+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 18:58:09"
+      }
+    },
+    {
+      "time": "2026-09-12 18:58:09",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T18:57:09+05:30",
+        "difference_seconds": 60.9,
+        "signed_difference_seconds": 60.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 18:58:09"
+      }
+    },
+    {
+      "time": "2026-09-12 18:58:09",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "nvr": "NVR-11",
+        "ip": "192.168.1.13",
+        "nvr_time": "2026-09-12T18:49:12+05:30",
+        "difference_seconds": 538.0,
+        "signed_difference_seconds": 538.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 18:58:09"
+      }
+    },
+    {
+      "time": "2026-09-12 18:58:10",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-12T18:44:00+05:30",
+        "difference_seconds": 850.1,
+        "signed_difference_seconds": 850.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 18:58:10"
+      }
+    },
+    {
+      "time": "2026-09-12 19:15:11",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-12T19:01:00+05:30",
+        "new_time": "2026-09-12T19:15:10+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-12T19:15:11"
+      }
+    },
+    {
+      "time": "2026-09-12 19:27:42",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T19:26:41+05:30",
+        "difference_seconds": 61.6,
+        "signed_difference_seconds": 61.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:27:42"
+      }
+    },
+    {
+      "time": "2026-09-12 19:27:43",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T19:26:42+05:30",
+        "difference_seconds": 61.2,
+        "signed_difference_seconds": 61.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:27:43"
+      }
+    },
+    {
+      "time": "2026-09-12 19:27:43",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "nvr": "NVR-11",
+        "ip": "192.168.1.13",
+        "nvr_time": "2026-09-12T19:18:45+05:30",
+        "difference_seconds": 538.3,
+        "signed_difference_seconds": 538.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:27:43"
+      }
+    },
+    {
+      "time": "2026-09-12 19:28:25",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T19:27:23+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:28:25"
+      }
+    },
+    {
+      "time": "2026-09-12 19:28:25",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T19:27:25+05:30",
+        "difference_seconds": 60.8,
+        "signed_difference_seconds": 60.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:28:25"
+      }
+    },
+    {
+      "time": "2026-09-12 19:28:26",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "nvr": "NVR-11",
+        "ip": "192.168.1.13",
+        "nvr_time": "2026-09-12T19:19:28+05:30",
+        "difference_seconds": 538.1,
+        "signed_difference_seconds": 538.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 19:28:26"
+      }
+    },
+    {
+      "time": "2026-09-12 19:39:32",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-11",
+      "ip": "192.168.1.13",
+      "details": {
+        "old_time": "2026-09-12T19:30:33+05:30",
+        "new_time": "2026-09-12T19:39:31+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-12T19:39:32"
+      }
+    },
+    {
+      "time": "2026-09-12 19:40:45",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-12T19:40:44+05:30",
+        "new_time": "2026-09-12T19:40:44+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-12T19:40:45"
+      }
+    },
+    {
+      "time": "2026-09-12 20:07:32",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T20:06:31+05:30",
+        "difference_seconds": 61.8,
+        "signed_difference_seconds": 61.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:07:32"
+      }
+    },
+    {
+      "time": "2026-09-12 20:07:33",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T20:06:32+05:30",
+        "difference_seconds": 61.4,
+        "signed_difference_seconds": 61.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:07:33"
+      }
+    },
+    {
+      "time": "2026-09-12 20:10:54",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T20:09:52+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:10:54"
+      }
+    },
+    {
+      "time": "2026-09-12 20:10:54",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T20:09:54+05:30",
+        "difference_seconds": 60.7,
+        "signed_difference_seconds": 60.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:10:54"
+      }
+    },
+    {
+      "time": "2026-09-12 20:22:31",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T20:21:30+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:22:31"
+      }
+    },
+    {
+      "time": "2026-09-12 20:22:32",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T20:21:31+05:30",
+        "difference_seconds": 61.5,
+        "signed_difference_seconds": 61.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 20:22:32"
+      }
+    },
+    {
+      "time": "2026-09-12 22:21:10",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T22:20:08+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:21:10"
+      }
+    },
+    {
+      "time": "2026-09-12 22:21:10",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T22:20:10+05:30",
+        "difference_seconds": 60.7,
+        "signed_difference_seconds": 60.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:21:10"
+      }
+    },
+    {
+      "time": "2026-09-12 22:24:29",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T22:23:27+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:24:29"
+      }
+    },
+    {
+      "time": "2026-09-12 22:24:29",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T22:23:29+05:30",
+        "difference_seconds": 60.8,
+        "signed_difference_seconds": 60.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:24:29"
+      }
+    },
+    {
+      "time": "2026-09-12 22:55:41",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T22:54:39+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:55:41"
+      }
+    },
+    {
+      "time": "2026-09-12 22:55:41",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T22:54:41+05:30",
+        "difference_seconds": 60.7,
+        "signed_difference_seconds": 60.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 22:55:41"
+      }
+    },
+    {
+      "time": "2026-09-12 23:20:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T23:19:54+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 23:20:56"
+      }
+    },
+    {
+      "time": "2026-09-12 23:20:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T23:19:56+05:30",
+        "difference_seconds": 60.7,
+        "signed_difference_seconds": 60.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 23:20:56"
+      }
+    },
+    {
+      "time": "2026-09-12 23:24:09",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-12T23:23:07+05:30",
+        "difference_seconds": 62.6,
+        "signed_difference_seconds": 62.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 23:24:09"
+      }
+    },
+    {
+      "time": "2026-09-12 23:24:10",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-12T23:23:09+05:30",
+        "difference_seconds": 61.1,
+        "signed_difference_seconds": 61.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-12 23:24:10"
+      }
+    },
+    {
+      "time": "2026-09-13 00:12:27",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T00:11:26+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:12:27"
+      }
+    },
+    {
+      "time": "2026-09-13 00:12:28",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T00:11:27+05:30",
+        "difference_seconds": 61.5,
+        "signed_difference_seconds": 61.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:12:28"
+      }
+    },
+    {
+      "time": "2026-09-13 00:15:07",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T00:14:06+05:30",
+        "difference_seconds": 61.9,
+        "signed_difference_seconds": 61.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:15:07"
+      }
+    },
+    {
+      "time": "2026-09-13 00:15:08",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T00:14:07+05:30",
+        "difference_seconds": 61.3,
+        "signed_difference_seconds": 61.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:15:08"
+      }
+    },
+    {
+      "time": "2026-09-13 00:27:34",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T00:26:33+05:30",
+        "difference_seconds": 61.6,
+        "signed_difference_seconds": 61.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:27:34"
+      }
+    },
+    {
+      "time": "2026-09-13 00:27:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T00:26:34+05:30",
+        "difference_seconds": 61.1,
+        "signed_difference_seconds": 61.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 00:27:35"
+      }
+    },
+    {
+      "time": "2026-09-13 11:58:46",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T11:57:43+05:30",
+        "difference_seconds": 63.9,
+        "signed_difference_seconds": 63.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 11:58:46"
+      }
+    },
+    {
+      "time": "2026-09-13 11:58:48",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T11:57:45+05:30",
+        "difference_seconds": 63.2,
+        "signed_difference_seconds": 63.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 11:58:48"
+      }
+    },
+    {
+      "time": "2026-09-13 11:58:48",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T11:57:47+05:30",
+        "difference_seconds": 61.3,
+        "signed_difference_seconds": 61.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 11:58:48"
+      }
+    },
+    {
+      "time": "2026-09-13 11:59:45",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T11:58:42+05:30",
+        "difference_seconds": 63.5,
+        "signed_difference_seconds": 63.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 11:59:45"
+      }
+    },
+    {
+      "time": "2026-09-13 11:59:45",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T11:58:44+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 11:59:45"
+      }
+    },
+    {
+      "time": "2026-09-13 12:11:23",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:10:20+05:30",
+        "difference_seconds": 63.4,
+        "signed_difference_seconds": 63.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:11:23"
+      }
+    },
+    {
+      "time": "2026-09-13 12:11:23",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:10:22+05:30",
+        "difference_seconds": 61.6,
+        "signed_difference_seconds": 61.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:11:23"
+      }
+    },
+    {
+      "time": "2026-09-13 12:12:40",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:11:37+05:30",
+        "difference_seconds": 63.7,
+        "signed_difference_seconds": 63.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:12:40"
+      }
+    },
+    {
+      "time": "2026-09-13 12:12:40",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:11:39+05:30",
+        "difference_seconds": 61.9,
+        "signed_difference_seconds": 61.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:12:40"
+      }
+    },
+    {
+      "time": "2026-09-13 12:17:11",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:16:09+05:30",
+        "difference_seconds": 62.8,
+        "signed_difference_seconds": 62.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:17:11"
+      }
+    },
+    {
+      "time": "2026-09-13 12:17:11",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:16:10+05:30",
+        "difference_seconds": 62.0,
+        "signed_difference_seconds": 62.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:17:11"
+      }
+    },
+    {
+      "time": "2026-09-13 12:22:49",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:21:46+05:30",
+        "difference_seconds": 63.0,
+        "signed_difference_seconds": 63.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:22:48"
+      }
+    },
+    {
+      "time": "2026-09-13 12:22:49",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:21:47+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:22:49"
+      }
+    },
+    {
+      "time": "2026-09-13 12:25:24",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:24:21+05:30",
+        "difference_seconds": 63.0,
+        "signed_difference_seconds": 63.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:25:23"
+      }
+    },
+    {
+      "time": "2026-09-13 12:25:24",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:24:23+05:30",
+        "difference_seconds": 61.2,
+        "signed_difference_seconds": 61.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:25:24"
+      }
+    },
+    {
+      "time": "2026-09-13 12:30:29",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:29:27+05:30",
+        "difference_seconds": 62.8,
+        "signed_difference_seconds": 62.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:30:29"
+      }
+    },
+    {
+      "time": "2026-09-13 12:30:30",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:29:28+05:30",
+        "difference_seconds": 62.0,
+        "signed_difference_seconds": 62.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:30:30"
+      }
+    },
+    {
+      "time": "2026-09-13 12:52:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T12:51:01+05:30",
+        "difference_seconds": 63.2,
+        "signed_difference_seconds": 63.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:52:04"
+      }
+    },
+    {
+      "time": "2026-09-13 12:52:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T12:51:03+05:30",
+        "difference_seconds": 61.3,
+        "signed_difference_seconds": 61.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 12:52:04"
+      }
+    },
+    {
+      "time": "2026-09-13 13:23:00",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T13:21:57+05:30",
+        "difference_seconds": 63.3,
+        "signed_difference_seconds": 63.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 13:23:00"
+      }
+    },
+    {
+      "time": "2026-09-13 13:23:00",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T13:21:59+05:30",
+        "difference_seconds": 61.5,
+        "signed_difference_seconds": 61.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 13:23:00"
+      }
+    },
+    {
+      "time": "2026-09-13 13:37:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T13:36:14+05:30",
+        "difference_seconds": 63.5,
+        "signed_difference_seconds": 63.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 13:37:17"
+      }
+    },
+    {
+      "time": "2026-09-13 13:37:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T13:36:16+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 13:37:17"
+      }
+    },
+    {
+      "time": "2026-09-13 15:46:21",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T15:45:18+05:30",
+        "difference_seconds": 63.6,
+        "signed_difference_seconds": 63.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 15:46:21"
+      }
+    },
+    {
+      "time": "2026-09-13 15:46:21",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T15:45:20+05:30",
+        "difference_seconds": 61.8,
+        "signed_difference_seconds": 61.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 15:46:21"
+      }
+    },
+    {
+      "time": "2026-09-13 16:06:59",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:05:56+05:30",
+        "difference_seconds": 63.7,
+        "signed_difference_seconds": 63.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:06:59"
+      }
+    },
+    {
+      "time": "2026-09-13 16:06:59",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:05:58+05:30",
+        "difference_seconds": 61.9,
+        "signed_difference_seconds": 61.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:06:59"
+      }
+    },
+    {
+      "time": "2026-09-13 16:08:37",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:07:34+05:30",
+        "difference_seconds": 63.8,
+        "signed_difference_seconds": 63.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:08:37"
+      }
+    },
+    {
+      "time": "2026-09-13 16:08:37",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:07:36+05:30",
+        "difference_seconds": 62.0,
+        "signed_difference_seconds": 62.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:08:37"
+      }
+    },
+    {
+      "time": "2026-09-13 16:14:08",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:13:05+05:30",
+        "difference_seconds": 63.7,
+        "signed_difference_seconds": 63.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:14:08"
+      }
+    },
+    {
+      "time": "2026-09-13 16:14:08",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:13:07+05:30",
+        "difference_seconds": 61.9,
+        "signed_difference_seconds": 61.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:14:08"
+      }
+    },
+    {
+      "time": "2026-09-13 16:15:47",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:14:44+05:30",
+        "difference_seconds": 63.1,
+        "signed_difference_seconds": 63.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:15:47"
+      }
+    },
+    {
+      "time": "2026-09-13 16:15:47",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:14:46+05:30",
+        "difference_seconds": 61.3,
+        "signed_difference_seconds": 61.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:15:47"
+      }
+    },
+    {
+      "time": "2026-09-13 16:38:06",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:37:03+05:30",
+        "difference_seconds": 63.5,
+        "signed_difference_seconds": 63.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:38:06"
+      }
+    },
+    {
+      "time": "2026-09-13 16:38:06",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:37:05+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:38:06"
+      }
+    },
+    {
+      "time": "2026-09-13 16:38:53",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:37:50+05:30",
+        "difference_seconds": 63.5,
+        "signed_difference_seconds": 63.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:38:53"
+      }
+    },
+    {
+      "time": "2026-09-13 16:38:53",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:37:52+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:38:53"
+      }
+    },
+    {
+      "time": "2026-09-13 16:47:37",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:46:34+05:30",
+        "difference_seconds": 63.6,
+        "signed_difference_seconds": 63.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:47:37"
+      }
+    },
+    {
+      "time": "2026-09-13 16:47:37",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:46:36+05:30",
+        "difference_seconds": 61.8,
+        "signed_difference_seconds": 61.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:47:37"
+      }
+    },
+    {
+      "time": "2026-09-13 16:49:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:48:01+05:30",
+        "difference_seconds": 63.6,
+        "signed_difference_seconds": 63.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:49:04"
+      }
+    },
+    {
+      "time": "2026-09-13 16:49:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:48:03+05:30",
+        "difference_seconds": 61.8,
+        "signed_difference_seconds": 61.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:49:04"
+      }
+    },
+    {
+      "time": "2026-09-13 16:50:39",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T16:49:36+05:30",
+        "difference_seconds": 63.5,
+        "signed_difference_seconds": 63.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:50:39"
+      }
+    },
+    {
+      "time": "2026-09-13 16:50:39",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T16:49:38+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 16:50:39"
+      }
+    },
+    {
+      "time": "2026-09-13 17:04:47",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:03:44+05:30",
+        "difference_seconds": 63.1,
+        "signed_difference_seconds": 63.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:04:47"
+      }
+    },
+    {
+      "time": "2026-09-13 17:04:47",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:03:45+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:04:47"
+      }
+    },
+    {
+      "time": "2026-09-13 17:06:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:05:32+05:30",
+        "difference_seconds": 63.1,
+        "signed_difference_seconds": 63.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:06:35"
+      }
+    },
+    {
+      "time": "2026-09-13 17:06:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:05:33+05:30",
+        "difference_seconds": 62.3,
+        "signed_difference_seconds": 62.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:06:35"
+      }
+    },
+    {
+      "time": "2026-09-13 17:06:46",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:05:43+05:30",
+        "difference_seconds": 63.6,
+        "signed_difference_seconds": 63.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:06:46"
+      }
+    },
+    {
+      "time": "2026-09-13 17:06:46",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:05:45+05:30",
+        "difference_seconds": 61.7,
+        "signed_difference_seconds": 61.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:06:46"
+      }
+    },
+    {
+      "time": "2026-09-13 17:14:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:13:47+05:30",
+        "difference_seconds": 64.0,
+        "signed_difference_seconds": 64.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:14:51"
+      }
+    },
+    {
+      "time": "2026-09-13 17:14:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:13:49+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:14:51"
+      }
+    },
+    {
+      "time": "2026-09-13 17:14:57",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:13:54+05:30",
+        "difference_seconds": 63.9,
+        "signed_difference_seconds": 63.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:14:57"
+      }
+    },
+    {
+      "time": "2026-09-13 17:14:58",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:13:56+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:14:58"
+      }
+    },
+    {
+      "time": "2026-09-13 17:15:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:14:53+05:30",
+        "difference_seconds": 63.6,
+        "signed_difference_seconds": 63.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:15:56"
+      }
+    },
+    {
+      "time": "2026-09-13 17:15:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:14:55+05:30",
+        "difference_seconds": 61.8,
+        "signed_difference_seconds": 61.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:15:56"
+      }
+    },
+    {
+      "time": "2026-09-13 17:16:02",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:14:59+05:30",
+        "difference_seconds": 63.1,
+        "signed_difference_seconds": 63.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:16:02"
+      }
+    },
+    {
+      "time": "2026-09-13 17:16:02",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:15:00+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:16:02"
+      }
+    },
+    {
+      "time": "2026-09-13 17:16:34",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:15:31+05:30",
+        "difference_seconds": 63.3,
+        "signed_difference_seconds": 63.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:16:34"
+      }
+    },
+    {
+      "time": "2026-09-13 17:16:34",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:15:33+05:30",
+        "difference_seconds": 61.5,
+        "signed_difference_seconds": 61.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:16:34"
+      }
+    },
+    {
+      "time": "2026-09-13 17:19:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:18:47+05:30",
+        "difference_seconds": 64.0,
+        "signed_difference_seconds": 64.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:19:50"
+      }
+    },
+    {
+      "time": "2026-09-13 17:19:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:18:49+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:19:51"
+      }
+    },
+    {
+      "time": "2026-09-13 17:20:42",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:19:39+05:30",
+        "difference_seconds": 63.9,
+        "signed_difference_seconds": 63.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:20:42"
+      }
+    },
+    {
+      "time": "2026-09-13 17:20:43",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:19:41+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:20:43"
+      }
+    },
+    {
+      "time": "2026-09-13 17:21:48",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-6",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "NVR-6",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-13T17:20:45+05:30",
+        "difference_seconds": 63.7,
+        "signed_difference_seconds": 63.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:21:48"
+      }
+    },
+    {
+      "time": "2026-09-13 17:21:48",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-13T17:20:47+05:30",
+        "difference_seconds": 61.9,
+        "signed_difference_seconds": 61.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 17:21:48"
+      }
+    },
+    {
+      "time": "2026-09-13 18:23:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-7",
+      "ip": "192.168.1.9",
+      "details": {
+        "nvr": "NVR-7",
+        "ip": "192.168.1.9",
+        "nvr_time": "2026-09-13T05:23:27+05:30",
+        "difference_seconds": 46829.9,
+        "signed_difference_seconds": 46829.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 18:23:56"
+      }
+    },
+    {
+      "time": "2026-09-13 18:23:56",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "NVR-7",
+      "ip": "192.168.1.9",
+      "details": {
+        "old_time": "2026-09-13T18:23:44+05:30",
+        "new_time": "2026-09-13T05:23:27+05:30",
+        "offset_before_seconds": 7.5,
+        "offset_after_seconds": 46829.9,
+        "offset_change_seconds": 46822.4,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-13 18:23:56"
+      }
+    },
+    {
+      "time": "2026-09-13 18:25:57",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "NVR-7",
+      "ip": "192.168.1.9",
+      "details": {
+        "nvr": "NVR-7",
+        "ip": "192.168.1.9",
+        "nvr_time": "2026-09-13T18:25:55+05:30",
+        "difference_seconds": 2.6,
+        "signed_difference_seconds": 2.6,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-13 18:25:57"
+      }
+    },
+    {
+      "time": "2026-09-13 18:30:25",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-5",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "NVR-5",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-13T17:30:07+05:30",
+        "difference_seconds": 3618.6,
+        "signed_difference_seconds": 3618.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-13 18:30:25"
+      }
+    },
+    {
+      "time": "2026-09-13 18:30:25",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "NVR-5",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-13T18:30:19+05:30",
+        "new_time": "2026-09-13T17:30:07+05:30",
+        "offset_before_seconds": 1.0,
+        "offset_after_seconds": 3618.6,
+        "offset_change_seconds": 3617.6,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-13 18:30:25"
+      }
+    },
+    {
+      "time": "2026-09-13 18:31:50",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "NVR-5",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "NVR-5",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-13T18:31:47+05:30",
+        "difference_seconds": 3.4,
+        "signed_difference_seconds": 3.4,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-13 18:31:50"
+      }
+    },
+    {
+      "time": "2026-09-14 04:27:58",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T04:26:53+05:30",
+        "difference_seconds": 65.1,
+        "signed_difference_seconds": 65.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:27:58"
+      }
+    },
+    {
+      "time": "2026-09-14 04:27:58",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T04:26:56+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:27:58"
+      }
+    },
+    {
+      "time": "2026-09-14 04:29:21",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T04:28:16+05:30",
+        "difference_seconds": 65.0,
+        "signed_difference_seconds": 65.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:29:21"
+      }
+    },
+    {
+      "time": "2026-09-14 04:29:21",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T04:28:19+05:30",
+        "difference_seconds": 62.2,
+        "signed_difference_seconds": 62.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:29:21"
+      }
+    },
+    {
+      "time": "2026-09-14 04:32:18",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T04:31:14+05:30",
+        "difference_seconds": 64.9,
+        "signed_difference_seconds": 64.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:32:18"
+      }
+    },
+    {
+      "time": "2026-09-14 04:32:19",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T04:31:17+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:32:19"
+      }
+    },
+    {
+      "time": "2026-09-14 04:45:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T04:44:30+05:30",
+        "difference_seconds": 65.1,
+        "signed_difference_seconds": 65.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:45:35"
+      }
+    },
+    {
+      "time": "2026-09-14 04:45:36",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T04:44:34+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 04:45:36"
+      }
+    },
+    {
+      "time": "2026-09-14 12:23:32",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T12:22:28+05:30",
+        "difference_seconds": 64.6,
+        "signed_difference_seconds": 64.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:23:32"
+      }
+    },
+    {
+      "time": "2026-09-14 12:23:33",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T12:22:31+05:30",
+        "difference_seconds": 62.9,
+        "signed_difference_seconds": 62.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:23:33"
+      }
+    },
+    {
+      "time": "2026-09-14 12:35:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T12:34:00+05:30",
+        "difference_seconds": 64.8,
+        "signed_difference_seconds": 64.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:35:04"
+      }
+    },
+    {
+      "time": "2026-09-14 12:35:06",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T12:34:04+05:30",
+        "difference_seconds": 62.4,
+        "signed_difference_seconds": 62.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:35:06"
+      }
+    },
+    {
+      "time": "2026-09-14 12:36:08",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T12:35:03+05:30",
+        "difference_seconds": 65.4,
+        "signed_difference_seconds": 65.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:36:08"
+      }
+    },
+    {
+      "time": "2026-09-14 12:36:09",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T12:35:07+05:30",
+        "difference_seconds": 62.5,
+        "signed_difference_seconds": 62.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:36:09"
+      }
+    },
+    {
+      "time": "2026-09-14 12:58:54",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T12:57:49+05:30",
+        "difference_seconds": 65.1,
+        "signed_difference_seconds": 65.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:58:54"
+      }
+    },
+    {
+      "time": "2026-09-14 12:58:55",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T12:57:53+05:30",
+        "difference_seconds": 62.3,
+        "signed_difference_seconds": 62.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 12:58:55"
+      }
+    },
+    {
+      "time": "2026-09-14 13:04:06",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:03:01+05:30",
+        "difference_seconds": 65.4,
+        "signed_difference_seconds": 65.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:04:06"
+      }
+    },
+    {
+      "time": "2026-09-14 13:04:08",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:03:06+05:30",
+        "difference_seconds": 62.1,
+        "signed_difference_seconds": 62.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:04:08"
+      }
+    },
+    {
+      "time": "2026-09-14 13:06:30",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:05:25+05:30",
+        "difference_seconds": 65.5,
+        "signed_difference_seconds": 65.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:06:30"
+      }
+    },
+    {
+      "time": "2026-09-14 13:06:31",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:05:29+05:30",
+        "difference_seconds": 62.7,
+        "signed_difference_seconds": 62.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:06:31"
+      }
+    },
+    {
+      "time": "2026-09-14 13:15:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:14:00+05:30",
+        "difference_seconds": 64.6,
+        "signed_difference_seconds": 64.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:15:04"
+      }
+    },
+    {
+      "time": "2026-09-14 13:15:07",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:14:04+05:30",
+        "difference_seconds": 63.0,
+        "signed_difference_seconds": 63.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:15:06"
+      }
+    },
+    {
+      "time": "2026-09-14 13:16:05",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:15:01+05:30",
+        "difference_seconds": 64.8,
+        "signed_difference_seconds": 64.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:16:05"
+      }
+    },
+    {
+      "time": "2026-09-14 13:16:06",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:15:04+05:30",
+        "difference_seconds": 62.9,
+        "signed_difference_seconds": 62.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:16:06"
+      }
+    },
+    {
+      "time": "2026-09-14 13:22:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:21:30+05:30",
+        "difference_seconds": 65.9,
+        "signed_difference_seconds": 65.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:22:35"
+      }
+    },
+    {
+      "time": "2026-09-14 13:22:37",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:21:35+05:30",
+        "difference_seconds": 62.8,
+        "signed_difference_seconds": 62.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:22:37"
+      }
+    },
+    {
+      "time": "2026-09-14 13:27:44",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T13:26:39+05:30",
+        "difference_seconds": 65.7,
+        "signed_difference_seconds": 65.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:27:44"
+      }
+    },
+    {
+      "time": "2026-09-14 13:27:46",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T13:26:43+05:30",
+        "difference_seconds": 63.0,
+        "signed_difference_seconds": 63.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 13:27:46"
+      }
+    },
+    {
+      "time": "2026-09-14 16:07:15",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T16:06:10+05:30",
+        "difference_seconds": 65.9,
+        "signed_difference_seconds": 65.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 16:07:15"
+      }
+    },
+    {
+      "time": "2026-09-14 16:07:16",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T16:06:13+05:30",
+        "difference_seconds": 63.1,
+        "signed_difference_seconds": 63.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 16:07:16"
+      }
+    },
+    {
+      "time": "2026-09-14 17:06:35",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T17:05:30+05:30",
+        "difference_seconds": 65.9,
+        "signed_difference_seconds": 65.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 17:06:35"
+      }
+    },
+    {
+      "time": "2026-09-14 17:06:36",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T17:05:34+05:30",
+        "difference_seconds": 62.4,
+        "signed_difference_seconds": 62.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 17:06:36"
+      }
+    },
+    {
+      "time": "2026-09-14 17:40:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T17:39:45+05:30",
+        "difference_seconds": 66.5,
+        "signed_difference_seconds": 66.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 17:40:51"
+      }
+    },
+    {
+      "time": "2026-09-14 17:40:52",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T17:39:50+05:30",
+        "difference_seconds": 62.4,
+        "signed_difference_seconds": 62.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 17:40:52"
+      }
+    },
+    {
+      "time": "2026-09-14 18:42:29",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T18:41:23+05:30",
+        "difference_seconds": 65.9,
+        "signed_difference_seconds": 65.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 18:42:28"
+      }
+    },
+    {
+      "time": "2026-09-14 18:42:30",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T18:41:27+05:30",
+        "difference_seconds": 63.2,
+        "signed_difference_seconds": 63.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 18:42:30"
+      }
+    },
+    {
+      "time": "2026-09-14 18:52:31",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T18:51:26+05:30",
+        "difference_seconds": 65.9,
+        "signed_difference_seconds": 65.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 18:52:31"
+      }
+    },
+    {
+      "time": "2026-09-14 18:52:32",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-14T18:51:30+05:30",
+        "difference_seconds": 62.4,
+        "signed_difference_seconds": 62.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 18:52:32"
+      }
+    },
+    {
+      "time": "2026-09-14 19:26:42",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-14T18:26:20+05:30",
+        "difference_seconds": 3622.3,
+        "signed_difference_seconds": 3622.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-14 19:26:42"
+      }
+    },
+    {
+      "time": "2026-09-14 19:26:42",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-14T19:26:27+05:30",
+        "new_time": "2026-09-14T18:26:20+05:30",
+        "offset_before_seconds": 9.9,
+        "offset_after_seconds": 3622.3,
+        "offset_change_seconds": 3612.4,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-14 19:26:42"
+      }
+    },
+    {
+      "time": "2026-09-14 19:29:58",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-14T19:29:57+05:30",
+        "difference_seconds": 1.0,
+        "signed_difference_seconds": 1.0,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-14 19:29:57"
+      }
+    },
+    {
+      "time": "2026-09-15 00:11:56",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "B2B Dept NVR",
+      "ip": "192.168.1.5",
+      "details": {
+        "nvr": "B2B Dept NVR",
+        "ip": "192.168.1.5",
+        "nvr_time": "2026-09-15T00:10:24+05:30",
+        "difference_seconds": 70.8,
+        "signed_difference_seconds": 70.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 00:11:34"
+      }
+    },
+    {
+      "time": "2026-09-15 00:12:52",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "B2B Dept NVR",
+      "ip": "192.168.1.5",
+      "details": {
+        "old_time": "2026-09-15T00:08:18+05:30",
+        "new_time": "2026-09-15T00:10:24+05:30",
+        "offset_before_seconds": 7.3,
+        "offset_after_seconds": 70.8,
+        "offset_change_seconds": 63.5,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 00:11:34"
+      }
+    },
+    {
+      "time": "2026-09-15 00:15:24",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "B2B Dept NVR",
+      "ip": "192.168.1.5",
+      "details": {
+        "nvr": "B2B Dept NVR",
+        "ip": "192.168.1.5",
+        "nvr_time": "2026-09-15T00:15:15+05:30",
+        "difference_seconds": 8.6,
+        "signed_difference_seconds": 8.6,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-15 00:15:23"
+      }
+    },
+    {
+      "time": "2026-09-15 00:35:48",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "B2C Dept NVR",
+      "ip": "192.168.1.6",
+      "details": {
+        "nvr": "B2C Dept NVR",
+        "ip": "192.168.1.6",
+        "nvr_time": "2026-09-15T00:34:23+05:30",
+        "difference_seconds": 77.6,
+        "signed_difference_seconds": 77.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 00:35:40"
+      }
+    },
+    {
+      "time": "2026-09-15 00:36:18",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "B2C Dept NVR",
+      "ip": "192.168.1.6",
+      "details": {
+        "old_time": "2026-09-15T00:30:46+05:30",
+        "new_time": "2026-09-15T00:34:23+05:30",
+        "offset_before_seconds": 8.0,
+        "offset_after_seconds": 77.6,
+        "offset_change_seconds": 69.6,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 00:35:40"
+      }
+    },
+    {
+      "time": "2026-09-15 00:36:49",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "B2C Dept NVR",
+      "ip": "192.168.1.6",
+      "details": {
+        "nvr": "B2C Dept NVR",
+        "ip": "192.168.1.6",
+        "nvr_time": "2026-09-15T00:36:46+05:30",
+        "difference_seconds": 3.6,
+        "signed_difference_seconds": 3.6,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-15 00:36:49"
+      }
+    },
+    {
+      "time": "2026-09-15 01:10:45",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inbound Dept NVR",
+      "ip": "192.168.1.4",
+      "details": {
+        "nvr": "Inbound Dept NVR",
+        "ip": "192.168.1.4",
+        "nvr_time": "2026-09-15T01:09:05+05:30",
+        "difference_seconds": 97.4,
+        "signed_difference_seconds": 97.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 01:10:42"
+      }
+    },
+    {
+      "time": "2026-09-15 01:10:53",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "Inbound Dept NVR",
+      "ip": "192.168.1.4",
+      "details": {
+        "old_time": "2026-09-15T01:06:34+05:30",
+        "new_time": "2026-09-15T01:09:05+05:30",
+        "offset_before_seconds": 4.7,
+        "offset_after_seconds": 97.4,
+        "offset_change_seconds": 92.7,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 01:10:42"
+      }
+    },
+    {
+      "time": "2026-09-15 01:11:37",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "Inbound Dept NVR",
+      "ip": "192.168.1.4",
+      "details": {
+        "nvr": "Inbound Dept NVR",
+        "ip": "192.168.1.4",
+        "nvr_time": "2026-09-15T01:11:32+05:30",
+        "difference_seconds": 5.3,
+        "signed_difference_seconds": 5.3,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-15 01:11:37"
+      }
+    },
+    {
+      "time": "2026-09-15 02:23:54",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-9",
+      "ip": "192.168.1.11",
+      "details": {
+        "nvr": "NVR-9",
+        "ip": "192.168.1.11",
+        "nvr_time": "2026-09-15T02:22:02+05:30",
+        "difference_seconds": 106.4,
+        "signed_difference_seconds": 106.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 02:23:48"
+      }
+    },
+    {
+      "time": "2026-09-15 02:26:50",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "NVR-9",
+      "ip": "192.168.1.11",
+      "details": {
+        "old_time": "2026-09-15T02:18:55+05:30",
+        "new_time": "2026-09-15T02:22:02+05:30",
+        "offset_before_seconds": 10.1,
+        "offset_after_seconds": 106.4,
+        "offset_change_seconds": 96.3,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 02:23:48"
+      }
+    },
+    {
+      "time": "2026-09-15 02:26:57",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "NVR-9",
+      "ip": "192.168.1.11",
+      "details": {
+        "nvr": "NVR-9",
+        "ip": "192.168.1.11",
+        "nvr_time": "2026-09-15T02:26:47+05:30",
+        "difference_seconds": 10.4,
+        "signed_difference_seconds": 10.4,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-15 02:26:57"
+      }
+    },
+    {
+      "time": "2026-09-15 03:28:26",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-15T03:23:04+05:30",
+        "new_time": "2026-09-15T03:25:43+05:30",
+        "offset_before_seconds": 67.8,
+        "offset_after_seconds": 161.5,
+        "offset_change_seconds": 93.7,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 03:28:24"
+      }
+    },
+    {
+      "time": "2026-09-15 05:38:38",
+      "type": "NVR_TIME_CHANGE_CANDIDATE",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "old_time": "2026-09-15T05:33:53+05:30",
+        "new_time": "2026-09-15T05:36:11+05:30",
+        "offset_before_seconds": 65.3,
+        "offset_after_seconds": 141.1,
+        "offset_change_seconds": 75.8,
+        "confirm_after_seconds": 30,
+        "detected_at": "2026-09-15 05:38:32"
+      }
+    },
+    {
+      "time": "2026-09-15 05:43:44",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "old_time": "2026-09-15T05:39:37+05:30",
+        "new_time": "2026-09-15T05:40:57+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-15T05:40:34",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-15 05:56:07",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-15T05:53:24+05:30",
+        "difference_seconds": 161.3,
+        "signed_difference_seconds": 161.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 05:56:05"
+      }
+    },
+    {
+      "time": "2026-09-15 12:54:28",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T12:53:21+05:30",
+        "difference_seconds": 67.8,
+        "signed_difference_seconds": 67.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 12:54:28"
+      }
+    },
+    {
+      "time": "2026-09-15 12:54:29",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-15T12:51:48+05:30",
+        "difference_seconds": 161.0,
+        "signed_difference_seconds": 161.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 12:54:29"
+      }
+    },
+    {
+      "time": "2026-09-15 13:37:16",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "NVR-10",
+      "ip": "192.168.1.12",
+      "details": {
+        "nvr": "NVR-10",
+        "ip": "192.168.1.12",
+        "nvr_time": "2026-09-15T13:37:14+05:30",
+        "difference_seconds": 3.0,
+        "signed_difference_seconds": 3.0,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-15 13:37:16"
+      }
+    },
+    {
+      "time": "2026-09-15 17:20:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T17:18:53+05:30",
+        "difference_seconds": 68.0,
+        "signed_difference_seconds": 68.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 17:20:01"
+      }
+    },
+    {
+      "time": "2026-09-15 17:29:40",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T17:28:32+05:30",
+        "difference_seconds": 68.4,
+        "signed_difference_seconds": 68.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 17:29:40"
+      }
+    },
+    {
+      "time": "2026-09-15 17:52:04",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T17:50:56+05:30",
+        "difference_seconds": 68.4,
+        "signed_difference_seconds": 68.4,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 17:52:04"
+      }
+    },
+    {
+      "time": "2026-09-15 17:53:57",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T17:52:50+05:30",
+        "difference_seconds": 67.6,
+        "signed_difference_seconds": 67.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 17:53:57"
+      }
+    },
+    {
+      "time": "2026-09-15 19:20:17",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-15T19:19:10+05:30",
+        "difference_seconds": 67.8,
+        "signed_difference_seconds": 67.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-15 19:20:17"
+      }
+    },
+    {
+      "time": "2026-09-16 00:19:59",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T00:18:50+05:30",
+        "difference_seconds": 69.2,
+        "signed_difference_seconds": 69.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 00:19:59"
+      }
+    },
+    {
+      "time": "2026-09-16 00:23:55",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T00:22:46+05:30",
+        "difference_seconds": 69.5,
+        "signed_difference_seconds": 69.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 00:23:55"
+      }
+    },
+    {
+      "time": "2026-09-16 00:33:32",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T00:32:24+05:30",
+        "difference_seconds": 68.9,
+        "signed_difference_seconds": 68.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 00:33:32"
+      }
+    },
+    {
+      "time": "2026-09-16 10:59:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T10:58:42+05:30",
+        "difference_seconds": 69.2,
+        "signed_difference_seconds": 69.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 10:59:51"
+      }
+    },
+    {
+      "time": "2026-09-16 11:04:01",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "B2B Dept NVR",
+      "ip": "192.168.1.5",
+      "details": {
+        "old_time": "2026-09-16T11:03:51+05:30",
+        "new_time": "2026-09-16T11:03:51+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T11:04:01"
+      }
+    },
+    {
+      "time": "2026-09-16 11:48:15",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T11:47:05+05:30",
+        "difference_seconds": 70.2,
+        "signed_difference_seconds": 70.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 11:48:15"
+      }
+    },
+    {
+      "time": "2026-09-16 13:39:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T13:38:41+05:30",
+        "difference_seconds": 70.8,
+        "signed_difference_seconds": 70.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 13:39:51"
+      }
+    },
+    {
+      "time": "2026-09-16 14:06:53",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T14:05:43+05:30",
+        "difference_seconds": 70.8,
+        "signed_difference_seconds": 70.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 14:06:53"
+      }
+    },
+    {
+      "time": "2026-09-16 15:31:51",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T15:30:41+05:30",
+        "difference_seconds": 70.3,
+        "signed_difference_seconds": 70.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 15:31:51"
+      }
+    },
+    {
+      "time": "2026-09-16 17:50:43",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T17:49:33+05:30",
+        "difference_seconds": 70.3,
+        "signed_difference_seconds": 70.3,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 17:50:43"
+      }
+    },
+    {
+      "time": "2026-09-16 17:52:07",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-16T17:45:38+05:30",
+        "difference_seconds": 389.9,
+        "signed_difference_seconds": 389.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 17:52:07"
+      }
+    },
+    {
+      "time": "2026-09-16 17:52:07",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-16T17:51:53+05:30",
+        "new_time": "2026-09-16T17:45:38+05:30",
+        "offset_before_seconds": 9.8,
+        "offset_after_seconds": 389.9,
+        "offset_change_seconds": 380.1,
+        "server_time": "2026-09-16 17:52:07",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 17:52:12",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-16T17:45:42+05:30",
+        "new_time": "2026-09-16T17:52:11+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T17:52:11",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 17:53:19",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T17:52:45+05:30",
+        "difference_seconds": 86434.6,
+        "signed_difference_seconds": 86434.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 17:53:19"
+      }
+    },
+    {
+      "time": "2026-09-16 17:53:19",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-16T17:53:12+05:30",
+        "new_time": "2026-09-15T17:52:45+05:30",
+        "offset_before_seconds": 1.4,
+        "offset_after_seconds": 86434.6,
+        "offset_change_seconds": 86433.2,
+        "server_time": "2026-09-16 17:53:19",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 17:53:23",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T17:52:45+05:30",
+        "new_time": "2026-09-15T17:52:45+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T17:53:22",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 18:09:12",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T18:08:02+05:30",
+        "difference_seconds": 70.8,
+        "signed_difference_seconds": 70.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 18:09:12"
+      }
+    },
+    {
+      "time": "2026-09-16 18:10:39",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-16T18:10:36+05:30",
+        "difference_seconds": 3.6,
+        "signed_difference_seconds": 3.6,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-16 18:10:39"
+      }
+    },
+    {
+      "time": "2026-09-16 18:10:39",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-16T18:09:23+05:30",
+        "new_time": "2026-09-16T18:10:36+05:30",
+        "offset_before_seconds": 71.1,
+        "offset_after_seconds": 3.6,
+        "offset_change_seconds": 67.5,
+        "server_time": "2026-09-16 18:10:39",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 18:10:43",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-16T18:10:41+05:30",
+        "new_time": "2026-09-16T18:10:43+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T18:10:42",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 18:12:01",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T18:11:49+05:30",
+        "difference_seconds": 172812.7,
+        "signed_difference_seconds": 172812.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 18:12:01"
+      }
+    },
+    {
+      "time": "2026-09-16 18:12:01",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-16T18:11:46+05:30",
+        "new_time": "2026-09-14T18:11:49+05:30",
+        "offset_before_seconds": 9.1,
+        "offset_after_seconds": 172812.7,
+        "offset_change_seconds": 172803.6,
+        "server_time": "2026-09-16 18:12:01",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 18:12:04",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-14T18:11:52+05:30",
+        "new_time": "2026-09-14T18:11:52+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T18:12:04",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 20:40:19",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T20:40:11+05:30",
+        "difference_seconds": 86408.9,
+        "signed_difference_seconds": 86408.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 20:40:19"
+      }
+    },
+    {
+      "time": "2026-09-16 20:40:19",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-16T20:40:09+05:30",
+        "new_time": "2026-09-15T20:40:11+05:30",
+        "offset_before_seconds": 5.4,
+        "offset_after_seconds": 86408.9,
+        "offset_change_seconds": 86403.5,
+        "server_time": "2026-09-16 20:40:19",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 20:40:24",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T20:40:11+05:30",
+        "new_time": "2026-09-16T20:40:23+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T20:40:23",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:26:40",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-15T22:26:20+05:30",
+        "difference_seconds": 86420.1,
+        "signed_difference_seconds": 86420.1,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:26:40"
+      }
+    },
+    {
+      "time": "2026-09-16 22:26:40",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-16T22:26:18+05:30",
+        "new_time": "2026-09-15T22:26:20+05:30",
+        "offset_before_seconds": 16.8,
+        "offset_after_seconds": 86420.1,
+        "offset_change_seconds": 86403.3,
+        "server_time": "2026-09-16 22:26:40",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:26:45",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-15T22:26:19+05:30",
+        "new_time": "2026-09-15T22:26:18+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:26:44",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:26:53",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-15T22:26:18+05:30",
+        "difference_seconds": 86435.9,
+        "signed_difference_seconds": 86435.9,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:26:53"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:00",
+      "type": "NVR_TIME_DRIFT_RECOVERED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-16T22:28:55+05:30",
+        "difference_seconds": 5.6,
+        "signed_difference_seconds": 5.6,
+        "threshold_seconds": 60,
+        "time_drift": false,
+        "checked_at": "2026-09-16 22:29:00"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:00",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-15T22:28:06+05:30",
+        "new_time": "2026-09-16T22:28:55+05:30",
+        "offset_before_seconds": 86449.4,
+        "offset_after_seconds": 5.6,
+        "offset_change_seconds": 86443.8,
+        "server_time": "2026-09-16 22:29:00",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:04",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-16T22:28:57+05:30",
+        "new_time": "2026-09-16T22:29:03+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:29:03",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:55",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-09T22:29:36+05:30",
+        "difference_seconds": 604819.0,
+        "signed_difference_seconds": 604819.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:29:55"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:55",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-16T22:29:48+05:30",
+        "new_time": "2026-09-09T22:29:36+05:30",
+        "offset_before_seconds": 1.7,
+        "offset_after_seconds": 604819.0,
+        "offset_change_seconds": 604817.3,
+        "server_time": "2026-09-16 22:29:55",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:29:59",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-09T22:29:36+05:30",
+        "new_time": "2026-09-16T22:29:58+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:29:58",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:31:00",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "nvr": "SRN & Other Dept NVR",
+        "ip": "192.168.1.7",
+        "nvr_time": "2026-09-15T22:30:48+05:30",
+        "difference_seconds": 86412.6,
+        "signed_difference_seconds": 86412.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:31:00"
+      }
+    },
+    {
+      "time": "2026-09-16 22:31:00",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-16T22:30:54+05:30",
+        "new_time": "2026-09-15T22:30:48+05:30",
+        "offset_before_seconds": 1.3,
+        "offset_after_seconds": 86412.6,
+        "offset_change_seconds": 86411.3,
+        "server_time": "2026-09-16 22:31:00",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:31:04",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "SRN & Other Dept NVR",
+      "ip": "192.168.1.7",
+      "details": {
+        "old_time": "2026-09-15T22:30:52+05:30",
+        "new_time": "2026-09-15T22:30:52+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:31:04",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:32:57",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T22:32:45+05:30",
+        "difference_seconds": 172812.8,
+        "signed_difference_seconds": 172812.8,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:32:57"
+      }
+    },
+    {
+      "time": "2026-09-16 22:32:57",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-16T22:32:50+05:30",
+        "new_time": "2026-09-14T22:32:45+05:30",
+        "offset_before_seconds": 2.5,
+        "offset_after_seconds": 172812.8,
+        "offset_change_seconds": 172810.3,
+        "server_time": "2026-09-16 22:32:57",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:33:02",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-14T22:32:49+05:30",
+        "new_time": "2026-09-16T22:33:01+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:33:01",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:33:43",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "nvr": "Inventory B, C & D location Dept NVR",
+        "ip": "192.168.1.8",
+        "nvr_time": "2026-09-14T22:33:12+05:30",
+        "difference_seconds": 172831.7,
+        "signed_difference_seconds": 172831.7,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-16 22:33:43"
+      }
+    },
+    {
+      "time": "2026-09-16 22:33:43",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-16T22:33:10+05:30",
+        "new_time": "2026-09-14T22:33:12+05:30",
+        "offset_before_seconds": 28.2,
+        "offset_after_seconds": 172831.7,
+        "offset_change_seconds": 172803.5,
+        "server_time": "2026-09-16 22:33:43",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-16 22:33:48",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "Inventory B, C & D location Dept NVR",
+      "ip": "192.168.1.8",
+      "details": {
+        "old_time": "2026-09-14T22:33:13+05:30",
+        "new_time": "2026-09-16T22:33:46+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-16T22:33:46",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 12:00:27",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T12:00:14+05:30",
+        "difference_seconds": 172814.0,
+        "signed_difference_seconds": 172814.0,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-17 12:00:27"
+      }
+    },
+    {
+      "time": "2026-09-17 12:00:28",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-17T12:00:19+05:30",
+        "new_time": "2026-09-15T12:00:14+05:30",
+        "offset_before_seconds": 3.8,
+        "offset_after_seconds": 172814.0,
+        "offset_change_seconds": 172810.2,
+        "server_time": "2026-09-17 12:00:27",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 12:00:32",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T12:00:18+05:30",
+        "new_time": "2026-09-17T12:00:31+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-17T12:00:31",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 13:04:49",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T13:04:38+05:30",
+        "difference_seconds": 172811.2,
+        "signed_difference_seconds": 172811.2,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-17 13:04:49"
+      }
+    },
+    {
+      "time": "2026-09-17 13:04:49",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-17T13:04:42+05:30",
+        "new_time": "2026-09-15T13:04:38+05:30",
+        "offset_before_seconds": 2.0,
+        "offset_after_seconds": 172811.2,
+        "offset_change_seconds": 172809.2,
+        "server_time": "2026-09-17 13:04:49",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 13:04:53",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T13:04:41+05:30",
+        "new_time": "2026-09-17T13:04:52+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-17T13:04:52",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 13:31:40",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T13:31:35+05:30",
+        "difference_seconds": 172805.6,
+        "signed_difference_seconds": 172805.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-17 13:31:40"
+      }
+    },
+    {
+      "time": "2026-09-17 13:31:40",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-17T13:31:33+05:30",
+        "new_time": "2026-09-15T13:31:35+05:30",
+        "offset_before_seconds": 2.3,
+        "offset_after_seconds": 172805.6,
+        "offset_change_seconds": 172803.3,
+        "server_time": "2026-09-17 13:31:40",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 13:31:45",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T13:31:38+05:30",
+        "new_time": "2026-09-17T13:31:44+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-17T13:31:44",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 14:05:05",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-14T14:04:58+05:30",
+        "difference_seconds": 259207.5,
+        "signed_difference_seconds": 259207.5,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-17 14:05:05"
+      }
+    },
+    {
+      "time": "2026-09-17 14:05:05",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-17T14:04:59+05:30",
+        "new_time": "2026-09-14T14:04:58+05:30",
+        "offset_before_seconds": 1.3,
+        "offset_after_seconds": 259207.5,
+        "offset_change_seconds": 259206.2,
+        "server_time": "2026-09-17 14:05:05",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 14:05:08",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-14T14:05:02+05:30",
+        "new_time": "2026-09-14T14:05:02+05:30",
+        "method": "System/time/localTime",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-17T14:05:08",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 16:03:22",
+      "type": "NVR_TIME_DRIFT",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "nvr": "NVR-12",
+        "ip": "192.168.1.14",
+        "nvr_time": "2026-09-15T16:03:16+05:30",
+        "difference_seconds": 172806.6,
+        "signed_difference_seconds": 172806.6,
+        "threshold_seconds": 60,
+        "time_drift": true,
+        "checked_at": "2026-09-17 16:03:22"
+      }
+    },
+    {
+      "time": "2026-09-17 16:03:22",
+      "type": "NVR_TIME_CHANGED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-17T16:03:15+05:30",
+        "new_time": "2026-09-15T16:03:16+05:30",
+        "offset_before_seconds": 2.4,
+        "offset_after_seconds": 172806.6,
+        "offset_change_seconds": 172804.2,
+        "server_time": "2026-09-17 16:03:22",
+        "reason": "CONFIRMED_NVR_CLOCK_CHANGE"
+      }
+    },
+    {
+      "time": "2026-09-17 16:03:27",
+      "type": "NVR_TIME_AUTO_SYNCED",
+      "nvr": "NVR-12",
+      "ip": "192.168.1.14",
+      "details": {
+        "old_time": "2026-09-15T16:03:19+05:30",
+        "new_time": "2026-09-17T16:03:26+05:30",
+        "method": "System/time XML",
+        "response": {
+          "status_code": "1",
+          "status_string": "OK",
+          "sub_status_code": "ok"
+        },
+        "server_time": "2026-09-17T16:03:26",
+        "reason": "AUTO_CONFIRMED_CLOCK_CHANGE"
+      }
     }
   ]
 }

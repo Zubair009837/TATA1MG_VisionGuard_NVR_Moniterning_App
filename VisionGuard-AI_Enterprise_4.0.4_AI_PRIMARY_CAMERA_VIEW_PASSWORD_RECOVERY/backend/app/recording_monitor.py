@@ -8,6 +8,7 @@ import time
 import uuid
 import requests
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 from datetime import datetime, timedelta
 from requests.auth import HTTPDigestAuth
@@ -17,7 +18,13 @@ from requests.auth import HTTPDigestAuth
 # ==========================================================
 
 try:
-    from .config import NVRS, RECORDING_LOSS_THRESHOLD_SECONDS, RECORDING_INDEX_DELAY_SECONDS, RECORDING_SEARCH_WINDOW_SECONDS
+    from .config import (
+    NVRS,
+    RECORDING_LOSS_THRESHOLD_SECONDS,
+    RECORDING_CONFIRMATION_WINDOW_SECONDS,
+    RECORDING_INDEX_DELAY_SECONDS,
+    RECORDING_SEARCH_WINDOW_SECONDS,
+)
 except Exception:
     NVRS = []
     RECORDING_INDEX_DELAY_SECONDS = 600
@@ -50,11 +57,17 @@ except Exception:
 
 CHECK_INTERVAL = 30
 
-RECHECK_DELAY = 0
-
+# Recording must be continuously missing for 2 minutes
 RECORDING_GAP_THRESHOLD = RECORDING_LOSS_THRESHOLD_SECONDS
 
+# After reaching the 2-minute threshold,
+# keep verifying recording for 15 minutes.
+RECORDING_CONFIRMATION_WINDOW = RECORDING_CONFIRMATION_WINDOW_SECONDS
+
+RECHECK_DELAY = CHECK_INTERVAL
+
 SEARCH_WINDOW = RECORDING_SEARCH_WINDOW_SECONDS
+
 # Fast mode: current recording window is evaluated immediately.
 RECORDING_INDEX_DELAY = RECORDING_INDEX_DELAY_SECONDS
 
@@ -74,6 +87,82 @@ LOCK = threading.Lock()
 ACTIVE_LOSSES = {}
 
 LOSS_HISTORY = []
+
+# Persistent recording-loss audit history.
+# Runtime LOSS_HISTORY is preserved for existing monitor behaviour.
+RECORDING_HISTORY_FILE = Path(__file__).with_name("recording_loss_history.json")
+RECORDING_HISTORY_LIMIT = 20000
+
+
+def _load_persistent_recording_history():
+    try:
+        if not RECORDING_HISTORY_FILE.exists():
+            return []
+
+        with RECORDING_HISTORY_FILE.open("r", encoding="utf-8") as handle:
+            data = __import__("json").load(handle)
+
+        return data if isinstance(data, list) else []
+
+    except Exception as exc:
+        print("[RECORDING HISTORY] Load failed:", exc)
+        return []
+
+
+def _save_persistent_recording_history(rows):
+    import json
+    import os
+
+    try:
+        rows = list(rows or [])[-RECORDING_HISTORY_LIMIT:]
+
+        tmp_file = RECORDING_HISTORY_FILE.with_name(
+            RECORDING_HISTORY_FILE.name + ".tmp"
+        )
+
+        with tmp_file.open("w", encoding="utf-8") as handle:
+            json.dump(
+                rows,
+                handle,
+                ensure_ascii=False,
+                indent=2,
+                default=str,
+            )
+            handle.flush()
+            os.fsync(handle.fileno())
+
+        os.replace(str(tmp_file), str(RECORDING_HISTORY_FILE))
+
+    except Exception as exc:
+        print("[RECORDING HISTORY] Save failed:", exc)
+
+
+def _persist_recording_event(event):
+    import json
+
+    try:
+        rows = _load_persistent_recording_history()
+
+        # Convert datetime values into ISO strings for JSON storage.
+        item = {}
+        for key, value in dict(event or {}).items():
+            if isinstance(value, datetime):
+                item[key] = value.isoformat()
+            else:
+                item[key] = value
+
+        # Every persisted event receives a unique audit ID.
+        item.setdefault(
+            "audit_id",
+            "REC-" + uuid.uuid4().hex.upper(),
+        )
+
+        rows.append(item)
+        _save_persistent_recording_history(rows)
+
+    except Exception as exc:
+        print("[RECORDING HISTORY] Persist failed:", exc)
+
 
 TRACK_CACHE = {}
 
@@ -435,6 +524,15 @@ def search_recording(
     start_time,
     end_time
 ):
+    """
+    Return:
+        list  -> NVR search succeeded
+        None  -> search could not be completed / NVR search failed
+
+    This distinction is important:
+    an unavailable search must NEVER be interpreted as
+    recording recovery.
+    """
 
     host = nvr_value(
         nvr,
@@ -450,32 +548,23 @@ def search_recording(
         channel
     )
 
+    successful_search = False
+
     for track in tracks:
 
         xml = build_search_xml(
-
             str(uuid.uuid4()),
-
             track,
-
             start_time,
-
             end_time
-
         )
 
         result = hik_request(
-
             nvr,
-
             "/ISAPI/ContentMgmt/search",
-
             method="POST",
-
             body=xml,
-
             quiet=True
-
         )
 
         if not result:
@@ -486,21 +575,25 @@ def search_recording(
         if "invalid track id" in lower:
             continue
 
+        successful_search = True
+
         clips = parse_recordings(result)
 
         if clips:
-
             TRACK_CACHE[cache_key] = track
-
             return clips
 
         if "<responsestatus>true" in lower:
-
             TRACK_CACHE[cache_key] = track
-
             return []
 
+    # Search could not be completed on any valid track.
+    # DO NOT treat this as a healthy recording state.
+    if not successful_search:
+        return None
+
     return []
+
 
 
 # ==========================================================
@@ -511,67 +604,54 @@ def find_gap(
     recordings,
     current_time
 ):
+    """
+    Detect ONLY the current/tail recording outage.
+
+    None:
+        Search failed / recording state unknown.
+
+    dict:
+        Current recording outage >= threshold.
+
+    []:
+        Successful search but no recording clips were found.
+    """
+
+    if recordings is None:
+        return None
 
     if not recordings:
         return None
 
-    last_end = recordings[0]["end"]
+    recordings = sorted(
+        recordings,
+        key=lambda x: x["start"]
+    )
 
-    for clip in recordings[1:]:
+    valid_ends = [
+        clip["end"]
+        for clip in recordings
+        if clip.get("end") is not None
+    ]
 
-        gap = (
+    if not valid_ends:
+        return None
 
-            clip["start"]
-
-            -
-
-            last_end
-
-        ).total_seconds()
-
-        if gap > RECORDING_GAP_THRESHOLD:
-
-            return {
-
-                "start": last_end,
-
-                "end": clip["start"],
-
-                "duration": int(gap)
-
-            }
-
-        last_end = max(
-
-            last_end,
-
-            clip["end"]
-
-        )
+    last_end = max(valid_ends)
 
     tail_gap = (
-
-        current_time
-
-        -
-
-        last_end
-
+        current_time - last_end
     ).total_seconds()
 
-    if tail_gap > RECORDING_GAP_THRESHOLD:
-
+    if tail_gap >= RECORDING_GAP_THRESHOLD:
         return {
-
             "start": last_end,
-
             "end": current_time,
-
             "duration": int(tail_gap)
-
         }
 
     return None
+
 
 
 # ==========================================================
@@ -583,46 +663,106 @@ def find_gap(
 # ==========================================================
 
 def verify_gap(nvr, camera, gap):
+    """
+    Strict Recording Loss verification.
 
-    key = f"{nvr_value(nvr,'name')}:{camera['id']}"
+    < 2 minutes:
+        Ignore.
 
-    current = now()
+    >= 2 minutes:
+        Start verification.
 
-    pending = PENDING_VERIFICATION.get(key)
+    Next 15 minutes:
+        No notification.
 
-    # First Detection
-    if pending is None:
+    Recording returns:
+        Cancel silently.
 
-        PENDING_VERIFICATION[key] = {
-            "first_seen": current,
-            "gap": gap
-        }
+    15 minutes continuously missing:
+        Confirm exactly once.
 
+    ACTIVE_LOSSES:
+        Contains ONLY confirmed incidents.
+    """
+
+    if not gap:
         return None
 
-    # --------------------------------------------------
-    # Agar recording gap abhi 5 minute se kam hai
-    # to mail mat bhejo.
-    # Hikvision aksar recording 2-5 minute baad index karta hai.
-    # --------------------------------------------------
+    key = (
+        f"{nvr_value(nvr, 'name', default='NVR')}:"
+        f"{camera['id']}"
+    )
+
+    current = now()
 
     if gap["duration"] < RECORDING_GAP_THRESHOLD:
         return None
 
-    # Double verification (30 sec)
-    elapsed = (current - pending["first_seen"]).total_seconds()
-
-    if elapsed < RECHECK_DELAY:
+    # Already confirmed.
+    # Never start another verification or another alert.
+    if key in ACTIVE_LOSSES:
         return None
 
-    del PENDING_VERIFICATION[key]
+    pending = PENDING_VERIFICATION.get(key)
 
-    return gap
+    if pending is None:
+
+        PENDING_VERIFICATION[key] = {
+            "first_seen": current,
+            "last_seen": current,
+            "gap_start": gap["start"],
+            "last_gap": dict(gap),
+            "verification_seconds": 0,
+            "status": "VERIFYING",
+        }
+
+        print(
+            f"[RECORDING VERIFY] START | "
+            f"{nvr_value(nvr, 'name', default='NVR')} | "
+            f"CH-{camera['id']} | "
+            f"Loss={format_duration(gap['duration'])} | "
+            f"Verification=0/{RECORDING_CONFIRMATION_WINDOW}s"
+        )
+
+        return None
+
+    pending["last_seen"] = current
+    pending["last_gap"] = dict(gap)
+
+    elapsed = int(
+        (current - pending["first_seen"]).total_seconds()
+    )
+
+    pending["verification_seconds"] = elapsed
+
+    if elapsed < RECORDING_CONFIRMATION_WINDOW:
+
+        print(
+            f"[RECORDING VERIFY] IN PROGRESS | "
+            f"{nvr_value(nvr, 'name', default='NVR')} | "
+            f"CH-{camera['id']} | "
+            f"{elapsed}/{RECORDING_CONFIRMATION_WINDOW}s"
+        )
+
+        return None
+
+    final_gap = dict(
+        pending.get("last_gap") or gap
+    )
+
+    PENDING_VERIFICATION.pop(key, None)
+
+    print(
+        f"[RECORDING VERIFY] CONFIRMED | "
+        f"{nvr_value(nvr, 'name', default='NVR')} | "
+        f"CH-{camera['id']} | "
+        f"Verification={RECORDING_CONFIRMATION_WINDOW}s | "
+        f"TotalLoss={format_duration(final_gap['duration'])}"
+    )
+
+    return final_gap
 
 
-# ==========================================================
-# Clear Verification
-# ==========================================================
 
 def clear_verification(
     nvr,
@@ -891,6 +1031,10 @@ def send_recording_loss_alert(
         "status": "RECORDING LOST",
         "reason": reason,
 
+        # Recovery email is allowed ONLY after the
+        # Recording Loss email has actually been triggered.
+        "loss_alert_sent": False,
+
         "created": now()
 
     }
@@ -951,9 +1095,26 @@ def send_recording_loss_alert(
 
         )
 
+        # IMPORTANT:
+        # Recovery email is permitted only after the
+        # Recording Loss email has been triggered successfully.
+        if key in ACTIVE_LOSSES:
+            ACTIVE_LOSSES[key]["loss_alert_sent"] = True
+
+            print(
+                f"[RECORDING ALERT] LOSS EMAIL SENT | "
+                f"{nvr_name} | CH-{camera_id} | "
+                f"Recovery notification now enabled"
+            )
+
     except Exception as exc:
 
         print("EMAIL ERROR :", exc)
+        print(
+            f"[RECORDING ALERT] LOSS EMAIL FAILED | "
+            f"{nvr_name} | CH-{camera_id} | "
+            f"Recovery email will NOT be sent"
+        )
 
 
 # ==========================================================
@@ -966,6 +1127,26 @@ def send_recording_recovery_alert(key):
         return
 
     event = ACTIVE_LOSSES[key]
+
+    # ======================================================
+    # STRICT RECOVERY GATE
+    # ======================================================
+    # Recovery email MUST NOT be sent unless the actual
+    # Recording Loss email was already triggered for this
+    # same camera incident.
+    if not event.get("loss_alert_sent", False):
+
+        print(
+            f"[RECORDING RECOVERY] SUPPRESSED | "
+            f"{event.get('nvr', 'NVR')} | "
+            f"CH-{event.get('camera_id', '?')} | "
+            f"No previous Recording Loss email was sent"
+        )
+
+        # Temporary/unconfirmed incidents are silently cleared.
+        del ACTIVE_LOSSES[key]
+
+        return
 
     restore_time = now()
 
@@ -1015,7 +1196,7 @@ def send_recording_recovery_alert(key):
 
         print("Recovery Email Error :", exc)
 
-    LOSS_HISTORY.append({
+    completed_event = {
 
         **event,
 
@@ -1023,7 +1204,13 @@ def send_recording_recovery_alert(key):
 
         "duration": duration
 
-    })
+    }
+
+    # Preserve existing in-memory behaviour.
+    LOSS_HISTORY.append(completed_event)
+
+    # Persist the completed incident for 24-hour / compliance audits.
+    _persist_recording_event(completed_event)
 
     del ACTIVE_LOSSES[key]
 
@@ -1036,6 +1223,38 @@ def check_camera(
     nvr,
     camera
 ):
+    """
+    Strict enterprise recording-loss state machine.
+
+    NORMAL
+       |
+       | >= 120s continuous gap
+       v
+    VERIFYING
+       |
+       | recording returns
+       v
+    NORMAL
+
+    VERIFYING
+       |
+       | 15 minutes continuously missing
+       v
+    CONFIRMED LOSS
+       |
+       | ONE LOSS ALERT
+       v
+    ACTIVE_LOSSES
+       |
+       | recording returns
+       v
+    ONE RECOVERY
+       |
+       v
+    NORMAL
+
+    Search failure is UNKNOWN and never causes recovery.
+    """
 
     nvr_name = nvr_value(
         nvr,
@@ -1050,78 +1269,180 @@ def check_camera(
     )
 
     current = now()
-    # Fast recording-loss mode: evaluate the live/current window instead of
-    # waiting for Hikvision's historical indexing tail.  The configured
-    # threshold is now 60 seconds, so one full minute without a searchable
-    # recording can raise an alert.
-    finalized_end = current - timedelta(seconds=RECORDING_INDEX_DELAY)
-    start = finalized_end - timedelta(seconds=max(SEARCH_WINDOW, RECORDING_GAP_THRESHOLD))
-    recordings = search_recording(nvr, camera["id"], start, finalized_end)
-    gap = find_gap(recordings, finalized_end)
-    if not recordings:
-        gap_start = finalized_end - timedelta(seconds=RECORDING_GAP_THRESHOLD)
-        gap = {"start": gap_start, "end": finalized_end, "duration": RECORDING_GAP_THRESHOLD}
 
     key = f"{nvr_name}:{camera['id']}"
 
-    # Recording OK
+    finalized_end = current - timedelta(
+        seconds=RECORDING_INDEX_DELAY
+    )
 
-    if gap is None:
-
-        clear_verification(
-            nvr,
-            camera
+    start = finalized_end - timedelta(
+        seconds=max(
+            SEARCH_WINDOW,
+            RECORDING_GAP_THRESHOLD
         )
+    )
 
-        if key in ACTIVE_LOSSES:
+    recordings = search_recording(
+        nvr,
+        camera["id"],
+        start,
+        finalized_end
+    )
 
-            send_recording_recovery_alert(
-                key
-            )
+    # ======================================================
+    # SEARCH FAILURE / UNKNOWN
+    # ======================================================
+
+    if recordings is None:
+
+        print(
+            f"[RECORDING] SEARCH UNKNOWN | "
+            f"{nvr_name} | "
+            f"CH-{camera['id']} | "
+            f"State unchanged"
+        )
 
         return
 
-    # Double Verification
+    # ======================================================
+    # POSITIVE RECORDING SEARCH
+    # ======================================================
+
+    current_gap = find_gap(
+        recordings,
+        finalized_end
+    )
+
+    # ======================================================
+    # RECORDING CURRENTLY HEALTHY
+    # ======================================================
+
+    if current_gap is None:
+
+        # Pending verification cancelled silently.
+        if key in PENDING_VERIFICATION:
+
+            pending = PENDING_VERIFICATION.pop(key)
+
+            print(
+                f"[RECORDING VERIFY] CANCELLED | "
+                f"{nvr_name} | "
+                f"CH-{camera['id']} | "
+                f"Recording returned during verification | "
+                f"Verified={pending.get('verification_seconds', 0)}s"
+            )
+
+            return
+
+        # Recovery is allowed ONLY for a confirmed incident.
+        if key in ACTIVE_LOSSES:
+
+            print(
+                f"[RECORDING RECOVERY] RECORDING RETURNED | "
+                f"{nvr_name} | "
+                f"CH-{camera['id']}"
+            )
+
+            send_recording_recovery_alert(key)
+
+        return
+
+    # ======================================================
+    # CURRENT GAP EXISTS
+    # ======================================================
+
+    if current_gap["duration"] < RECORDING_GAP_THRESHOLD:
+
+        print(
+            f"[RECORDING] SHORT GAP IGNORED | "
+            f"{nvr_name} | "
+            f"CH-{camera['id']} | "
+            f"{format_duration(current_gap['duration'])}"
+        )
+
+        return
+
+    # ======================================================
+    # ALREADY CONFIRMED
+    # ======================================================
+
+    if key in ACTIVE_LOSSES:
+
+        ACTIVE_LOSSES[key]["loss_end"] = current_gap["end"]
+        ACTIVE_LOSSES[key]["last_seen"] = current
+
+        return
+
+    # ======================================================
+    # START / CONTINUE VERIFICATION
+    # ======================================================
 
     verified = verify_gap(
-
         nvr,
-
         camera,
-
-        gap
-
+        current_gap
     )
 
     if verified is None:
+        return
+
+    # ======================================================
+    # FINAL DUPLICATE PROTECTION
+    # ======================================================
+
+    if key in ACTIVE_LOSSES:
+
+        print(
+            f"[RECORDING ALERT] DUPLICATE BLOCKED | "
+            f"{nvr_name} | CH-{camera['id']}"
+        )
 
         return
 
-    reason = diagnose_recording_loss(
-        nvr,
-        camera,
-        verified,
-        recordings,
-    )
+    # ======================================================
+    # DIAGNOSTIC AFTER COMPLETE VERIFICATION
+    # ======================================================
+
+    try:
+
+        reason = diagnose_recording_loss(
+            nvr,
+            camera,
+            verified,
+            recordings
+        )
+
+    except Exception as exc:
+
+        print(
+            "[Recording Diagnostic] ERROR:",
+            exc
+        )
+
+        reason = (
+            "Recording gap remained confirmed for "
+            "the complete 15-minute verification window."
+        )
+
+    # ======================================================
+    # ONE CONFIRMED LOSS ALERT
+    # ======================================================
 
     send_recording_loss_alert(
-
-        nvr_name,
-
-        nvr_ip,
-
-        camera["name"],
-
-        camera["id"],
-
-        verified,
-
+        nvr_name=nvr_name,
+        nvr_ip=nvr_ip,
+        camera_name=camera.get(
+            "name",
+            f"Camera {camera['id']}"
+        ),
+        camera_id=camera["id"],
+        gap=verified,
         reason=reason
-
     )
-# ==========================================================
-# Scan One NVR
-# ==========================================================
+
+
+
 
 def scan_nvr(nvr):
 
@@ -1292,11 +1613,14 @@ def get_active_recording_losses():
 
 def get_recording_loss_history():
 
-    return list(
-        reversed(
-            LOSS_HISTORY
-        )
-    )
+    # Persistent history is authoritative for compliance/audit use.
+    # An existing empty file is a valid "no events recorded" result.
+    if RECORDING_HISTORY_FILE.exists():
+        persistent = _load_persistent_recording_history()
+        return list(reversed(persistent))
+
+    # Runtime fallback only when persistent history has not been initialized.
+    return list(reversed(LOSS_HISTORY))
 
 
 def clear_recording_history():
@@ -1306,6 +1630,10 @@ def clear_recording_history():
     LOSS_HISTORY.clear()
 
     PENDING_VERIFICATION.clear()
+
+    TRACK_CACHE.clear()
+
+    NVR_RECORDING_OUTAGES.clear()
 
     print(
         "[RECORDING] History Cleared"

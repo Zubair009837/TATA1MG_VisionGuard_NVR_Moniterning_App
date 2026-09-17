@@ -761,6 +761,37 @@ def is_first_scan(camera_key):
 
 def handle_video_restore(nvr, camera, camera_key):
 
+    # --------------------------------------------------
+    # STRICT RECOVERY GATE
+    # Send VIDEO RESTORED only if a real VIDEO LOSS
+    # alert was previously sent for this camera.
+    #
+    # This prevents false recovery emails during:
+    # - application startup
+    # - NVR restart/reconnect
+    # - initial camera state detection
+    # - temporary monitoring state changes
+    # --------------------------------------------------
+    if camera_key not in LOSS_ALERT_SENT:
+
+        stop_loss_timer(camera_key)
+
+        log(
+            f"VIDEO RESTORE SUPPRESSED : "
+            f"{camera['name']} | "
+            f"No previous VIDEO LOSS alert"
+        )
+
+        update_camera_state(
+
+            camera_key,
+
+            True
+
+        )
+
+        return
+
     downtime = stop_loss_timer(camera_key)
 
     if camera_key in RESTORE_ALERT_SENT:
@@ -1009,13 +1040,19 @@ def check_nvr(nvr):
                 False
             )
 
-            # First time this camera is seen
+            # First time this camera is seen while NVR is offline.
+            # Camera state is UNKNOWN because the camera could not be checked.
+            # Do NOT initialize it as OFFLINE.
+            # Otherwise, when the NVR becomes reachable on the next scan,
+            # the camera would be falsely treated as RECOVERED.
             if key not in CAMERA_STATUS:
 
-                initialize_camera(
-                    key,
-                    False
+                log(
+                    f"{key} -> UNKNOWN "
+                    "(NVR offline during initial scan)"
                 )
+
+                continue
 
             # Camera was previously ONLINE
             # Now entire NVR is offline

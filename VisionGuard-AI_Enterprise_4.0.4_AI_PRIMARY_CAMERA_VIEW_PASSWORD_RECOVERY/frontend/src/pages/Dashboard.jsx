@@ -470,7 +470,7 @@ function Dashboard() {
             </span>
 
             <span className="vg-live-badge">
-              LIVE
+              <span className="vg-live-text">LIVE</span>
             </span>
 
           </div>
@@ -835,54 +835,148 @@ function Dashboard() {
 
             </div>
 
-            {/* FLOATING DATA */}
+            {/* ==================================================
+                PREMIUM 3D SECURITY INTELLIGENCE CARDS
+            ================================================== */}
 
-            <div className="vg-floating float-1">
-
-              <small>
-                CAMERAS ONLINE
-              </small>
-
-              <strong>
-                {displayStats.online}
-              </strong>
-
+            {/* CAMERA */}
+            <div className="vg-floating vg-device-card float-1">
+              <div className="vg-device-art vg-camera-art" aria-hidden="true">
+                <svg viewBox="0 0 180 100" role="img">
+                  <defs>
+                    <linearGradient id="cameraBody" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stopColor="#173c67" />
+                      <stop offset="55%" stopColor="#071a34" />
+                      <stop offset="100%" stopColor="#020914" />
+                    </linearGradient>
+                    <radialGradient id="cameraLens">
+                      <stop offset="0%" stopColor="#8eeaff" />
+                      <stop offset="35%" stopColor="#159eff" />
+                      <stop offset="75%" stopColor="#063b78" />
+                      <stop offset="100%" stopColor="#020817" />
+                    </radialGradient>
+                  </defs>
+                  <path d="M32 34 L125 25 Q139 24 145 36 L153 58 Q157 70 143 74 L45 78 Q29 79 25 65 L20 49 Q17 36 32 34Z" fill="url(#cameraBody)" stroke="#239fff" strokeWidth="2" />
+                  <ellipse cx="105" cy="51" rx="31" ry="27" fill="#031329" stroke="#35baff" strokeWidth="2" />
+                  <ellipse cx="105" cy="51" rx="21" ry="20" fill="url(#cameraLens)" stroke="#6edcff" strokeWidth="1.5" />
+                  <ellipse cx="98" cy="44" rx="6" ry="5" fill="rgba(255,255,255,.75)" />
+                  <rect x="48" y="30" width="35" height="6" rx="3" fill="#3cbaff" opacity=".65" />
+                  <circle cx="35" cy="43" r="4" fill="#00ffae" />
+                  <circle cx="35" cy="43" r="8" fill="none" stroke="#00ffae" opacity=".3" />
+                  <path d="M52 77 L47 91 M125 73 L131 89" stroke="#247bbd" strokeWidth="5" strokeLinecap="round" />
+                  <path d="M44 91 H137" stroke="#39aef5" strokeWidth="3" strokeLinecap="round" opacity=".65" />
+                </svg>
+              </div>
+              <div className="vg-device-info">
+                <small>CAMERAS ONLINE</small>
+                <strong>{displayStats.online}</strong>
+                <span className="vg-device-live"><i /> LIVE FEED</span>
+              </div>
             </div>
 
-            <div className="vg-floating float-2">
-
-              <small>
-                CONNECTED NVR
-              </small>
-
-              <strong>
-                {displayStats.nvr}
-              </strong>
-
+            {/* NVR */}
+            <div className="vg-floating vg-device-card float-2">
+              <div className="vg-device-art vg-nvr-art" aria-hidden="true">
+                <svg viewBox="0 0 180 100" role="img">
+                  <defs>
+                    <linearGradient id="nvrBody" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stopColor="#303d58" />
+                      <stop offset="45%" stopColor="#101c32" />
+                      <stop offset="100%" stopColor="#030914" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="25" y="28" width="130" height="48" rx="7" fill="url(#nvrBody)" stroke="#7e9cff" strokeWidth="2" />
+                  <rect x="32" y="36" width="116" height="8" rx="3" fill="#0b1426" />
+                  <rect x="34" y="50" width="72" height="18" rx="3" fill="#071226" stroke="#344e78" />
+                  <rect x="111" y="50" width="31" height="18" rx="3" fill="#09172a" stroke="#344e78" />
+                  <circle cx="120" cy="59" r="3" fill="#00ffae" />
+                  <circle cx="131" cy="59" r="3" fill="#25a8ff" />
+                  <circle cx="140" cy="59" r="3" fill="#ffca55" />
+                  <path d="M45 39 H91" stroke="#4b7cff" strokeWidth="2" opacity=".7" />
+                  <path d="M40 78 H140" stroke="#6987b5" strokeWidth="3" strokeLinecap="round" opacity=".5" />
+                  <path d="M48 84 V91 M132 84 V91" stroke="#506887" strokeWidth="4" strokeLinecap="round" />
+                  <circle cx="47" cy="59" r="4" fill="#ff4164" opacity=".9" />
+                  <circle cx="58" cy="59" r="4" fill="#26a9ff" opacity=".9" />
+                  <circle cx="69" cy="59" r="4" fill="#26a9ff" opacity=".9" />
+                </svg>
+              </div>
+              <div className="vg-device-info">
+                <small>CONNECTED NVR</small>
+                <strong>{displayStats.nvr}</strong>
+                <span className="vg-device-live"><i /> INFRASTRUCTURE</span>
+              </div>
             </div>
 
-            <div className="vg-floating float-3">
-
-              <small>
-                NETWORK STATE
-              </small>
-
-              <strong className="green-value">
-                STABLE
-              </strong>
-
+            {/* SWITCH / NETWORK */}
+            <div className="vg-floating vg-device-card float-3">
+              <div className="vg-device-art vg-switch-art" aria-hidden="true">
+                <svg viewBox="0 0 180 100" role="img">
+                  <defs>
+                    <linearGradient id="switchBody" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stopColor="#155c70" />
+                      <stop offset="50%" stopColor="#072b3c" />
+                      <stop offset="100%" stopColor="#03121f" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M18 35 L143 23 Q153 22 157 32 L163 63 Q165 73 153 76 L35 86 Q23 87 20 76 L14 47 Q11 37 18 35Z" fill="url(#switchBody)" stroke="#00e5b0" strokeWidth="2" />
+                  <path d="M27 43 L145 33" stroke="#39ffc8" strokeWidth="2" opacity=".55" />
+                  <g>
+                    <rect x="32" y="49" width="15" height="13" rx="2" fill="#061a29" stroke="#268fb5" />
+                    <rect x="52" y="47" width="15" height="13" rx="2" fill="#061a29" stroke="#268fb5" />
+                    <rect x="72" y="45" width="15" height="13" rx="2" fill="#061a29" stroke="#268fb5" />
+                    <rect x="92" y="43" width="15" height="13" rx="2" fill="#061a29" stroke="#268fb5" />
+                    <rect x="112" y="41" width="15" height="13" rx="2" fill="#061a29" stroke="#268fb5" />
+                  </g>
+                  <g fill="#00ffb0">
+                    <circle cx="39" cy="56" r="2" />
+                    <circle cx="59" cy="54" r="2" />
+                    <circle cx="79" cy="52" r="2" />
+                    <circle cx="99" cy="50" r="2" />
+                    <circle cx="119" cy="48" r="2" />
+                  </g>
+                  <path d="M45 72 L135 64" stroke="#24d6ff" strokeWidth="3" strokeLinecap="round" opacity=".65" />
+                  <path d="M47 84 L42 94 M137 76 L142 87" stroke="#168aa1" strokeWidth="5" strokeLinecap="round" />
+                </svg>
+              </div>
+              <div className="vg-device-info">
+                <small>NETWORK STATE</small>
+                <strong className="green-value">STABLE</strong>
+                <span className="vg-device-live"><i /> SWITCH ONLINE</span>
+              </div>
             </div>
 
-            <div className="vg-floating float-4">
-
-              <small>
-                AI ENGINE
-              </small>
-
-              <strong className="blue-value">
-                ACTIVE
-              </strong>
-
+            {/* AI ENGINE */}
+            <div className="vg-floating vg-device-card float-4">
+              <div className="vg-device-art vg-ai-art" aria-hidden="true">
+                <svg viewBox="0 0 180 100" role="img">
+                  <defs>
+                    <radialGradient id="aiCore">
+                      <stop offset="0%" stopColor="#d8f4ff" />
+                      <stop offset="18%" stopColor="#5ccaff" />
+                      <stop offset="50%" stopColor="#176eff" />
+                      <stop offset="100%" stopColor="#07142d" />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="90" cy="50" r="31" fill="none" stroke="#6e8cff" strokeWidth="1" opacity=".4" />
+                  <circle cx="90" cy="50" r="24" fill="url(#aiCore)" stroke="#6fd5ff" strokeWidth="2" />
+                  <circle cx="90" cy="50" r="11" fill="#d8f8ff" opacity=".85" />
+                  <path d="M90 12 V26 M90 74 V88 M52 50 H66 M114 50 H128" stroke="#5ccaff" strokeWidth="3" strokeLinecap="round" />
+                  <path d="M62 22 L72 32 M118 22 L108 32 M62 78 L72 68 M118 78 L108 68" stroke="#9c7cff" strokeWidth="2" strokeLinecap="round" />
+                  <g fill="#4bc7ff">
+                    <circle cx="42" cy="50" r="3" />
+                    <circle cx="138" cy="50" r="3" />
+                    <circle cx="90" cy="9" r="3" />
+                    <circle cx="90" cy="91" r="3" />
+                  </g>
+                  <path d="M38 50 Q90 4 142 50 Q90 96 38 50Z" fill="none" stroke="#287eff" strokeWidth="1" opacity=".3" />
+                  <text x="90" y="55" textAnchor="middle" fill="#03132a" fontSize="10" fontWeight="900">AI</text>
+                </svg>
+              </div>
+              <div className="vg-device-info">
+                <small>AI ENGINE</small>
+                <strong className="blue-value">ACTIVE</strong>
+                <span className="vg-device-live"><i /> INTELLIGENCE CORE</span>
+              </div>
             </div>
 
             {/* ORBIT */}
@@ -1768,6 +1862,8 @@ function Dashboard() {
         }
 
         .vg-live-badge {
+          position: relative;
+          top: 2px;
           padding: 4px 7px;
 
           border:
@@ -2356,31 +2452,157 @@ function Dashboard() {
           color: #7eb8ff !important;
         }
 
-        .float-1 {
-          left: 8%;
-          top: 35%;
-        }
+        /* ==================================================
 
-        .float-2 {
-          right: 8%;
-          top: 35%;
+   SECURITY INTELLIGENCE — SEPARATE FLOATING CARDS
 
-          animation-delay: 1s;
-        }
+   ================================================== */
 
-        .float-3 {
-          left: 12%;
-          bottom: 18%;
 
-          animation-delay: 2s;
-        }
 
-        .float-4 {
-          right: 12%;
-          bottom: 18%;
+.float-1 {
 
-          animation-delay: 3s;
-        }
+  left: 7%;
+
+  top: 27%;
+
+
+
+  animation: vgFloatStable 5s ease-in-out infinite !important;
+
+}
+
+
+
+.float-2 {
+
+  right: 7%;
+
+  top: 32%;
+
+
+
+  animation: vgFloatAI 6s ease-in-out infinite !important;
+
+  animation-delay: 1s !important;
+
+}
+
+
+
+.float-3 {
+
+  left: 7%;
+
+  top: 57%;
+
+
+
+  animation: vgFloatCamera 5.5s ease-in-out infinite !important;
+
+  animation-delay: 1.5s !important;
+
+}
+
+
+
+.float-4 {
+
+  right: 7%;
+
+  top: 64%;
+
+
+
+  animation: vgFloatFourth 6.5s ease-in-out infinite !important;
+
+  animation-delay: 2s !important;
+
+}
+
+
+
+/* Different gentle UP / DOWN movement */
+
+
+
+@keyframes vgFloatStable {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(-10px);
+
+  }
+
+}
+
+
+
+@keyframes vgFloatAI {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(12px);
+
+  }
+
+}
+
+
+
+@keyframes vgFloatCamera {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(-12px);
+
+  }
+
+}
+
+
+
+@keyframes vgFloatFourth {
+
+  0%, 100% {
+
+    transform: translateY(0);
+
+  }
+
+
+
+  50% {
+
+    transform: translateY(10px);
+
+  }
+
+}
 
         /* ==================================================
            BIG STATS
@@ -3922,7 +4144,7 @@ function Dashboard() {
 
         .vg-orbit-area {
           left: 50% !important;
-          top: 53% !important;
+          top: 50% !important;
           transform: translate(-50%, -50%) !important;
         }
 
@@ -3968,7 +4190,7 @@ function Dashboard() {
 
         .vg-orbit-area {
           left: 50% !important;
-          top: 53% !important;
+          top: 50% !important;
           transform: translate(-50%, -50%) !important;
         }
 
@@ -4093,7 +4315,7 @@ function Dashboard() {
 
         .vg-dashboard {
           min-height: calc(100vh - 70px) !important;
-          padding: 12px 16px 24px !important;
+          padding: 0 16px 24px !important;
           background:
             radial-gradient(circle at 50% -10%, rgba(20,110,255,.22), transparent 34%),
             radial-gradient(circle at 8% 45%, rgba(0,255,170,.055), transparent 28%),
@@ -4200,8 +4422,8 @@ function Dashboard() {
         }
 
         .vg-stat-card {
-          min-height: 112px !important;
-          height: 112px !important;
+          min-height: 175px !important;
+          height: 175px !important;
           padding: 12px 13px !important;
           border-radius: 14px !important;
           background:
@@ -4220,23 +4442,23 @@ function Dashboard() {
         }
 
         .vg-stat-icon {
-          font-size: 15px !important;
+          font-size: 17px !important;
         }
 
         .vg-stat-top > span {
-          font-size: 7px !important;
+          font-size: 8px !important;
           letter-spacing: 1.2px !important;
         }
 
         .vg-stat-number {
-          margin-top: 7px !important;
-          font-size: 32px !important;
+          margin-top: 9px !important;
+          font-size: 38px !important;
           line-height: .95 !important;
         }
 
         .vg-stat-name {
-          margin-top: 4px !important;
-          font-size: 8px !important;
+          margin-top: 5px !important;
+          font-size: 9px !important;
           letter-spacing: .9px !important;
         }
 
@@ -4345,7 +4567,7 @@ function Dashboard() {
 
         .vg-orbit-area {
           left: 50% !important;
-          top: 57% !important;
+          top: 50% !important;
           transform: translate(-50%, -50%) !important;
         }
 
@@ -4619,6 +4841,913 @@ function Dashboard() {
           .float-3 { left: 5% !important; bottom: 12% !important; }
           .float-4 { right: 5% !important; bottom: 12% !important; }
         }
+
+      
+
+/* ===== VISIONGUARD CYBER SOC HUD ===== */
+
+.vg-hero-section {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.vg-hero {
+  position: relative !important;
+  min-height: 300px !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(0,170,255,.28) !important;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(0,110,255,.13), transparent 28%),
+    radial-gradient(circle at 15% 50%, rgba(0,210,255,.07), transparent 25%),
+    radial-gradient(circle at 85% 50%, rgba(180,0,255,.07), transparent 25%),
+    linear-gradient(135deg, #020916, #031426 50%, #020711) !important;
+  box-shadow:
+    inset 0 0 55px rgba(0,120,255,.10),
+    0 0 35px rgba(0,120,255,.08) !important;
+}
+
+/* Cyber grid */
+.vg-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .28;
+  background:
+    linear-gradient(rgba(0,160,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,160,255,.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+}
+
+/* Moving scan line */
+.vg-hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  top: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0,220,255,.7),
+    rgba(255,255,255,.9),
+    rgba(0,220,255,.7),
+    transparent
+  );
+  box-shadow: 0 0 18px rgba(0,210,255,.9);
+  opacity: .45;
+  pointer-events: none;
+  animation: vgScanLine 5s linear infinite;
+}
+
+@keyframes vgScanLine {
+  0%   { transform: translateY(0); opacity: 0; }
+  10%  { opacity: .5; }
+  50%  { opacity: .75; }
+  90%  { opacity: .5; }
+  100% { transform: translateY(300px); opacity: 0; }
+}
+
+/* Existing title stays left/top */
+.vg-hero-title {
+  position: relative !important;
+  z-index: 30 !important;
+}
+
+/* Existing floating cards -> SOC HUD panels */
+.vg-floating {
+  z-index: 50 !important;
+  width: 185px !important;
+  min-height: 92px !important;
+  padding: 15px 18px !important;
+  border-radius: 13px !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(5,24,50,.96),
+      rgba(2,10,25,.92)
+    ) !important;
+  border: 1px solid rgba(0,180,255,.35) !important;
+  box-shadow:
+    inset 0 0 22px rgba(0,120,255,.08),
+    0 0 22px rgba(0,120,255,.12) !important;
+  overflow: hidden !important;
+}
+
+/* HUD corner brackets */
+.vg-floating::before {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(0,180,255,.12);
+  border-radius: 9px;
+  pointer-events: none;
+}
+
+.vg-floating::after {
+  content: "LIVE • SECURE • MONITORING";
+  position: absolute;
+  right: 10px;
+  bottom: 7px;
+  font-size: 6px;
+  letter-spacing: 1.2px;
+  color: rgba(110,190,255,.65);
+  pointer-events: none;
+}
+
+/* Camera panel */
+.vg-floating.float-1 {
+  left: 5% !important;
+  right: auto !important;
+  top: 58% !important;
+  bottom: auto !important;
+  border-color: rgba(0,190,255,.55) !important;
+  box-shadow:
+    inset 0 0 25px rgba(0,170,255,.12),
+    0 0 25px rgba(0,130,255,.20) !important;
+}
+
+/* NVR panel */
+.vg-floating.float-2 {
+  right: 5% !important;
+  left: auto !important;
+  top: 58% !important;
+  bottom: auto !important;
+  border-color: rgba(255,50,125,.48) !important;
+  box-shadow:
+    inset 0 0 25px rgba(255,30,100,.10),
+    0 0 25px rgba(255,30,100,.16) !important;
+}
+
+/* Network / system panel */
+.vg-floating.float-3 {
+  left: 5% !important;
+  right: auto !important;
+  top: 23% !important;
+  bottom: auto !important;
+  border-color: rgba(0,255,170,.45) !important;
+  box-shadow:
+    inset 0 0 25px rgba(0,255,170,.08),
+    0 0 22px rgba(0,255,170,.13) !important;
+}
+
+/* Card typography */
+.vg-floating small {
+  position: relative;
+  z-index: 5;
+  display: block !important;
+  color: rgba(105,205,255,.82) !important;
+  font-size: 8px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.6px !important;
+  text-transform: uppercase !important;
+}
+
+.vg-floating strong {
+  position: relative;
+  z-index: 5;
+  display: block !important;
+  margin-top: 5px !important;
+  font-size: 27px !important;
+  line-height: 1 !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 14px rgba(0,180,255,.6);
+}
+
+/* Little HUD signal bars */
+.vg-floating strong::after {
+  content: "▂▅▇█";
+  float: right;
+  margin-top: 7px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: rgba(0,190,255,.7);
+  animation: vgSignal 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes vgSignal {
+  from { opacity: .35; transform: scaleY(.75); }
+  to   { opacity: 1; transform: scaleY(1); }
+}
+
+/* Green system value */
+.vg-floating .green-value,
+.vg-floating strong.green-value {
+  color: #00ffb0 !important;
+  text-shadow: 0 0 14px rgba(0,255,170,.7) !important;
+}
+
+/* Cyber data particles */
+.vg-hero-section .vg-floating {
+  animation-timing-function: ease-in-out !important;
+  animation-iteration-count: infinite !important;
+}
+
+/* Center visual gets more breathing room */
+.vg-hero-section .vg-hero > :not(.vg-floating):not(.vg-hero-title) {
+  position: relative;
+  z-index: 10;
+}
+
+/* Decorative center rings */
+.vg-hero-section .vg-hero {
+  --hud-glow: rgba(0,180,255,.55);
+}
+
+.vg-hero-section .vg-hero h2 {
+  text-shadow:
+    0 0 12px rgba(80,180,255,.45),
+    0 0 28px rgba(0,110,255,.20) !important;
+}
+
+/* Desktop cyber corner lights */
+@media (min-width: 1100px) {
+  .vg-hero::marker {
+    display: none;
+  }
+
+  .vg-hero-section .vg-floating {
+    transform-origin: center;
+  }
+
+  .vg-floating.float-1 {
+    animation:
+      vgLeftPulse 4s ease-in-out infinite,
+      vgCardGlowBlue 2.5s ease-in-out infinite alternate !important;
+  }
+
+  .vg-floating.float-2 {
+    animation:
+      vgRightPulse 4s ease-in-out infinite,
+      vgCardGlowRed 2.5s ease-in-out infinite alternate !important;
+  }
+
+  .vg-floating.float-3 {
+    animation:
+      vgTopPulse 4s ease-in-out infinite,
+      vgCardGlowGreen 2.5s ease-in-out infinite alternate !important;
+  }
+}
+
+@keyframes vgLeftPulse {
+  0%,100% { transform: translateX(0) translateY(0); }
+  50%      { transform: translateX(5px) translateY(-4px); }
+}
+
+@keyframes vgRightPulse {
+  0%,100% { transform: translateX(0) translateY(0); }
+  50%      { transform: translateX(-5px) translateY(-4px); }
+}
+
+@keyframes vgTopPulse {
+  0%,100% { transform: translateX(0) translateY(0); }
+  50%      { transform: translateX(4px) translateY(4px); }
+}
+
+@keyframes vgCardGlowBlue {
+  from { box-shadow: inset 0 0 25px rgba(0,170,255,.08), 0 0 18px rgba(0,130,255,.12); }
+  to   { box-shadow: inset 0 0 30px rgba(0,210,255,.18), 0 0 30px rgba(0,150,255,.25); }
+}
+
+@keyframes vgCardGlowRed {
+  from { box-shadow: inset 0 0 25px rgba(255,30,100,.06), 0 0 18px rgba(255,30,100,.10); }
+  to   { box-shadow: inset 0 0 30px rgba(255,30,100,.16), 0 0 30px rgba(255,30,100,.23); }
+}
+
+@keyframes vgCardGlowGreen {
+  from { box-shadow: inset 0 0 25px rgba(0,255,170,.06), 0 0 18px rgba(0,255,170,.10); }
+  to   { box-shadow: inset 0 0 30px rgba(0,255,170,.15), 0 0 30px rgba(0,255,170,.22); }
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .vg-hero {
+    min-height: 340px !important;
+  }
+
+  .vg-floating {
+    width: 135px !important;
+    min-height: 72px !important;
+    padding: 11px !important;
+  }
+
+  .vg-floating.float-1 {
+    left: 2% !important;
+    top: 62% !important;
+  }
+
+  .vg-floating.float-2 {
+    right: 2% !important;
+    top: 62% !important;
+  }
+
+  .vg-floating.float-3 {
+    left: 2% !important;
+    top: 22% !important;
+  }
+}
+
+/* ===== END VISIONGUARD CYBER SOC HUD ===== */
+
+
+
+/* ==========================================================
+   VISIONGUARD AI — SECURITY INTELLIGENCE HUD FINAL
+   350px panel + 330px real orbit + centered SOC effects
+   ========================================================== */
+
+.vg-hero-section {
+  position: relative !important;
+  width: 100% !important;
+  overflow: hidden !important;
+}
+
+.vg-hero {
+  position: relative !important;
+  width: 100% !important;
+  height: 350px !important;
+  min-height: 350px !important;
+  overflow: hidden !important;
+  border-radius: 15px !important;
+  border: 1px solid rgba(0,170,255,.30) !important;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(0,120,255,.18), transparent 25%),
+    radial-gradient(circle at 18% 50%, rgba(0,210,255,.07), transparent 28%),
+    radial-gradient(circle at 82% 50%, rgba(160,0,255,.07), transparent 28%),
+    linear-gradient(135deg, #020916, #031426 50%, #020711) !important;
+  box-shadow:
+    inset 0 0 65px rgba(0,120,255,.12),
+    0 0 35px rgba(0,120,255,.12) !important;
+}
+
+/* Animated cyber grid */
+.vg-hero::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  pointer-events: none !important;
+  opacity: .24 !important;
+  background-image:
+    linear-gradient(rgba(0,160,255,.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,160,255,.075) 1px, transparent 1px) !important;
+  background-size: 26px 26px !important;
+  animation: vgHudGrid 12s linear infinite !important;
+  z-index: 1 !important;
+}
+
+/* Horizontal energy beam */
+.vg-hero::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 3% !important;
+  right: 3% !important;
+  top: 50% !important;
+  height: 1px !important;
+  background: linear-gradient(90deg, transparent, rgba(0,190,255,.15), rgba(0,230,255,.9), rgba(255,255,255,.6), rgba(0,230,255,.9), rgba(0,190,255,.15), transparent) !important;
+  box-shadow: 0 0 16px rgba(0,200,255,.65) !important;
+  pointer-events: none !important;
+  z-index: 8 !important;
+  animation: vgEnergyBeam 3s ease-in-out infinite !important;
+}
+
+/* Keep title above the HUD */
+.vg-hero-title {
+  position: absolute !important;
+  left: 22px !important;
+  top: 18px !important;
+  z-index: 80 !important;
+}
+
+/* TRUE 330px circular orbit */
+.vg-orbit-area {
+  position: absolute !important;
+  left: 50% !important;
+  top: 52% !important;
+  width: 320px !important;
+  height: 320px !important;
+  margin: 0 !important;
+  inset: auto !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 30 !important;
+}
+
+.vg-orbit {
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 320px !important;
+  height: 320px !important;
+  margin: 0 !important;
+  inset: auto !important;
+  border: 1px solid rgba(20,165,255,.62) !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 14px rgba(0,130,255,.38), inset 0 0 22px rgba(0,130,255,.13) !important;
+  animation: vgCenterOrbit 14s linear infinite !important;
+}
+
+.vg-orbit::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 30px !important;
+  border: 1px solid rgba(50,190,255,.42) !important;
+  border-radius: 50% !important;
+  box-shadow: 0 0 18px rgba(0,150,255,.22) !important;
+  animation: vgInnerPulse 3s ease-in-out infinite !important;
+}
+
+.vg-orbit::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 72px !important;
+  border: 1px dashed rgba(80,190,255,.36) !important;
+  border-radius: 50% !important;
+}
+
+/* Inner rotating ring */
+.vg-orbit-inner {
+  width: 246px !important;
+  height: 246px !important;
+  left: 42px !important;
+  top: 42px !important;
+  border-color: rgba(80,190,255,.28) !important;
+  border-style: dashed !important;
+  animation: vgInnerOrbit 9s linear infinite reverse !important;
+}
+
+/* Central security core */
+.vg-core {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  width: 112px !important;
+  height: 112px !important;
+  margin: 0 !important;
+  transform: translate(-50%, -50%) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 50% !important;
+  background: radial-gradient(circle, rgba(20,130,255,.28), rgba(2,12,30,.97) 66%) !important;
+  border: 2px solid rgba(50,180,255,.78) !important;
+  box-shadow: 0 0 20px rgba(0,140,255,.58), 0 0 55px rgba(0,100,255,.28), inset 0 0 26px rgba(0,140,255,.24) !important;
+  z-index: 50 !important;
+  animation: vgCorePulse 2.5s ease-in-out infinite !important;
+}
+
+.vg-core-icon {
+  font-size: 30px !important;
+  filter: drop-shadow(0 0 7px rgba(60,190,255,.95)) drop-shadow(0 0 16px rgba(0,120,255,.75)) !important;
+}
+
+.vg-core strong {
+  font-size: 9px !important;
+  letter-spacing: 1.5px !important;
+  color: #e8f7ff !important;
+  text-shadow: 0 0 8px rgba(50,190,255,.75) !important;
+}
+
+.vg-monitoring {
+  margin-top: 4px !important;
+  font-size: 6px !important;
+  letter-spacing: 1px !important;
+  color: #3eff9c !important;
+  text-shadow: 0 0 8px rgba(0,255,150,.7) !important;
+}
+
+/* Orbit dots */
+.vg-orbit-dot {
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background: rgba(90,215,255,.98) !important;
+  box-shadow: 0 0 7px rgba(70,205,255,1), 0 0 18px rgba(0,130,255,.82) !important;
+  animation: vgDotPulse 1.5s ease-in-out infinite !important;
+}
+
+.vg-dot-1 { top: -4px !important; left: calc(50% - 4px) !important; }
+.vg-dot-2 { right: -4px !important; top: calc(50% - 4px) !important; animation-delay: .45s !important; }
+.vg-dot-3 { bottom: -4px !important; left: calc(50% - 4px) !important; animation-delay: .9s !important; }
+
+/* Floating telemetry cards */
+.vg-floating {
+  z-index: 70 !important;
+  background: rgba(3,13,30,.84) !important;
+  border: 1px solid rgba(35,150,255,.40) !important;
+  box-shadow: 0 0 18px rgba(0,100,255,.16), inset 0 0 14px rgba(0,100,255,.07) !important;
+  backdrop-filter: blur(8px) !important;
+}
+
+.vg-floating.float-3 { left: 6% !important; top: 31% !important; }
+.vg-floating.float-1 { left: 6% !important; top: 64% !important; }
+.vg-floating.float-4 { right: 6% !important; top: 31% !important; }
+.vg-floating.float-2 { right: 6% !important; top: 64% !important; }
+
+/* Scan line travelling across the entire HUD */
+.vg-scan-line {
+  position: absolute !important;
+  left: -100% !important;
+  top: 0 !important;
+  width: 100% !important;
+  height: 2px !important;
+  background: linear-gradient(90deg, transparent, rgba(50,190,255,.95), transparent) !important;
+  box-shadow: 0 0 12px rgba(40,180,255,.85) !important;
+  z-index: 90 !important;
+  pointer-events: none !important;
+  animation: vgHudScan 3s linear infinite !important;
+}
+
+@keyframes vgHudGrid {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 0 26px, 26px 0; }
+}
+
+@keyframes vgHudScan {
+  0% { left: -100%; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { left: 100%; opacity: 0; }
+}
+
+@keyframes vgEnergyBeam {
+  0%,100% { opacity: .45; }
+  50% { opacity: 1; }
+}
+
+@keyframes vgCenterOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vgInnerOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes vgCorePulse {
+  0%,100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.07); }
+}
+
+@keyframes vgInnerPulse {
+  0%,100% { opacity: .40; }
+  50% { opacity: 1; }
+}
+
+@keyframes vgDotPulse {
+  0%,100% { opacity: .55; transform: scale(.8); }
+  50% { opacity: 1; transform: scale(1.4); }
+}
+
+/* Desktop: exact center */
+@media (min-width: 1100px) {
+  .vg-orbit-area {
+    left: 50% !important;
+    top: 52% !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+/* Smaller screens: prevent clipping */
+@media (max-width: 900px) {
+  .vg-hero {
+    height: 350px !important;
+    min-height: 350px !important;
+  }
+  .vg-orbit-area {
+    width: 270px !important;
+    height: 270px !important;
+    top: 56% !important;
+  }
+  .vg-orbit {
+    width: 270px !important;
+    height: 270px !important;
+  }
+  .vg-orbit-inner {
+    width: 198px !important;
+    height: 198px !important;
+    left: 36px !important;
+    top: 36px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .vg-hero {
+    height: 360px !important;
+    min-height: 360px !important;
+  }
+  .vg-orbit-area {
+    width: 235px !important;
+    height: 235px !important;
+    top: 58% !important;
+  }
+  .vg-orbit {
+    width: 235px !important;
+    height: 235px !important;
+  }
+  .vg-orbit-inner {
+    width: 173px !important;
+    height: 173px !important;
+    left: 31px !important;
+    top: 31px !important;
+  }
+  .vg-floating {
+    width: 118px !important;
+    min-width: 118px !important;
+  }
+  .vg-floating.float-3 { left: 3% !important; top: 25% !important; }
+  .vg-floating.float-4 { right: 3% !important; top: 25% !important; }
+  .vg-floating.float-1 { left: 3% !important; top: 73% !important; }
+  .vg-floating.float-2 { right: 3% !important; top: 73% !important; }
+}
+
+/* ==========================================================
+   END SECURITY INTELLIGENCE HUD
+   ========================================================== */
+
+/* ==========================================================
+   PREMIUM 3D DEVICE HUD — FINAL OVERRIDE
+   Camera + NVR + Network Switch + AI Engine
+   ========================================================== */
+
+.vg-hero .vg-device-card {
+  position: absolute !important;
+  width: 182px !important;
+  min-width: 182px !important;
+  height: 94px !important;
+  min-height: 94px !important;
+  padding: 10px 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  overflow: hidden !important;
+  border-radius: 15px !important;
+  background: linear-gradient(145deg, rgba(7,28,58,.97), rgba(2,10,24,.96)) !important;
+  border: 1px solid rgba(75,170,255,.42) !important;
+  box-shadow: inset 0 0 25px rgba(0,110,255,.10), 0 12px 35px rgba(0,0,0,.45), 0 0 22px rgba(0,120,255,.13) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  z-index: 80 !important;
+}
+
+.vg-hero .vg-device-card.float-1 { left: 4.5% !important; right: auto !important; top: 61% !important; bottom: auto !important; }
+.vg-hero .vg-device-card.float-2 { right: 4.5% !important; left: auto !important; top: 61% !important; bottom: auto !important; }
+.vg-hero .vg-device-card.float-3 { left: 4.5% !important; right: auto !important; top: 22% !important; bottom: auto !important; }
+.vg-hero .vg-device-card.float-4 { right: 4.5% !important; left: auto !important; top: 22% !important; bottom: auto !important; }
+
+.vg-device-art {
+  width: 68px !important;
+  min-width: 68px !important;
+  height: 62px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+.vg-device-art svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  filter: drop-shadow(0 0 9px rgba(40,170,255,.22)) !important;
+}
+
+.vg-device-info {
+  position: relative !important;
+  z-index: 5 !important;
+  flex: 1 !important;
+  min-width: 0 !important;
+}
+
+.vg-device-info small {
+  display: block !important;
+  margin: 0 0 6px !important;
+  color: rgba(130,190,240,.72) !important;
+  font-size: 7px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.5px !important;
+  white-space: nowrap !important;
+}
+
+.vg-device-info strong {
+  display: block !important;
+  margin: 0 !important;
+  color: #f5fbff !important;
+  font-size: 22px !important;
+  line-height: 1 !important;
+  font-weight: 900 !important;
+  text-shadow: 0 0 14px rgba(50,180,255,.45) !important;
+}
+
+.vg-device-card strong::after { content: none !important; }
+
+.vg-device-live {
+  display: flex !important;
+  align-items: center !important;
+  gap: 5px !important;
+  margin-top: 8px !important;
+  color: rgba(120,175,215,.70) !important;
+  font-size: 6px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px !important;
+  white-space: nowrap !important;
+}
+
+.vg-device-live i {
+  display: inline-block !important;
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 50% !important;
+  background: #00ffad !important;
+  box-shadow: 0 0 8px #00ffad !important;
+  animation: vgDeviceLivePulse 1.3s ease-in-out infinite !important;
+}
+
+.vg-device-card.float-1 { border-color: rgba(30,175,255,.48) !important; }
+.vg-device-card.float-2 { border-color: rgba(150,115,255,.48) !important; }
+.vg-device-card.float-3 { border-color: rgba(0,255,180,.45) !important; }
+.vg-device-card.float-4 {
+  border-color: rgba(110,115,255,.55) !important;
+  box-shadow: inset 0 0 28px rgba(90,80,255,.10), 0 12px 35px rgba(0,0,0,.45), 0 0 30px rgba(90,80,255,.18) !important;
+}
+
+.vg-device-card.float-1::after,
+.vg-device-card.float-2::after,
+.vg-device-card.float-3::after,
+.vg-device-card.float-4::after {
+  content: "" !important;
+  position: absolute !important;
+  width: 90px !important;
+  height: 90px !important;
+  border-radius: 50% !important;
+  pointer-events: none !important;
+  filter: blur(22px) !important;
+}
+
+.vg-device-card.float-1::after { left: -35px !important; top: 10px !important; background: rgba(0,150,255,.10) !important; }
+.vg-device-card.float-2::after { right: -35px !important; top: 10px !important; background: rgba(130,80,255,.12) !important; }
+.vg-device-card.float-3::after { left: -35px !important; top: 5px !important; background: rgba(0,255,180,.09) !important; }
+.vg-device-card.float-4::after { right: -35px !important; top: 5px !important; background: rgba(80,80,255,.13) !important; width: 100px !important; height: 100px !important; }
+
+.vg-device-info .green-value { color: #00ffb0 !important; text-shadow: 0 0 16px rgba(0,255,175,.55) !important; }
+.vg-device-info .blue-value { color: #8bc8ff !important; text-shadow: 0 0 16px rgba(70,160,255,.65) !important; }
+
+.vg-device-card.float-1 { animation: vgCameraCardFloat 5.5s ease-in-out infinite !important; }
+.vg-device-card.float-2 { animation: vgNvrCardFloat 6s ease-in-out infinite !important; animation-delay: .7s !important; }
+.vg-device-card.float-3 { animation: vgSwitchCardFloat 5.8s ease-in-out infinite !important; animation-delay: 1s !important; }
+.vg-device-card.float-4 { animation: vgAiCardFloat 6.2s ease-in-out infinite !important; animation-delay: 1.4s !important; }
+
+@keyframes vgCameraCardFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes vgNvrCardFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(7px); } }
+@keyframes vgSwitchCardFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes vgAiCardFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+@keyframes vgDeviceLivePulse { 0%,100% { opacity:.45; transform:scale(.8); } 50% { opacity:1; transform:scale(1.25); } }
+
+/* ==========================================================
+   THREE ORBIT DOTS — EXACT 120° SPACING
+   The three dots keep an equal 120° gap and travel together
+   around the outer ring.
+   ========================================================== */
+.vg-orbit > .vg-orbit-dot {
+  position: absolute !important;
+  width: 7px !important;
+  height: 7px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: #6edbff !important;
+  box-shadow: 0 0 7px #6edbff, 0 0 16px rgba(35,170,255,.95) !important;
+  animation: vgDotPulse 1.8s ease-in-out infinite !important;
+  z-index: 55 !important;
+}
+
+/* 0° */
+.vg-orbit > .vg-dot-1 {
+  right: -3.5px !important;
+  left: auto !important;
+  top: calc(50% - 3.5px) !important;
+  bottom: auto !important;
+  animation-delay: 0s !important;
+}
+
+/* 120° */
+.vg-orbit > .vg-dot-2 {
+  left: calc(25% - 3.5px) !important;
+  right: auto !important;
+  top: 5.9% !important;
+  bottom: auto !important;
+  animation-delay: .6s !important;
+}
+
+/* 240° */
+.vg-orbit > .vg-dot-3 {
+  left: calc(25% - 3.5px) !important;
+  right: auto !important;
+  bottom: 5.9% !important;
+  top: auto !important;
+  animation-delay: 1.2s !important;
+}
+
+/* Rotate only the outer ring + its three dots as one unit. */
+.vg-hero .vg-orbit {
+  animation: vgCenterOrbit 14s linear infinite !important;
+  transform-origin: 50% 50% !important;
+}
+
+.vg-hero .vg-orbit-area { z-index: 20 !important; }
+.vg-hero .vg-core { z-index: 30 !important; }
+
+/* ==========================================================
+   DEVICE ART — PREMIUM FINISH
+   ========================================================== */
+.vg-device-art {
+  transform: translateZ(0);
+  filter: drop-shadow(0 5px 12px rgba(0,0,0,.38));
+}
+
+.vg-device-art svg {
+  overflow: visible !important;
+  transform: scale(.94) !important;
+  transform-origin: center !important;
+}
+
+.vg-camera-art svg {
+  filter: drop-shadow(0 0 8px rgba(40,175,255,.32)) drop-shadow(0 6px 10px rgba(0,0,0,.45)) !important;
+}
+
+.vg-nvr-art svg {
+  filter: drop-shadow(0 0 8px rgba(120,120,255,.30)) drop-shadow(0 6px 10px rgba(0,0,0,.45)) !important;
+}
+
+.vg-switch-art svg {
+  filter: drop-shadow(0 0 8px rgba(0,255,190,.28)) drop-shadow(0 6px 10px rgba(0,0,0,.45)) !important;
+}
+
+.vg-ai-art svg {
+  filter: drop-shadow(0 0 10px rgba(95,120,255,.40)) drop-shadow(0 6px 12px rgba(0,0,0,.45)) !important;
+}
+
+@media (max-width: 1000px) {
+  .vg-hero .vg-device-card { width: 175px !important; min-width: 175px !important; height: 98px !important; min-height: 98px !important; }
+  .vg-device-art { width: 68px !important; min-width: 68px !important; height: 65px !important; }
+  .vg-device-info strong { font-size: 21px !important; }
+}
+
+@media (max-width: 640px) {
+  .vg-hero .vg-device-card { width: 142px !important; min-width: 142px !important; height: 82px !important; min-height: 82px !important; padding: 7px !important; gap: 5px !important; }
+  .vg-device-art { width: 50px !important; min-width: 50px !important; height: 52px !important; }
+  .vg-device-info small { font-size: 5px !important; letter-spacing: .8px !important; }
+  .vg-device-info strong { font-size: 16px !important; }
+  .vg-device-live { margin-top: 5px !important; font-size: 5px !important; }
+  .vg-hero .vg-device-card.float-3 { left: 2% !important; top: 20% !important; }
+  .vg-hero .vg-device-card.float-4 { right: 2% !important; top: 20% !important; }
+  .vg-hero .vg-device-card.float-1 { left: 2% !important; top: 72% !important; }
+  .vg-hero .vg-device-card.float-2 { right: 2% !important; top: 72% !important; }
+}
+
+
+/* ==========================================================
+   FINAL MICRO-ADJUSTMENT — LEFT CARDS + CLEAR TEXT
+   ========================================================== */
+.vg-hero .vg-device-card.float-3 {
+  left: 4.5% !important;
+  top: 30% !important;
+  bottom: auto !important;
+}
+
+.vg-hero .vg-device-card.float-1 {
+  left: 4.5% !important;
+  top: 68% !important;
+  bottom: auto !important;
+}
+
+/* Keep the important values compact and fully visible */
+.vg-device-info strong {
+  font-size: 16px !important;
+  line-height: 1 !important;
+  letter-spacing: .1px !important;
+  white-space: nowrap !important;
+  display: block !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+}
+
+.vg-device-info small {
+  font-size: 6px !important;
+  letter-spacing: 1px !important;
+  white-space: nowrap !important;
+  display: block !important;
+}
+
+.vg-device-live {
+  font-size: 5.5px !important;
+  letter-spacing: .8px !important;
+  white-space: nowrap !important;
+}
 
       `}</style>
 

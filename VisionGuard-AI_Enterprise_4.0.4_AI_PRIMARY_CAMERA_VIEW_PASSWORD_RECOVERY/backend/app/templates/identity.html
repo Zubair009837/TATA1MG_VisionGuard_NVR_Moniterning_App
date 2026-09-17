@@ -53,6 +53,18 @@ body{
     margin-bottom:25px;
 }
 
+.details{
+    margin-top:25px;
+    margin-bottom:25px;
+}
+
+.details-title{
+    font-size:17px;
+    font-weight:bold;
+    color:#333;
+    margin-bottom:12px;
+}
+
 table{
     width:100%;
     border-collapse:collapse;
@@ -67,6 +79,33 @@ td{
     width:220px;
     font-weight:bold;
     color:#555;
+}
+
+.value{
+    color:#222;
+}
+
+.old-ip{
+    color:#c62828;
+    font-weight:bold;
+}
+
+.new-ip{
+    color:#1565c0;
+    font-weight:bold;
+}
+
+.activity{
+    background:#fff8e1;
+    border-left:5px solid #f9a825;
+    padding:18px;
+    margin-top:18px;
+    color:#5d4037;
+}
+
+.activity-title{
+    font-weight:bold;
+    margin-bottom:10px;
 }
 
 .badge{
@@ -129,22 +168,37 @@ A monitored device identity has changed. Please verify that this modification wa
 
 <tr>
 <td class="label">Camera</td>
-<td>{{camera}}</td>
+<td class="value">{{camera}}</td>
 </tr>
 
 <tr>
 <td class="label">NVR</td>
-<td>{{nvr}}</td>
+<td class="value">{{nvr}}</td>
+</tr>
+
+</table>
+
+<div class="details">
+
+<div class="details-title">
+Identity Change Details
+</div>
+
+<table>
+
+<tr>
+<td class="label">Previous IP</td>
+<td class="old-ip">{{old_ip}}</td>
 </tr>
 
 <tr>
-<td class="label">IP Address</td>
-<td>{{ip}}</td>
+<td class="label">New IP</td>
+<td class="new-ip">{{new_ip}}</td>
 </tr>
 
 <tr>
 <td class="label">Detection Time</td>
-<td>{{time}}</td>
+<td class="value">{{time}}</td>
 </tr>
 
 <tr>
@@ -157,6 +211,18 @@ IDENTITY CHANGED
 </tr>
 
 </table>
+
+<div class="activity">
+
+<div class="activity-title">
+Activity Detected
+</div>
+
+{{message}}
+
+</div>
+
+</div>
 
 <div class="notice">
 

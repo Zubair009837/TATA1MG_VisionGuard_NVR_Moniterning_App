@@ -1,25 +1,77 @@
 # Python
 venv/
+.venv/
 __pycache__/
 *.pyc
+*.pyo
 
-# Environment
+# Environment / secrets
 .env
-
-# Database
-*.db
-*.sqlite3
-
-# React
-node_modules/
-dist/
-
-# VS Code
-.vscode/
+.env.*
+*.pem
+*.key
 
 # Logs
 *.log
 
-# OS Files
+# Runtime / audit data
+backend/app/audit_reports/
+backend/app/audit_log.json
+backend/app/alert_history.json
+backend/app/nvr_health_history.json
+backend/app/nvr_health_hourly_rollup.json
+backend/app/recording_loss_history.json
+backend/app/nvr_outage_state.json
+backend/app/nvr_time_guard.json
+backend/app/camera_assignment_pending.json
+backend/app/camera_assignment_state.json
+backend/app/camera_assignment_timeline.json
+backend/app/camera_angle_state.json
+
+# Application credentials / user data
+backend/app/app_users.json
+backend/app/whatsapp_config.json
+
+# Camera identity/baseline images
+backend/app/angle_baselines/
+
+# Backups / temporary files
+*.bak
+*.backup
+*.tmp
+*.before-*
+*.old
+
+# Accidental shell/editor files
+backend/0
+backend/=
+backend/DAILY_HEALTH_REPORT_HOUR
+frontend/cd
+frontend/src/-bash:
+frontend/src/div
+frontend/src/div:last-child
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# OS
 .DS_Store
 Thumbs.db
+
+# Backup variants
+*.backup*
+*.before_*
+*.before-*
+*.bak*
+*.corrupt-*
+
+# Runtime database
+backend/*.db
+
+# Accidental parent-directory artifacts
+../et
+../tatus*
